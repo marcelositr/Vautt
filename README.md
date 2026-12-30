@@ -1,0 +1,59 @@
+# AEGIS — Cognitive Engineering OS
+
+Base de conhecimento e governança para agentes de IA e para quem trabalha com eles:
+notas de engenharia ligadas em grafo, regras de decisão explícitas e validação
+automática do próprio vault.
+
+Não é um caderno de notas soltas. É um sistema com contrato: cada nota declara o
+que é, a que camada pertence e com o que se relaciona; cada domínio tem um mapa
+(MOC); e um validador reprova link quebrado, frontmatter fora do padrão e nota
+órfã antes que a bagunça vire tradição.
+
+## As três camadas
+
+1. **Motor** — contrato, templates e validador (`docs/`, `templates/`, `tools/`).
+   É a parte reproduzível: outro projeto, mesmo de outro assunto, clona esta base.
+2. **Base de conhecimento** — as notas de engenharia na raiz, organizadas por
+   domínio, com `MOC.md` como ponto de entrada.
+3. **Dados pessoais** — projetos, decisões e notas de quem usa. **Não vivem neste
+   repositório.** Ficam num vault privado separado, que consome esta base.
+
+Misturar as camadas é o erro que este desenho existe para evitar.
+
+## Como usar
+
+- **Humano:** abra a pasta no Obsidian (ou qualquer editor Markdown) e comece
+  pelo `MOC.md`. Os links são wikilinks no estilo Obsidian, resolvidos pelo nome
+  da nota.
+- **Agente de IA:** leia `AGENTS.md` primeiro. Carregue o `MOC.md`, siga o
+  caminho de raciocínio do domínio e abra só as notas relevantes para a tarefa.
+  O vault inteiro não cabe — nem deve caber — num contexto só.
+- **Validar o vault:**
+
+  ```sh
+  python3 tools/validate.py .
+  ```
+
+  Erro reprova (exit 1). Aviso não reprova, salvo com `--strict`.
+
+## Como reproduzir em outro projeto
+
+Veja `docs/REPRODUZIR.md`: o que copiar, o que trocar, o que apagar e o
+checklist de prova em ambiente limpo.
+
+## Contrato das notas
+
+Veja `docs/CONTRATO.md`: frontmatter obrigatório, convenção de nomes, regras de
+link, camadas e tipos aceitos. Nota fora do contrato é nota que o validador
+reprova — e que o próximo leitor, humano ou IA, não consegue usar.
+
+## Estado
+
+Branch `base-reproduzivel`: restaurando a casca (README, licença, templates),
+congelando o contrato e ligando o validador sobre o vault existente. O conteúdo
+das notas é a base de exemplo; a destilação e a correção dos links apontados
+pelo validador vêm em seguida, com relatório na mão.
+
+## Licença
+
+MIT. Veja `LICENSE`.
