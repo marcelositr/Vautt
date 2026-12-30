@@ -35,7 +35,8 @@ humano ou IA, segue estas regras.
 
 ```sh
 python3 engine/tools/validate.py .
-python3 -m unittest discover -s tools -p 'test_*.py'
+python3 -m unittest discover -s engine/tools -p 'test_*.py'
+python3 -m unittest discover -s engine/mcp/tests -p 'test_*.py'
 ```
 
 Validador vermelho não se entrega. Se o erro é pré-existente e fora do escopo da
