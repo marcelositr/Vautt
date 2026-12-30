@@ -59,12 +59,49 @@ printf "%s\n" "Output"
 ```bash
 # Bash-isms to avoid:
 # - [[ ]] (use [ ])
-# - (( )) (use expr)
-# - $(( )) for arithmetic (use expr or $(()))
+# - (( )) as a command (use $(( )) arithmetic expansion, which is POSIX)
 # - source (use .)
 # - declare/typeset
 # - local in functions
 ```
+
+## Rules
+
+Distilled from the ShVautt laboratory's accepted POSIX shell engineering
+rules, where each one is backed by reproducible experiments rather than
+opinion. AI-generated shell code is the main risk these rules exist for:
+an agent introduces bashisms silently, and the script only fails on the
+machine where `sh` is not Bash.
+
+1. Default to POSIX `/bin/sh` with the `#!/bin/sh` shebang.
+2. POSIX syntax and standard utilities only in portable scripts.
+   Bash-specific syntax and non-portable extensions are prohibited there.
+3. Keep quoting, expansion, word splitting, pathname expansion,
+   redirections and exit-status handling explicit and correct.
+4. Prefer simple, readable constructions over clever or compressed syntax.
+5. No unnecessary colors, ANSI escapes or terminal assumptions.
+6. Avoid unnecessary dependencies; prefer POSIX utilities when they suffice.
+7. Do not assume GNU-specific options or behavior when a portable
+   alternative exists.
+8. Every script declares its interpreter and portability scope. A script
+   that requires Bash says so and is never presented as POSIX-portable.
+9. AI-generated or AI-modified shell code follows the same rules and is
+   never accepted without technical review and verification. Inspect the
+   exact file after generation — escaping from the generation layer leaks.
+10. Verify with independent implementations: Dash, POSH and Bash in POSIX
+    mode as a complementary check.
+11. Use `checkbashisms` as additional static analysis. It does not replace
+    execution tests and does not prove POSIX compliance.
+12. Verify syntax and runtime behavior; record commands, environment,
+    failures and results. A missing required test tool fails the run —
+    it never becomes a silent skip.
+13. Never claim POSIX compliance or cross-platform compatibility from
+    successful execution in one shell or one operating system.
+
+Evidence: the ShVautt POSIX shell baseline passes 30/30 runtime and 30/30
+syntax checks across Dash, POSH and Bash in POSIX mode, 11/11 checkbashisms
+checks, and 30/30 in Docker pre-validation (Dash, BusyBox ash, BusyBox sh),
+with declared limits: Linux environments and current test coverage only.
 
 ## Failure Modes
 
@@ -82,7 +119,7 @@ printf "%s\n" "Output"
 
 **Bad:** Using `[[ ]]`, arrays, `source`, or process substitution in a script with `#!/bin/sh` shebang
 **Why it's bad:** The script works on systems where `sh` is bash (many Linux distributions) but fails on systems where `sh` is dash (Ubuntu, Debian) or ash (Alpine)
-**Good:** Test scripts with `dash` or `busybox sh` — if it runs there, it is truly POSIX-compliant
+**Good:** Test scripts with independent implementations — dash, POSH and Bash in POSIX mode. Passing there is evidence, not proof: never claim POSIX compliance from a single shell
 
 ### 2. Unquoted Variable Expansions
 
