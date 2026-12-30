@@ -192,7 +192,7 @@ async def get_dashboard():
 - [[PerformanceOptimization]] — Overall performance
 - [[PerformanceProfiling]] — Finding latency sources
 - [[ConnectionPooling]] — Database connection latency
-- [[Caching]] — Reduce latency with cache
+- [[PerformanceCaching]] — Reduce latency with cache
 - [[AsyncIO]] — Concurrent operations
 
 ## Key Takeaways

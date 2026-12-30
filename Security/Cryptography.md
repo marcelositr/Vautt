@@ -16,8 +16,8 @@ tags:
   - DataProtection
 description: The practice and study of techniques for secure communication, including encryption algorithms, key management, and cryptographic protocols.
 prerequisites:
-  - "[[SecurityArchitecture]]"
-  - "[[SecureCoding]]"
+  - SecurityArchitecture
+  - SecureCoding
 estimated_read_time: 8 min
 difficulty: advanced
 ---
@@ -143,13 +143,13 @@ Using `random()` or `Math.random()` instead of cryptographically secure RNGs.
 
 ## Related Topics
 
-- [[TLS]]
+- [[TlsSsl]]
 - [[SecretsManagement]]
 - [[SecurityHeaders]]
-- [[JWT]]
+- [[JWTTokens]]
 - [[ZeroTrust]]
 - [[SecureCoding]]
-- [[Hashing]]
+- [[Cryptography]]
 
 ## Key Takeaways
 

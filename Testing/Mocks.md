@@ -122,6 +122,6 @@ def test_external_api(mock_api):
 - [[TestArchitecture]]
 - [[DependencyInjection]]
 - [[TDD]]
-- [[Fakes]]
-- [[Stubs]]
+- [[TestDoubles]]
+- [[TestDoubles]]
 - [[ContractTesting]]

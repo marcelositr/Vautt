@@ -14,8 +14,8 @@ tags:
 description: The ability to combine small, focused components into larger systems with predictable behavior and minimal integration friction.
 description_pt: A capacidade de combinar componentes pequenos e focados em sistemas maiores com comportamento previsivel e minimo atrito de integracao.
 prerequisites:
-  - [[CodeQuality]]
-  - [[Architecture]]
+  - CodeQuality
+  - Architecture
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

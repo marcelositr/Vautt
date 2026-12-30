@@ -70,7 +70,7 @@ description_pt: Hub de navegação para padrões de arquitetura de software, est
 - [[DistributedSystems]] → [[Concurrency]] → [[Idempotency]]
 - [[CQRS]] → [[EventSourcing]] → [[SQL]] → [[NoSQL]]
 - [[DDD]] → [[DomainModeling]] → [[GRASP]]
-- [[Hexagonal]] → [[DesignPatterns]] → [[UnitTest]]
+- [[Hexagonal]] → [[DesignPatterns]] → [[UnitTesting]]
 - [[RateLimiting]] → [[APIDesign]] → [[SecurityHeaders]]
 - [[Serverless]] → [[CloudComputing]] → [[Monitoring]]
 - [[EventArchitecture]] → [[MessageQueues]] → [[Observability]]

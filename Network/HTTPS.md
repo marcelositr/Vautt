@@ -15,7 +15,7 @@ description: Secure HTTP protocol using TLS encryption for secure communication.
 description_pt: Protocolo HTTP seguro usando criptografia TLS para comunicação segura.
 prerequisites:
   - HTTP
-  - TLSSSL
+  - TlsSsl
 estimated_read_time: 8 min
 difficulty: intermediate
 ---

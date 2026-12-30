@@ -373,7 +373,7 @@ const metrics = {
 - [[ChaosEngineering]]
 - [[CiCd]]
 - [[Alerting]]
-- [[Caching]]
+- [[PerformanceCaching]]
 - [[DatabaseOptimization]]
 
 ## Additional Notes

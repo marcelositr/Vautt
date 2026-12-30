@@ -40,12 +40,12 @@ description_pt: Hub de navegação para protocolos de rede, tecnologias web e se
 ## Cross-Domain Links
 
 - [[HTTP]] → [[REST]] → [[APIDesign]]
-- [[HTTPS]] → [[TlsSsl]] → [[CryptographyBasics]]
+- [[HTTPS]] → [[TlsSsl]] → [[Cryptography]]
 - [[REST]] → [[APIDesign]] → [[GraphQLArchitecture]]
 - [[WebSockets]] → [[RealTimeArchitecture]] → [[EventArchitecture]]
 - [[LoadBalancing]] → [[DistributedSystems]] → [[AutoScaling]]
-- [[CDN]] → [[PerformanceOptimization]] → [[Caching]]
+- [[CDN]] → [[PerformanceOptimization]] → [[PerformanceCaching]]
 - [[DNS]] → [[CloudComputing]] → [[RateLimiting]]
 - [[NetworkSecurity]] → [[Firewall]] → [[ZeroTrust]] → [[SecurityHeaders]]
 - [[VPN]] → [[TlsSsl]] → [[NetworkSecurity]]
-- [[HTTP]] → [[Caching]] → [[PerformanceOptimization]]
+- [[HTTP]] → [[PerformanceCaching]] → [[PerformanceOptimization]]

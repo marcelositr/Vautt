@@ -26,7 +26,7 @@ description: Uma frase que diz o que a nota é e para que serve.
 |---|---|
 | `title` | Nome legível, pode ter espaço e acento. |
 | `layer` | Camada/domínio em minúsculas com `_`: `foundations`, `principles`, `architecture`, `design`, `programming`, `testing`, `quality`, `security`, `devops`, `databases`, `network`, `performance`, `shell_engineering`, `mobile`, `ai_engineering`, `meta`. Camada nova exige registro aqui. |
-| `type` | Um de: `concept`, `pattern`, `practice`, `tool`, `process`, `index`, `decision`. |
+| `type` | Um de: `concept`, `pattern`, `practice`, `tool`, `process`, `index`, `decision`, `standard`, `vulnerability`, `handbook`. |
 | `version` | Semântica simples `MAJOR.MINOR.PATCH`. Mudança de sentido sobe MAJOR; acréscimo sobe MINOR; correção sobe PATCH. |
 | `tags` | Lista com pelo menos uma tag. |
 | `description` | Uma frase. É o que aparece em índice e busca; capriche. |

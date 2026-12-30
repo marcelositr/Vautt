@@ -126,7 +126,7 @@ grep pattern file.txt
 
 - [[BashBestPractices]]
 - [[TextProcessing]]
-- [[TextTools]]
+- [[TextProcessing]]
 - [[CiCd]]
 - [[Docker]]
 - [[Monitoring]]

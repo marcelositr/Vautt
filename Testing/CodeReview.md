@@ -194,14 +194,14 @@ PR: "Refactor everything and add new feature X"
 - [[SecureCoding]] — Security review checklist overlaps heavily with general code review
 - [[OWASPTop10]] — Reference for common vulnerability patterns to check during review
 - [[Refactoring]] — Review often involves refactoring suggestions; separate refactoring PRs from feature PRs
-- [[Design Patterns]] — Recognizing patterns during review helps suggest appropriate abstractions
-- [[Code Smells]] — Identifying code smells is a core review skill
+- [[DesignPatterns]] — Recognizing patterns during review helps suggest appropriate abstractions
+- [[CodeSmells]] — Identifying code smells is a core review skill
 - [[CiCd]] — Code review is a gate in the CI/CD pipeline; automate what you can, review what you cannot
 - [[PreCommitHooks]] — Catch style and formatting issues before the PR is even submitted
 - [[Architecture]] — Review against architectural boundaries; ensure layers and dependencies are respected
 - [[Quality]] — Code review is the primary quality activity; complement with testing and monitoring
 - [[Design]] — Review for design consistency; new code should follow established patterns
-- [[Programming Concurrency]] — Review concurrent code for races, deadlocks, and memory visibility issues
+- [[Concurrency]] — Review concurrent code for races, deadlocks, and memory visibility issues
 - [[Performance]] — Review for performance regressions in hot paths
-- [[AI Code Review]] — AI-assisted review tools can supplement human reviewers but cannot replace them
-- [[Error Handling]] — Review error paths thoroughly; most bugs are in error handling, not the happy path
+- [[AICodeReview]] — AI-assisted review tools can supplement human reviewers but cannot replace them
+- [[ErrorHandling]] — Review error paths thoroughly; most bugs are in error handling, not the happy path

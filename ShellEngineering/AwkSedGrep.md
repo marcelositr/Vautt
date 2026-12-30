@@ -13,8 +13,8 @@ tags:
 description: Advanced text pattern matching and transformation with grep, sed, and awk — the three pillars of Unix text processing.
 description_pt: Correspondência avançada de padrões e transformação com grep, sed e awk — os três pilares do processamento de texto Unix.
 prerequisites:
-  - "[[TextProcessing]]"
-  - "[[Pipelines]]"
+  - TextProcessing
+  - Pipelines
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

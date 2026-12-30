@@ -15,7 +15,7 @@ tags:
 description: Apple's declarative UI framework for building user interfaces across all Apple platforms with a unified, state-driven rendering model.
 description_pt: Framework declarativo da Apple para construcao de interfaces visuais em todas as plataformas Apple.
 prerequisites:
-  - SwiftProgramming
+  - Swift
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

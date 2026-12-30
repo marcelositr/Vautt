@@ -14,8 +14,8 @@ tags:
 description: Managing application configuration separately from code, with versioning, validation, and environment-specific overrides, following the twelve-factor methodology.
 description_pt: Gerenciar configuracao de aplicacao separadamente do codigo, com versionamento, validacao e overrides por ambiente, seguindo metodologia twelve-factor.
 prerequisites:
-  - [[DevOps]]
-  - [[Security]]
+  - DevOps
+  - Security
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

@@ -13,8 +13,8 @@ tags:
 description: Unix text processing tools and pipeline patterns — from basic file operations to advanced pattern matching with grep, sed, and awk.
 description_pt: Ferramentas de processamento de texto Unix e padrões de pipeline — de operações básicas de arquivo a correspondência avançada de padrões com grep, sed e awk.
 prerequisites:
-  - "[[Pipelines]]"
-  - "[[BashBestPractices]]"
+  - Pipelines
+  - BashBestPractices
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

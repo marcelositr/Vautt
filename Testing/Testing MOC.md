@@ -16,13 +16,13 @@ description_pt: Hub de navegação para metodologias de teste, estratégias e ga
 
 ## Methodologies
 
-- [[UnitTest]] — Fundamentals of software testing, types, and strategies
+- [[UnitTesting]] — Fundamentals of software testing, types, and strategies
 - [[TDD]] — Test-Driven Development: write tests before implementation
 - [[BDD]] — Behavior-Driven Development: tests as executable specifications
 
 ## Test Levels
 
-- [[UnitTest]] — Testing individual components in isolation
+- [[UnitTesting]] — Testing individual components in isolation
 - [[IntegrationTesting]] — Testing interactions between components
 - [[AcceptanceTesting]] — Testing system behavior against business requirements
 - [[E2ETesting]] — End-to-end testing of complete user workflows
@@ -43,9 +43,16 @@ description_pt: Hub de navegação para metodologias de teste, estratégias e ga
 - [[TestArchitecture]] — Organizing and structuring test suites
 - [[TestCoverage]] — Measuring how much code is exercised by tests
 
+## More Techniques
+
+- [[InvariantTesting]] — Properties that must always hold
+- [[CodeReview]] — Review as a testing layer
+- [[SecurityTesting]] — Testing the attack surface
+- [[Mocks]] — Test doubles focused on behavior verification
+
 ## Reasoning Path
 
-1. Start with fundamentals: [[UnitTest]]
+1. Start with fundamentals: [[UnitTesting]]
 2. Adopt methodology: [[TDD]] or [[BDD]]
 3. Expand coverage: [[IntegrationTesting]] → [[ContractTesting]] → [[E2ETesting]]
 4. Validate quality: [[MutationTesting]] → [[PropertyTesting]] → [[Fuzzing]]
@@ -57,7 +64,7 @@ description_pt: Hub de navegação para metodologias de teste, estratégias e ga
 
 - [[TDD]] → [[Refactoring]] → [[SOLID]] → [[CodeQuality]]
 - [[BDD]] → [[DomainModeling]] → [[AcceptanceTesting]]
-- [[UnitTest]] → [[TestDoubles]] → [[MobileArchitecture]]
+- [[UnitTesting]] → [[TestDoubles]] → [[MobileArchitecture]]
 - [[IntegrationTesting]] → [[Microservices]] → [[ContractTesting]]
 - [[E2ETesting]] → [[Docker]] → [[CiCd]]
 - [[MutationTesting]] → [[TestCoverage]] → [[QualityGates]]

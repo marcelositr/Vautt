@@ -14,7 +14,7 @@ description: Strategies for evolving database schemas without downtime or data l
 description_pt: Estratégias para evoluir schemas de banco de dados sem downtime ou perda de dados.
 prerequisites:
   - SQL
-  - CI/CD
+  - CiCd
 estimated_read_time: 10 min
 difficulty: intermediate
 ---

@@ -217,7 +217,7 @@ PATCH   # Usually idempotent but depends on implementation
 - [[CiCd]]
 - [[Caching]]
 - [[DatabaseOptimization]]
-- [[FaultTolerance]]
+- [[Resilience]]
 
 ## Key Takeaways
 

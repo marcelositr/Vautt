@@ -14,7 +14,7 @@ tags:
 description: Android's modern declarative UI toolkit for building native interfaces.
 description_pt: toolkit de UI declarativo moderno do Android para construir interfaces nativas.
 prerequisites:
-  - KotlinProgramming
+  - Kotlin
 estimated_read_time: 12 min
 difficulty: intermediate
 ---

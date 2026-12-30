@@ -13,7 +13,7 @@ description: Consistency models and tradeoffs in distributed systems.
 description_pt: Modelos de consistência e tradeoffs em sistemas distribuídos.
 prerequisites:
   - DistributedSystems
-  - CAP
+  - CAPTheorem
 estimated_read_time: 15 min
 difficulty: advanced
 ---

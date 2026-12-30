@@ -12,8 +12,8 @@ tags:
 description: Using AI to generate code as a starting point for human refinement and validation.
 description_pt: Usando IA para gerar código como ponto de partida para refinamento e validação humana.
 prerequisites:
-  - Prompt Engineering
-  - AI-Augmented Development
+  - PromptEngineering
+  - AIAugmentedDevelopment
 estimated_read_time: 10 min
 difficulty: intermediate
 ---

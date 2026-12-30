@@ -226,7 +226,7 @@ interface AppComponent {
 - [[ServiceLocatorAntiPattern]]
 - [[CompositionRoot]]
 - [[FactoryPattern]]
-- [[TestDoublePatterns]]
+- [[TestDoubles]]
 - [[Programming MOC]]
 - [[Architecture MOC]]
 - [[Design MOC]]

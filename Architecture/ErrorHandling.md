@@ -341,7 +341,7 @@ async fn create_order(
 - [[RateLimiting]] — returning proper 429 errors with retry-after headers
 - [[QualityGates]] — requiring error handling tests in CI
 - [[TypeSafety]] — using type systems (Result, Either) to make errors explicit
-- [[API Design]] — standardizing error response formats
+- [[APIDesign]] — standardizing error response formats
 - [[DDD]] — domain errors as part of the ubiquitous language
-- [[Validation]] — distinguishing input validation errors from system errors
+- [[InputValidation]] — distinguishing input validation errors from system errors
 - [[ChaosEngineering]] — proactively testing error handling paths

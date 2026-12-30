@@ -345,7 +345,7 @@ def track_performance(func):
 - [[PerformanceProfiling]]
 - [[LoadTesting]]
 - [[DatabaseOptimization]]
-- [[Caching]]
+- [[PerformanceCaching]]
 - [[Monitoring]]
 - [[Algorithms]]
 - [[Complexity]]

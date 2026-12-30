@@ -18,8 +18,8 @@ tags:
   - AccessControl
 description: Mechanisms that restrict access to resources based on identity, roles, attributes, or policies. Encompasses RBAC, ABAC, DAC, and MAC models.
 prerequisites:
-  - "[[Authentication]]"
-  - "[[IAM]]"
+  - Authentication
+  - IAM
 estimated_read_time: 8 min
 difficulty: intermediate
 ---
@@ -234,7 +234,7 @@ Checking authorization at the UI layer but not at the API or database layer.
 - [[Authentication]]
 - [[IAM]]
 - [[OAuth2]]
-- [[JWT]]
+- [[JWTTokens]]
 - [[ZeroTrust]]
 - [[SecurityArchitecture]]
 - [[SessionManagement]]

@@ -187,7 +187,7 @@ async def authenticate(request: Request, call_next):
 - [[CircuitBreaker]] — Protecting gateway-to-service calls
 - [[RateLimiting]] — Distributing requests across instances
 - [[ServiceMesh]] — Internal service communication vs gateway
-- [[Caching]] — Gateway-level response caching
+- [[PerformanceCaching]] — Gateway-level response caching
 - [[Observability]] — Gateway as observability collection point
 
 ## Key Takeaways

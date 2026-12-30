@@ -287,7 +287,7 @@ def check_password(stored, provided):
 - [[CodeReview]] — Security-focused code review is the most cost-effective security testing activity
 - [[ThreatModeling]] — Proactive identification of attack vectors; guides where to focus security testing
 - [[InputValidation]] — The primary defense against injection attacks; security testing should verify input validation at every entry point
-- [[CI/CD]] — Security testing must be automated in the pipeline; manual testing does not scale
+- [[CiCd]] — Security testing must be automated in the pipeline; manual testing does not scale
 - [[PreCommitHooks]] — Block secrets, detect obvious vulnerabilities, and enforce security standards before code is even committed
 - [[Architecture/ApiGateway]] — The API gateway is a security boundary; test authentication, authorization, rate limiting, and input validation at this layer
 - [[Architecture/RateLimiting]] — Rate limiting is a security control (prevents brute force, DoS); test that it works correctly
@@ -300,5 +300,5 @@ def check_password(stored, provided):
 - [[Databases/SQL]] — SQL injection is the most common web vulnerability; parameterized queries are the primary defense
 - [[Databases/Redis]] — Redis is often exposed without authentication; test that Redis is not publicly accessible and requires AUTH
 - [[Design/Contracts]] — API contracts define the expected input; security testing validates that unexpected inputs are rejected
-- [[AI Code Review]] — AI-assisted code review tools can detect common security patterns but must be supplemented with human review
+- [[AICodeReview]] — AI-assisted code review tools can detect common security patterns but must be supplemented with human review
 - [[AIValidation]] — AI-generated code frequently contains security vulnerabilities (hardcoded secrets, unsafe eval, improper error handling); security testing is essential

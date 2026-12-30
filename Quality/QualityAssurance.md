@@ -14,8 +14,8 @@ tags:
 description: Systematic activities ensuring that quality requirements are met through process definition, testing strategy, defect prevention, and continuous measurement.
 description_pt: Atividades sistematicas garantindo que requisitos de qualidade sejam atendidos atraves de definicao de processo, estrategia de teste, prevencao de defeitos e medicao continua.
 prerequisites:
-  - [[Quality]]
-  - [[Metrics]]
+  - Quality
+  - Metrics
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

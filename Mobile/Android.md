@@ -14,8 +14,8 @@ tags:
 description: Complete Android development guide — architecture (MVVM + Clean Architecture), data layer (Retrofit, Room, WorkManager), and UI (Jetpack Compose).
 description_pt: Guia completo de desenvolvimento Android — arquitetura (MVVM + Clean Architecture), camada de dados (Retrofit, Room, WorkManager) e UI (Jetpack Compose).
 prerequisites:
-  - "[[Kotlin]]"
-  - "[[MobileArchitecture]]"
+  - Kotlin
+  - MobileArchitecture
 estimated_read_time: 20 min
 difficulty: advanced
 ---

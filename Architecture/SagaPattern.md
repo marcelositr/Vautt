@@ -13,9 +13,9 @@ tags:
 description: Pattern for managing distributed transactions across multiple services using compensating actions.
 description_pt: Padrão para gerenciar transações distribuídas entre múltiplos serviços usando ações compensatórias.
 prerequisites:
-  - Distributed Systems
+  - DistributedSystems
   - Microservices
-  - Message Queues
+  - MessageQueues
 estimated_read_time: 15 min
 difficulty: advanced
 ---

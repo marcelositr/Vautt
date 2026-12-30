@@ -122,7 +122,7 @@ def can_access(user, resource):
 - [[OAuth2]]
 - [[JWTTokens]]
 - [[OpenIDConnect]]
-- [[RBAC]]
+- [[AccessControl]]
 - [[InputValidation]]
 - [[SecurityHeaders]]
 - [[APIDesign]]

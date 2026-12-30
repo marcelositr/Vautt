@@ -13,7 +13,7 @@ description: Predicting future resource needs based on growth, load patterns, an
 description_pt: Prevendo necessidades futuras de recursos com base em crescimento, padrões de carga e requisitos de performance.
 prerequisites:
   - Monitoring
-  - Performance Profiling
+  - PerformanceProfiling
 estimated_read_time: 10 min
 difficulty: intermediate
 ---

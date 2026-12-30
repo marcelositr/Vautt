@@ -147,7 +147,7 @@ fn safe_copy(input: &str) -> String {
 
 - [[Security MOC]]
 - [[Concurrency]]
-- [[CryptographyBasics]]
+- [[Cryptography]]
 - [[SecureCoding]]
 - [[VulnerabilityAssessment]]
 

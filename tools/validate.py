@@ -31,7 +31,8 @@ KNOWN_LAYERS = {
     "testing", "quality", "security", "devops", "databases", "network",
     "performance", "shell_engineering", "mobile", "ai_engineering", "meta",
 }
-KNOWN_TYPES = {"concept", "pattern", "practice", "tool", "process", "index", "decision"}
+KNOWN_TYPES = {"concept", "pattern", "practice", "tool", "process", "index",
+               "decision", "standard", "vulnerability", "handbook"}
 KNOWN_PRIORITIES = {"critical", "high", "medium", "low"}
 KNOWN_DIFFICULTIES = {"beginner", "intermediate", "advanced"}
 # Pastas do motor: não são notas do vault e ficam fora da validação de conteúdo.

@@ -13,7 +13,7 @@ tags:
 description: Pattern for preventing cascading failures by stopping requests to failing services.
 description_pt: Padrão para prevenir falhas em cascata parando requisições para serviços com falha.
 prerequisites:
-  - Distributed Systems
+  - DistributedSystems
   - Microservices
 estimated_read_time: 12 min
 difficulty: advanced

@@ -14,8 +14,8 @@ tags:
 description: The degree to which software can be transferred from one environment to another -- OS, architecture, cloud provider, runtime version -- without modification.
 description_pt: O grau em que software pode ser transferido de um ambiente para outro -- SO, arquitetura, provedor de nuvem, versao de runtime -- sem modificacao.
 prerequisites:
-  - [[Architecture]]
-  - [[DevOps]]
+  - Architecture
+  - DevOps
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

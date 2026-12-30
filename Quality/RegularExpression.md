@@ -15,8 +15,8 @@ tags:
 description: Pattern matching language for searching, validating, and transforming text -- with specific attention to correctness, performance, and security implications.
 description_pt: Linguagem de correspondencia de padroes para buscar, validar e transformar texto -- com atencao especifica a correcao, desempenho e implicacoes de seguranca.
 prerequisites:
-  - [[CodeQuality]]
-  - [[Security]]
+  - CodeQuality
+  - Security
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

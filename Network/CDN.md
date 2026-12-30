@@ -158,7 +158,7 @@ metrics.gauge("cdn_bandwidth_mb", bandwidth)
 ## Related Topics
 
 - [[PerformanceOptimization]] — Performance improvement
-- [[Caching]] — Caching strategies
+- [[PerformanceCaching]] — Caching strategies
 - [[NetworkSecurity]] — Secure CDN config
 
 ## Key Takeaways

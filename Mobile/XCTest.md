@@ -393,4 +393,4 @@ final class SearchViewModelTests: XCTestCase {
 - [[Swift]]
 - [[iOSArchitecture]]
 - [[TDD]]
-- [[ContinuousIntegration]]
+- [[CiCd]]

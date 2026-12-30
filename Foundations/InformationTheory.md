@@ -199,7 +199,7 @@ ascii = "hello".encode('ascii') # Fixed for ASCII
 - [[Complexity]]
 - [[Computability]]
 - [[DataStructures]]
-- [[CryptographyBasics]]
+- [[Cryptography]]
 
 ## Key Takeaways
 

@@ -54,6 +54,6 @@ description_pt: Hub de navegação para CI/CD, containers, infraestrutura, monit
 - [[Monitoring]] → [[PerformanceProfiling]] → [[PerformanceOptimization]]
 - [[Logging]] → [[IncidentManagement]] → [[ChaosEngineering]]
 - [[Alerting]] → [[SRE]] (planned) → [[ErrorBudgets]]
-- [[ChaosEngineering]] → [[DistributedSystems]] → [[ResiliencePatterns]]
+- [[ChaosEngineering]] → [[DistributedSystems]] → [[Resilience]]
 - [[ServiceMesh]] → [[ZeroTrust]] → [[TlsSsl]]
 - [[InfrastructureAsCode]] → [[SecretsManagement]] → [[SecurityAudit]]

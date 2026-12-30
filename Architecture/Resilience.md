@@ -18,8 +18,8 @@ tags:
   - DistributedSystems
 description: The ability of a system to absorb shocks, adapt to changing conditions, and continue operating correctly when components fail. Encompasses resilience patterns, fault tolerance, and graceful degradation.
 prerequisites:
-  - "[[DistributedSystems]]"
-  - "[[ErrorHandling]]"
+  - DistributedSystems
+  - ErrorHandling
 estimated_read_time: 10 min
 difficulty: advanced
 ---

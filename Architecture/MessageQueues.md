@@ -13,8 +13,8 @@ tags:
 description: Asynchronous communication pattern using message brokers for decoupled, reliable service communication.
 description_pt: Padrão de comunicação assíncrona usando brokers de mensagens para comunicação desacoplada e confiável entre serviços.
 prerequisites:
-  - Distributed Systems
-  - Event Architecture
+  - DistributedSystems
+  - EventArchitecture
 estimated_read_time: 15 min
 difficulty: advanced
 ---

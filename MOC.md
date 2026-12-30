@@ -56,13 +56,13 @@ HTTP, HTTPS, REST, WebSockets, DNS, firewall, VPN, network security.
 ### [[Performance MOC|Performance]]
 Performance profiling, optimization, load testing, caching, connection pooling, memory management, latency optimization.
 
-### [[ShellEngineering MOC|Shell Engineering]]
+### [[Shell Engineering MOC|Shell Engineering]]
 Bash best practices, POSIX shell, pipelines, text processing, awk/sed/grep, environment variables, exit status, job control.
 
 ### [[Mobile MOC|Mobile]]
 Android, iOS, React Native, cross-platform, Jetpack Compose, SwiftUI, mobile architecture, mobile testing.
 
-### [[AIEngineering MOC|AI Engineering]]
+### [[AI Engineering MOC|AI Engineering]]
 Prompt engineering, AI code review, AI validation, hallucination detection, human verification, AI-augmented development.
 
 ## Cross-Domain Reasoning Paths
@@ -70,7 +70,7 @@ Prompt engineering, AI code review, AI validation, hallucination detection, huma
 - **Build a system:** [[Foundations MOC]] → [[Principles MOC]] → [[Architecture MOC]] → [[Design MOC]] → [[Programming MOC]] → [[Testing MOC]] → [[DevOps MOC]]
 - **Secure a system:** [[Security MOC]] → [[Network MOC]] → [[Architecture MOC]] → [[DevOps MOC]] → [[Testing MOC]]
 - **Scale a system:** [[Architecture MOC]] → [[Databases MOC]] → [[Partitioning]] → [[Performance MOC]] → [[DevOps MOC]] → [[Network MOC]]
-- **Ship reliably:** [[DevOps MOC]] → [[Testing MOC]] → [[Quality MOC]] → [[ShellEngineering MOC]]
+- **Ship reliably:** [[DevOps MOC]] → [[Testing MOC]] → [[Quality MOC]] → [[Shell Engineering MOC]]
 - **AI-assisted workflow:** [[AI Engineering MOC]] → [[Testing MOC]] → [[Quality MOC]] → [[Programming MOC]]
 - **Distributed coordination:** [[StateMachines]] → [[LeaderElection]] → [[Consensus]] → [[ClockSkew]] → [[Consistency]]
 - **Data at scale:** [[Partitioning]] → [[MemoryModels]] → [[DistributedTransactions]] → [[SagaPattern]]

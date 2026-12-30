@@ -20,8 +20,8 @@ tags:
   - UnitTesting
 description: Test replacements for real dependencies: dummies, stubs, spies, fakes, and mocks. Understanding when to use each type and the tradeoffs involved.
 prerequisites:
-  - "[[UnitTest]]"
-  - "[[TestArchitecture]]"
+  - UnitTesting
+  - TestArchitecture
 estimated_read_time: 8 min
 difficulty: intermediate
 ---
@@ -338,7 +338,7 @@ Test doubles that maintain state across test runs.
 
 ## Related Topics
 
-- [[UnitTest]]
+- [[UnitTesting]]
 - [[TestArchitecture]]
 - [[IntegrationTesting]]
 - [[ContractTesting]]
