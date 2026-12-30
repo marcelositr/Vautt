@@ -190,4 +190,3 @@ class OrderPrinter:
 - Best practice: evaluate smells in context (importance, stability, likelihood of change), address them when they impede change, and ensure test coverage before refactoring
 - Related: anti-patterns, refactoring, code quality, test-driven development
 
-## Additional Notes

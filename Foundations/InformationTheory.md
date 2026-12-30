@@ -211,7 +211,6 @@ ascii = "hello".encode('ascii') # Fixed for ASCII
 - Best practice: check data entropy before compressing, use lossless compression for exact-reconstruction requirements, always include error detection for data in transit, and use cryptographically secure RNGs for security-related randomness
 - Related: complexity, computability, data structures, cryptography basics
 
-## Additional Notes
 
 ## Examples
 

@@ -1,6 +1,6 @@
 ---
 title: Android
-title_pt: Desenvolvimento Android
+title_pt: Android — Visão Geral
 layer: mobile
 type: concept
 priority: high

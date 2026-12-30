@@ -293,4 +293,3 @@ class PaymentGatewayV2(Protocol):
 - Best practice: define contracts before implementation using explicit specs (OpenAPI, IDLs), version contracts, test compliance in CI/CD, and maintain backward compatibility with deprecation periods
 - Related: contract testing, API design, idempotency, microservices
 
-## Additional Notes

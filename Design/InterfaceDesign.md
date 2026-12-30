@@ -237,4 +237,3 @@ class UserService:
 - Best practice: use clear descriptive naming, document preconditions and postconditions, establish consistent error handling, provide sensible defaults, and apply Interface Segregation Principle
 - Related: API design, abstraction, coupling, hexagonal architecture
 
-## Additional Notes

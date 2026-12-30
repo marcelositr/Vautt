@@ -434,4 +434,3 @@ class PostgresUserRepository(UserRepository): ...
 - Best practice: apply SOLID proportionally to system complexity, program to interfaces, use constructor injection, ensure subclasses honor parent contracts, and split fat interfaces into client-specific ones
 - Related: coupling, cohesion, design patterns, refactoring, GRASP, modularity, separation of concerns
 
-## Additional Notes

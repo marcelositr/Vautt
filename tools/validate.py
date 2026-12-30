@@ -233,6 +233,23 @@ def validate(root: Path) -> Report:
                 report.error(str(moc.path),
                              f"não lista [[{note.name}]] do próprio domínio")
 
+    # Alcancabilidade: toda nota precisa ser alcançável a partir do MOC
+    # raiz seguindo wikilinks. Nota que o mapa não alcança não existe
+    # para quem navega.
+    if "MOC" in by_name:
+        seen, stack = set(), ["MOC"]
+        while stack:
+            current = stack.pop()
+            if current in seen or current not in by_name:
+                continue
+            seen.add(current)
+            stack.extend(link_target(raw)
+                         for _, raw in by_name[current][0].links)
+        for note in notes:
+            if note.name not in seen:
+                report.error(str(note.path),
+                             "inalcançável a partir do MOC raiz")
+
     for note in notes:
         is_index = note.frontmatter.get("type") == "index" or "MOC" in note.name
         if note.name not in linked_names and not is_index:

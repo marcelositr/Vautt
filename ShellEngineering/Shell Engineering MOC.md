@@ -14,6 +14,8 @@ description_pt: Hub de navegação para scripting de shell, processamento de tex
 
 # Shell Engineering MOC
 
+Domain overview: [[ShellEngineering]]
+
 ## Shell Fundamentals
 
 - [[POSIXShell]] — Portable shell scripting following POSIX standards

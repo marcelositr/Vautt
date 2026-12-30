@@ -1,6 +1,6 @@
 ---
 title: iOS
-title_pt: Desenvolvimento iOS
+title_pt: iOS — Visão Geral
 layer: mobile
 type: concept
 priority: high

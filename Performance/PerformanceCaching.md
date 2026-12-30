@@ -1,6 +1,6 @@
 ---
 title: Performance Caching
-title_pt: Cache
+title_pt: Cache de Performance
 layer: performance
 type: concept
 priority: high

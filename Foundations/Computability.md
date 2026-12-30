@@ -187,7 +187,6 @@ def brute_force_tsp(cities, distance_fn):
 - Best practice: recognize problem complexity classes early, use approximation algorithms and heuristics for NP-hard problems, accept "good enough" solutions for large inputs, and design tools with realistic expectations about undecidable problems
 - Related: complexity, algorithms, information theory, systems thinking
 
-## Additional Notes
 
 ## Examples
 

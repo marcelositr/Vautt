@@ -337,4 +337,3 @@ Need graph traversal? → Adjacency List
 - Best practice: match data structure to most frequent operations, use built-in collections before custom implementations, consider memory overhead, and use immutable keys in hash tables
 - Related: algorithms, complexity, caching, SQL, NoSQL, database optimization
 
-## Additional Notes

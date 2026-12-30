@@ -14,6 +14,8 @@ description_pt: Hub de navegação para desenvolvimento assistido por IA, engenh
 
 # AI Engineering MOC
 
+Domain overview: [[AIEngineering]]
+
 ## AI-Assisted Development
 
 - [[AIAugmentedDevelopment]] — Using AI to enhance the entire software development lifecycle

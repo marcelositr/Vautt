@@ -14,6 +14,8 @@ description_pt: Hub de navegação para fundamentos de ciência da computação 
 
 # Foundations MOC
 
+Domain overview: [[Foundations]]
+
 ## Core Concepts
 
 - [[Abstraction]] — Managing complexity through layered simplification

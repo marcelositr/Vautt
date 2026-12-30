@@ -63,8 +63,8 @@ class ValidateTest(unittest.TestCase):
         self.assertTrue(any("sem frontmatter" in e for e in report.errors))
 
     def test_orphan_is_warning_not_error(self):
-        write_note(self.root, "MOC.md", "Nada aqui.", type="index", layer="meta")
-        write_note(self.root, "Domain/Alpha.md", "Sozinha.")
+        write_note(self.root, "Domain/Alpha.md", "Veja [[Beta]].")
+        write_note(self.root, "Domain/Beta.md", "Sozinha.")
         report = validate.validate(self.root)
         self.assertEqual(report.errors, [])
         self.assertTrue(any("órfã" in w for w in report.warnings))
@@ -83,6 +83,13 @@ class ValidateTest(unittest.TestCase):
         write_note(self.root, "Domain/Alpha.md", "Veja [[Domain MOC]].")
         report = validate.validate(self.root)
         self.assertTrue(any("não lista" in e for e in report.errors))
+
+    def test_unreachable_note_is_error(self):
+        write_note(self.root, "MOC.md", "Mapa sem links.", type="index",
+                   layer="meta")
+        write_note(self.root, "Domain/Alpha.md", "Veja [[MOC]].")
+        report = validate.validate(self.root)
+        self.assertTrue(any("inalcançável" in e for e in report.errors))
 
     def test_missing_prerequisite_is_error(self):
         write_note(self.root, "Alpha.md", "Texto.")

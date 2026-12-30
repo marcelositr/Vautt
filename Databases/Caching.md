@@ -1,6 +1,6 @@
 ---
 title: Caching
-title_pt: Cache
+title_pt: Cache em Banco de Dados
 layer: databases
 type: concept
 priority: medium

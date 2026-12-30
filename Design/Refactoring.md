@@ -222,4 +222,3 @@ def test_refactoring():
 - Best practice: write characterization tests first, make small incremental changes with individual commits, run tests after every step, and never mix refactoring with behavior changes
 - Related: design patterns, code quality, technical debt, cyclomatic complexity, unit testing, cohesion, coupling
 
-## Additional Notes

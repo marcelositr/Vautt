@@ -224,4 +224,3 @@ def calculate_order():
 - Best practice: use anti-pattern awareness as a discussion lens in code reviews, analyze root causes before refactoring, and track remediation in the backlog with priority
 - Related: code smells, refactoring, design patterns, code quality
 
-## Additional Notes

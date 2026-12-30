@@ -302,4 +302,3 @@ def bubble_sort(arr):
 - Best practice: analyze both time and space complexity, consider worst/average/best cases, profile real performance before optimizing, and choose algorithms based on expected data scale
 - Related: algorithms, data structures, performance optimization, profiling, cyclomatic complexity, caching
 
-## Additional Notes
