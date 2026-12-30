@@ -40,8 +40,8 @@ MOTOR_FILES = [
 
 DEFAULT_DOMAINS = ["Fundamentos", "Operacao", "Arquivo"]
 BASE_VERSION = "0.1.0"
-RESERVED_DOMAINS = {"Moc", "Readme", "Agents", "License", "Inbox",
-                    "Templates", "Tools", "Docs"}
+RESERVED_DOMAINS = {"moc", "readme", "agents", "license", "inbox",
+                    "templates", "tools", "docs"}
 
 
 def domain_name(raw: str) -> str:
@@ -120,7 +120,7 @@ See the [[{domain} MOC]] for the complete topic index.
 def domain_moc(domain: str) -> str:
     return f"""---
 title: {domain} MOC
-layer: meta
+layer: {layer_name(domain)}
 type: index
 version: 1.0.0
 tags:
@@ -243,7 +243,7 @@ def init(dest: Path, name: str, domains: list, force: bool = False,
     source = Path(__file__).resolve().parent.parent
     if len(set(domains)) != len(domains):
         raise ValueError(f"domínios duplicados: {domains}")
-    reserved = RESERVED_DOMAINS.intersection(domains)
+    reserved = RESERVED_DOMAINS.intersection(d.lower() for d in domains)
     if reserved:
         raise ValueError(f"nome de domínio reservado: {sorted(reserved)}")
     if dest.exists() and any(dest.iterdir()) and not force:

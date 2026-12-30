@@ -50,6 +50,10 @@ description_pt: Hub de navegação para metodologias de teste, estratégias e ga
 - [[SecurityTesting]] — Testing the attack surface
 - [[Mocks]] — Test doubles focused on behavior verification
 
+## Also in this domain
+
+- [[Testing]] — Overview of software testing methodologies and practices.
+
 ## Reasoning Path
 
 1. Start with fundamentals: [[UnitTesting]]

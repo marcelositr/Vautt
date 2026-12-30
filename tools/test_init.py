@@ -54,6 +54,12 @@ class InitTest(unittest.TestCase):
         license_text = (self.dest / "LICENSE").read_text(encoding="utf-8")
         self.assertIn("Copyright (c) Fulana de Tal", license_text)
 
+    def test_reserved_domain_names_are_refused_any_case(self):
+        for raw in ("MOC", "README", "Agents", "inbox"):
+            with self.assertRaises(ValueError):
+                bootstrap.init(self.dest, "Base",
+                               [bootstrap.domain_name(raw)])
+
     def test_domain_name_sanitizes(self):
         self.assertEqual(bootstrap.domain_name("minha área"), "MinhaArea")
         self.assertEqual(bootstrap.layer_name("MinhaArea"), "minha_area")

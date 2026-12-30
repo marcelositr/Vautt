@@ -36,6 +36,12 @@ description_pt: Hub de navegação para CI/CD, containers, infraestrutura, monit
 - [[IncidentManagement]] — Structured process for responding to and resolving incidents
 - [[ChaosEngineering]] — Proactively testing system resilience through controlled experiments
 
+## Also in this domain
+
+- [[DisasterRecovery]] — Strategies and procedures for recovering systems after catastrophic failures.
+- [[PreCommitHooks]] — Automated checks that run before code is committed: linting, formatting, tests, and security scans.
+- [[Tracing]] — Tracking requests as they flow through distributed services to understand latency and failure paths.
+
 ## Reasoning Path
 
 1. Automate delivery: [[CiCd]] → [[GitOps]] → [[InfrastructureAsCode]]

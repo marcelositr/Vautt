@@ -1,7 +1,7 @@
 ---
 title: Domain MOC
 title_pt: Domínio — Mapa de Conteúdo
-layer: meta
+layer: architecture  # layer do domínio deste MOC
 type: index
 version: 1.0.0
 tags:

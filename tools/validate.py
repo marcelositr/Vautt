@@ -220,6 +220,19 @@ def validate(root: Path) -> Report:
                 report.error(str(note.path),
                              f"pré-requisito inexistente: '{prerequisite}'")
 
+    # Cobertura de mapa: nota em pasta com MOC precisa estar listada nele.
+    # Quem navega pelo mapa não encontra o que o mapa não lista.
+    for moc in notes:
+        if not moc.name.endswith(" MOC"):
+            continue
+        folder = moc.path.parent
+        listed = {link_target(raw) for _, raw in moc.links}
+        for note in notes:
+            if note.path.parent == folder and note is not moc \
+                    and note.name not in listed:
+                report.error(str(moc.path),
+                             f"não lista [[{note.name}]] do próprio domínio")
+
     for note in notes:
         is_index = note.frontmatter.get("type") == "index" or "MOC" in note.name
         if note.name not in linked_names and not is_index:

@@ -24,6 +24,13 @@ description_pt: Hub de navegação para tecnologias de banco de dados, otimizaç
 - [[DatabaseOptimization]] — Techniques for improving query performance and database efficiency
 - [[Caching]] — Storing frequently accessed data in fast-access memory layers
 
+## Also in this domain
+
+- [[BackupAndRecovery]] — Strategies for protecting data through backups and ensuring reliable recovery: full, incremental, differential, point-in-time recovery, and disaster recovery procedures.
+- [[Partitioning]] — Horizontal data distribution strategy that splits a dataset across multiple nodes (shards) to achieve scale-out reads/writes, storage capacity, and fault isolation.
+- [[Redis]] — An in-memory data store used as database, cache, and message broker with sub-millisecond latency, supporting rich data structures and persistence options.
+- [[SchemaEvolution]] — Strategies for evolving database schemas without downtime or data loss.
+
 ## Reasoning Path
 
 1. Choose technology: [[SQL]] vs [[NoSQL]] based on consistency, scalability, and query needs

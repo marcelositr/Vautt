@@ -50,6 +50,11 @@ description_pt: Hub de navegação para plataformas de desenvolvimento mobile, a
 - [[Coroutines]] — Kotlin structured concurrency
 - [[Combine]] — Swift reactive programming framework
 
+## Also in this domain
+
+- [[AndroidDevelopment]] — Android app development with Kotlin, Jetpack Compose, and Android SDK.
+- [[iOSDevelopment]] — iOS app development with Swift, SwiftUI, and Xcode including UIKit fundamentals.
+
 ## Reasoning Path
 
 1. Choose platform: [[Android]] vs [[iOS]] vs [[CrossPlatform]]

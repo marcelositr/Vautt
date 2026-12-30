@@ -24,6 +24,16 @@ description_pt: Hub de navegação para fundamentos de ciência da computação 
 - [[InformationTheory]] — Quantification, storage, and transmission of information
 - [[SystemsThinking]] — Holistic analysis of complex systems and their interconnections
 
+## Also in this domain
+
+- [[BigO]] — Mathematical notation describing the upper bound of an algorithm time or space complexity as input grows.
+- [[DynamicProgramming]] — Solving complex problems by breaking them into overlapping subproblems and storing intermediate results to avoid redundant computation.
+- [[FormalVerification]] — Using mathematical methods to prove the correctness of algorithms, protocols, and systems -- going beyond testing to establish guarantees.
+- [[GraphTheory]] — The study of graphs as mathematical structures: traversal, shortest paths, connectivity, flow, and coloring -- with direct applications in systems engineering.
+- [[Reproducibility]] — The ability to obtain the same results when repeating an experiment or computation with the same inputs -- a cornerstone of engineering rigor.
+- [[Searching]] — Algorithms for finding elements or determining membership in data structures: linear, binary, interpolation, hash-based, and tree-based search with their complexity guarantees.
+- [[Sorting]] — Algorithms for ordering data: comparison-based and non-comparison-based sorts, stability, in-place operation, and the Omega(n log n) lower bound.
+
 ## Reasoning Path
 
 1. Start with [[Abstraction]] — understand how to manage complexity

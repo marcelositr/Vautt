@@ -54,6 +54,20 @@ description_pt: Hub de navegação para padrões de arquitetura de software, est
 - [[RateLimiting]] — Controlling request throughput to protect systems
 - [[DDD]] — Domain-Driven Design — aligning software with business domain
 
+## Also in this domain
+
+- [[AutoScaling]] — Automatically adjusting compute resources based on demand to maintain SLOs and optimize infrastructure costs.
+- [[BulkheadPattern]] — Isolating elements of a system into separate resource pools so that failures in one pool do not cascade to others.
+- [[CAPTheorem]] — The CAP theorem constrains what distributed systems can guarantee during network partitions — you cannot simultaneously have Consistency, Availability, and Partition Tolerance.
+- [[ClockSkew]] — The phenomenon where clocks on different machines in a distributed system diverge, making it impossible to determine the true ordering of events. Logical clocks (Lamport, Vector) provide ordering without physical time.
+- [[ErrorHandling]] — Systematic strategies for detecting, classifying, reporting, and recovering from errors across all layers of a software system.
+- [[LeaderElection]] — Algorithm by which a group of nodes in a distributed system selects one node as coordinator/leader to manage shared resources, coordinate writes, or act as primary.
+- [[MVVM]] — Model-View-ViewModel architectural pattern that separates UI rendering from business logic through a testable, state-driven presentation layer.
+- [[MemoryModels]] — Formal specification of how threads/processes observe memory operations — defines what reorderings are allowed, when writes become visible, and how synchronization establishes ordering.
+- [[Resilience]] — The ability of a system to absorb shocks, adapt to changing conditions, and continue operating correctly when components fail. Encompasses resilience patterns, fault tolerance, and graceful degradation.
+- [[RetryPattern]] — Automatically retrying failed operations to handle transient faults, with exponential backoff, jitter, and proper idempotency guarantees.
+- [[StateMachines]] — Formal model of computation using states and transitions — essential for reasoning about systems with stateful behavior, protocols, workflows, and UI.
+
 ## Reasoning Path
 
 1. Start simple with [[Monoliths]] → understand when to evolve

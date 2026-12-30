@@ -77,6 +77,13 @@ class ValidateTest(unittest.TestCase):
         report = validate.validate(self.root)
         self.assertTrue(any("aegis.json" in e for e in report.errors))
 
+    def test_note_missing_from_domain_moc_is_error(self):
+        write_note(self.root, "Domain/Domain MOC.md", "Mapa vazio.",
+                   type="index")
+        write_note(self.root, "Domain/Alpha.md", "Veja [[Domain MOC]].")
+        report = validate.validate(self.root)
+        self.assertTrue(any("não lista" in e for e in report.errors))
+
     def test_missing_prerequisite_is_error(self):
         write_note(self.root, "Alpha.md", "Texto.")
         path = self.root / "Alpha.md"
