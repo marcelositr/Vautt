@@ -133,7 +133,7 @@ def collect_notes(root: Path) -> list:
     return notes
 
 
-def extra_layers(root: Path) -> set:
+def extra_layers(root: Path, report: Report) -> set:
     """Camadas próprias do vault, declaradas em aegis.json na raiz.
 
     É assim que um domínio novo entra no contrato sem editar o validador:
@@ -144,7 +144,8 @@ def extra_layers(root: Path) -> set:
         return set()
     try:
         data = json.loads(config.read_text(encoding="utf-8"))
-    except (ValueError, OSError):
+    except (ValueError, OSError) as exc:
+        report.error("aegis.json", f"configuração inválida: {exc}")
         return set()
     layers = data.get("layers") or []
     return {str(layer) for layer in layers}
@@ -179,7 +180,7 @@ def check_frontmatter(note: Note, report: Report, known_layers: set) -> None:
 def validate(root: Path) -> Report:
     report = Report()
     notes = collect_notes(root)
-    known_layers = KNOWN_LAYERS | extra_layers(root)
+    known_layers = KNOWN_LAYERS | extra_layers(root, report)
 
     by_name: dict = defaultdict(list)
     by_path: dict = {}

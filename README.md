@@ -54,10 +54,11 @@ reprova — e que o próximo leitor, humano ou IA, não consegue usar.
 
 ## Estado
 
-Branch `base-reproduzivel`: restaurando a casca (README, licença, templates),
-congelando o contrato e ligando o validador sobre o vault existente. O conteúdo
-das notas é a base de exemplo; a destilação e a correção dos links apontados
-pelo validador vêm em seguida, com relatório na mão.
+Branch `base-reproduzivel`: casca restaurada, contrato congelado, validador
+verde sobre o vault inteiro (260 notas, 0 erros, 0 avisos) e bootstrap
+`tools/init.py` provado em diretório limpo. O conteúdo das notas é a base de
+exemplo; destilação de conteúdo é o próximo passo, e o merge na `main` é
+decisão do dono do repositório.
 
 ## Licença
 

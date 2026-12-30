@@ -10,8 +10,8 @@ validador e este bootstrap), MOC raiz, um stub e um MOC por domínio e uma
 inbox de captura. Não copia nenhuma nota de conteúdo da base de origem:
 domínio novo nasce vazio, pronto para a primeira nota de verdade.
 
-Recusa destino existente e não vazio, salvo com --force (que só sobrescreve
-os arquivos do esqueleto, nunca apaga o resto).
+Recusa destino existente e não vazio, salvo com --force, que apenas completa
+o esqueleto: arquivo que já existe nunca é sobrescrito nem apagado.
 Somente biblioteca padrão do Python 3.
 """
 
@@ -26,7 +26,6 @@ import unicodedata
 from pathlib import Path
 
 MOTOR_FILES = [
-    "LICENSE",
     ".gitignore",
     "docs/CONTRATO.md",
     "docs/REPRODUZIR.md",
@@ -40,6 +39,9 @@ MOTOR_FILES = [
 ]
 
 DEFAULT_DOMAINS = ["Fundamentos", "Operacao", "Arquivo"]
+BASE_VERSION = "0.1.0"
+RESERVED_DOMAINS = {"Moc", "Readme", "Agents", "License", "Inbox",
+                    "Templates", "Tools", "Docs"}
 
 
 def domain_name(raw: str) -> str:
@@ -56,9 +58,38 @@ def layer_name(domain: str) -> str:
     return re.sub(r"(?<!^)(?=[A-Z])", "_", domain).lower()
 
 
-def write(path: Path, text: str) -> None:
+def write(path: Path, text: str) -> bool:
+    """Escreve só se não existir. Bootstrap não come dado de ninguém."""
+    if path.exists():
+        return False
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
+    return True
+
+
+def license_text(owner: str) -> str:
+    return f"""MIT License
+
+Copyright (c) {owner}
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+"""
 
 
 def stub(domain: str) -> str:
@@ -207,8 +238,14 @@ Volte pelo [[MOC]].
 """
 
 
-def init(dest: Path, name: str, domains: list, force: bool = False) -> list:
+def init(dest: Path, name: str, domains: list, force: bool = False,
+         owner: str = None) -> list:
     source = Path(__file__).resolve().parent.parent
+    if len(set(domains)) != len(domains):
+        raise ValueError(f"domínios duplicados: {domains}")
+    reserved = RESERVED_DOMAINS.intersection(domains)
+    if reserved:
+        raise ValueError(f"nome de domínio reservado: {sorted(reserved)}")
     if dest.exists() and any(dest.iterdir()) and not force:
         raise FileExistsError(
             f"destino já existe e não está vazio: {dest} (use --force)")
@@ -218,11 +255,13 @@ def init(dest: Path, name: str, domains: list, force: bool = False) -> list:
         origin = source / relative
         if origin.exists():
             target = dest / relative
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(origin, target)
-            created.append(relative)
+            if not target.exists():
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(origin, target)
+                created.append(relative)
 
     files = {
+        "LICENSE": license_text(owner or name),
         "README.md": readme(name),
         "AGENTS.md": agents(name),
         "MOC.md": root_moc(name, domains),
@@ -232,13 +271,15 @@ def init(dest: Path, name: str, domains: list, force: bool = False) -> list:
         files[f"{domain}.md"] = stub(domain)
         files[f"{domain}/{domain} MOC.md"] = domain_moc(domain)
     for relative, text in files.items():
-        write(dest / relative, text)
-        created.append(relative)
+        if write(dest / relative, text):
+            created.append(relative)
 
     # Camadas dos domínios novos entram no contrato sem editar o validador.
-    config = {"name": name, "layers": [layer_name(d) for d in domains]}
-    write(dest / "aegis.json", json.dumps(config, indent=2) + "\n")
-    created.append("aegis.json")
+    config = {"name": name,
+              "base": {"name": "aegis-cos", "version": BASE_VERSION},
+              "layers": [layer_name(d) for d in domains]}
+    if write(dest / "aegis.json", json.dumps(config, indent=2) + "\n"):
+        created.append("aegis.json")
     return sorted(created)
 
 
@@ -250,13 +291,17 @@ def main(argv=None) -> int:
                         help="nome da base nova")
     parser.add_argument("--domains", default=",".join(DEFAULT_DOMAINS),
                         help="domínios separados por vírgula")
+    parser.add_argument("--owner", default=None,
+                        help="titular da licença do vault novo (padrão: --name)")
     parser.add_argument("--force", action="store_true",
-                        help="sobrescreve o esqueleto em destino não vazio")
+                        help="completa o esqueleto em destino não vazio, "
+                             "sem sobrescrever arquivo existente")
     args = parser.parse_args(argv)
 
     try:
         domains = [domain_name(d) for d in args.domains.split(",") if d.strip()]
-        created = init(Path(args.dest), args.name, domains, args.force)
+        created = init(Path(args.dest), args.name, domains, args.force,
+                       owner=args.owner)
     except (ValueError, FileExistsError) as exc:
         print(f"erro: {exc}", file=sys.stderr)
         return 2

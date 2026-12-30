@@ -69,6 +69,14 @@ class ValidateTest(unittest.TestCase):
         self.assertEqual(report.errors, [])
         self.assertTrue(any("órfã" in w for w in report.warnings))
 
+    def test_invalid_aegis_json_is_error_not_silence(self):
+        write_note(self.root, "MOC.md", "Veja [[Alpha]].", type="index",
+                   layer="meta")
+        write_note(self.root, "Domain/Alpha.md", "Veja [[MOC]].")
+        (self.root / "aegis.json").write_text("{quebrado", encoding="utf-8")
+        report = validate.validate(self.root)
+        self.assertTrue(any("aegis.json" in e for e in report.errors))
+
     def test_missing_prerequisite_is_error(self):
         write_note(self.root, "Alpha.md", "Texto.")
         path = self.root / "Alpha.md"

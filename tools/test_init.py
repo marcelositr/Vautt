@@ -39,6 +39,21 @@ class InitTest(unittest.TestCase):
         # E o arquivo de quem já estava lá continua intacto.
         self.assertEqual((self.dest / "algo.txt").read_text(), "meu")
 
+    def test_force_never_overwrites_existing_files(self):
+        bootstrap.init(self.dest, "Base", ["Radio"])
+        moc = self.dest / "MOC.md"
+        moc.write_text("mapa que eu construí", encoding="utf-8")
+        created = bootstrap.init(self.dest, "Base", ["Radio", "Arquivo"],
+                                 force=True)
+        self.assertEqual(moc.read_text(encoding="utf-8"),
+                         "mapa que eu construí")
+        self.assertIn("Arquivo.md", created)
+
+    def test_license_belongs_to_new_owner(self):
+        bootstrap.init(self.dest, "Base", ["Radio"], owner="Fulana de Tal")
+        license_text = (self.dest / "LICENSE").read_text(encoding="utf-8")
+        self.assertIn("Copyright (c) Fulana de Tal", license_text)
+
     def test_domain_name_sanitizes(self):
         self.assertEqual(bootstrap.domain_name("minha área"), "MinhaArea")
         self.assertEqual(bootstrap.layer_name("MinhaArea"), "minha_area")
