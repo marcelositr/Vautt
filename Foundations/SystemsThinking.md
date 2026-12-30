@@ -3,11 +3,10 @@ title: Systems Thinking
 title_pt: Pensamento Sistêmico
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Foundations
-  - SystemsThinking
 description: Holistic approach to analyzing and improving complex systems by understanding interconnections.
 description_pt: Abordagem holística para analisar e melhorar sistemas complexos entendendo interconexões.
 prerequisites: []

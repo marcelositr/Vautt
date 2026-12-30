@@ -3,12 +3,11 @@ title: Performance Caching
 title_pt: Cache de Performance
 layer: performance
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Performance
   - Caching
-  - Storage
 description: Techniques for storing frequently accessed data to reduce latency.
 description_pt: Técnicas para armazenar dados frequentemente acessados para reduzir latência.
 prerequisites:

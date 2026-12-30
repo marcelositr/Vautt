@@ -3,11 +3,10 @@ title: Test Architecture
 title_pt: Arquitetura de Testes
 layer: testing
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Testing
-  - TestArchitecture
 description: Organizing and structuring tests for maintainability and scalability.
 description_pt: Organizando e estruturando testes para manutenibilidade e escalabilidade.
 prerequisites: []

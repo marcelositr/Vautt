@@ -3,11 +3,10 @@ title: Zero Trust
 title_pt: Zero Trust
 layer: security
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Security
-  - ZeroTrust
   - Architecture
 description: Security model that assumes no implicit trust.
 description_pt: Modelo de segurança que não assume confiança implícita.

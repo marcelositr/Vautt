@@ -3,7 +3,7 @@ title: DistributedTransactions
 title_pt: Transações Distribuídas
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 tags:
   - Architecture
@@ -13,7 +13,6 @@ description: Managing transactions across multiple services or databases.
 description_pt: Gerenciando transações através de múltiplos serviços ou bancos de dados.
 prerequisites:
   - DistributedSystems
-  - EventArchitecture
   - Microservices
 estimated_read_time: 15 min
 difficulty: advanced

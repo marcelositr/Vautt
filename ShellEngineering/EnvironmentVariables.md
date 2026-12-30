@@ -3,11 +3,10 @@ title: Environment Variables
 title_pt: Variáveis de Ambiente
 layer: shell_engineering
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - ShellEngineering
-  - EnvironmentVariables
 description: Using and managing environment variables in shell scripts.
 description_pt: Usando e gerenciando variáveis de ambiente em scripts shell.
 prerequisites: []

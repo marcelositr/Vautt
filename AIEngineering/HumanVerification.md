@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - AIEngineering
-  - HumanVerification
 description: Practices for incorporating human oversight in AI-assisted workflows to ensure accuracy and accountability.
 description_pt: Práticas para incorporar supervisão humana em fluxos de trabalho assistidos por IA para garantir acurácia e responsabilidade.
 prerequisites: []

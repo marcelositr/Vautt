@@ -5,7 +5,6 @@ layer: ai_engineering
 type: index
 version: 1.0.0
 tags:
-  - AI
   - MOC
   - Index
 description: Navigation hub for AI-assisted development, prompt engineering, and AI validation.

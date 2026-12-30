@@ -8,8 +8,6 @@ tags:
   - Testing
   - Security
   - Fuzzing
-  - VulnerabilityAssessment
-  - AppSec
 description: Systematic testing to identify vulnerabilities, verify security controls, and ensure the system resists adversarial manipulation across the full attack surface.
 ---
 

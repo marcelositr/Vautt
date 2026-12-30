@@ -3,14 +3,12 @@ title: Configuration Management
 title_pt: Gerenciamento de Configuracao
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
-  - Configuration
   - DevOps
   - Security
-  - TwelveFactor
 description: Managing application configuration separately from code, with versioning, validation, and environment-specific overrides, following the twelve-factor methodology.
 description_pt: Gerenciar configuracao de aplicacao separadamente do codigo, com versionamento, validacao e overrides por ambiente, seguindo metodologia twelve-factor.
 prerequisites:

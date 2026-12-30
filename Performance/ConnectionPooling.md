@@ -3,12 +3,11 @@ title: ConnectionPooling
 title_pt: Pool de Conexões
 layer: performance
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Performance
   - Database
-  - Connections
 description: Managing database and service connections efficiently.
 description_pt: Gerenciando conexões de banco de dados e serviços eficientemente.
 prerequisites:

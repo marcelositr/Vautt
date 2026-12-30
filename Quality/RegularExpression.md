@@ -3,13 +3,12 @@ title: Regular Expressions
 title_pt: Expressoes Regulares
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
   - Regex
   - Patterns
-  - Parsing
   - Security
   - Validation
 description: Pattern matching language for searching, validating, and transforming text -- with specific attention to correctness, performance, and security implications.

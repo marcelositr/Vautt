@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Security
-  - Headers
   - HTTP
   - Standard
 description: HTTP security headers that protect web applications from common attacks.

@@ -2,7 +2,6 @@
 title: Access Control
 aliases:
   - Access Control
-  - AccessControl
   - Authorization
   - RBAC
   - ABAC
@@ -15,7 +14,6 @@ tags:
   - Security
   - Authorization
   - IAM
-  - AccessControl
 description: Mechanisms that restrict access to resources based on identity, roles, attributes, or policies. Encompasses RBAC, ABAC, DAC, and MAC models.
 prerequisites:
   - Authentication

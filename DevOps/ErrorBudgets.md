@@ -7,7 +7,6 @@ version: 1.0.0
 tags:
   - DevOps
   - SRE
-  - SLO
 description: The acceptable amount of downtime or errors before a service violates its SLO, used to balance reliability and feature velocity.
 ---
 

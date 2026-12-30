@@ -8,7 +8,6 @@ tags:
   - Testing
   - PropertyTesting
   - Invariants
-  - FormalMethods
 description: Testing properties that must always hold true regardless of input, using property-based and invariant-driven techniques to uncover edge-case bugs that example-based tests miss.
 ---
 

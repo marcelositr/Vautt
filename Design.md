@@ -2,7 +2,6 @@
 title: Design
 layer: design
 type: index
-priority: high
 version: 1.0.0
 tags:
   - Design

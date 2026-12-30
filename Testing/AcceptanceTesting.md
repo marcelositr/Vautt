@@ -3,11 +3,10 @@ title: Acceptance Testing
 title_pt: Teste de Aceitação
 layer: testing
 type: concept
-priority: medium
+priority: low
 version: 1.0.0
 tags:
   - Testing
-  - Acceptance
   - QA
 description: Testing that validates software meets business requirements.
 description_pt: Testes que validam software atende requisitos de negócio.

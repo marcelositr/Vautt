@@ -7,10 +7,8 @@ priority: high
 version: 1.0.0
 tags:
   - Security
-  - OpenID
   - OAuth
   - Authentication
-  - Identity
 description: Identity layer on top of OAuth 2.0 for authentication.
 description_pt: Camada de identidade sobre OAuth 2.0 para autenticação.
 prerequisites:

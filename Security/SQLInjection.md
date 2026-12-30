@@ -8,7 +8,6 @@ version: 1.0.0
 tags:
   - Security
   - SQL
-  - Injection
   - Vulnerability
 description: Attack that manipulates database queries through unsanitized user input.
 description_pt: Ataque que manipula consultas de banco de dados através de entrada de usuário não sanitizada.

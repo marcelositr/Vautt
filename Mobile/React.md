@@ -2,16 +2,14 @@
 title: React
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - ReactNative
-  - Frontend
   - JavaScript
   - TypeScript
   - UI
-  - ComponentArchitecture
 description: A JavaScript library for building user interfaces with a component model, virtual DOM reconciliation, declarative rendering, and a rich ecosystem including React Native for mobile development.
 ---
 

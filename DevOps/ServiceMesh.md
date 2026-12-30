@@ -7,7 +7,6 @@ priority: medium
 version: 1.0.0
 tags:
   - DevOps
-  - ServiceMesh
   - Microservices
 description: Infrastructure layer for managing service-to-service communication.
 description_pt: Camada de infraestrutura para gerenciar comunicação serviço-a-serviço.

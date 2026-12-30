@@ -3,17 +3,14 @@ title: AI Code Generation
 title_pt: Geração de Código com IA
 layer: ai_engineering
 type: practice
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - AIEngineering
-  - CodeGeneration
   - Productivity
 description: Using AI to generate code as a starting point for human refinement and validation.
 description_pt: Usando IA para gerar código como ponto de partida para refinamento e validação humana.
 prerequisites:
-  - PromptEngineering
-  - AIAugmentedDevelopment
 estimated_read_time: 10 min
 difficulty: intermediate
 ---

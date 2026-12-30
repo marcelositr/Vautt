@@ -7,8 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Databases
-  - NoSQL
-  - Non-Relational
   - Concept
 description: Non-relational database patterns and use cases.
 description_pt: Padrões e casos de uso de banco de dados não relacional.

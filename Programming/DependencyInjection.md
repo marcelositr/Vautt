@@ -2,14 +2,12 @@
 title: Dependency Injection
 layer: programming
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Programming
   - Architecture
   - Patterns
-  - InversionOfControl
-  - Testability
 description: A design pattern where objects receive their dependencies from external sources rather than creating them internally, enabling loose coupling and testability.
 ---
 

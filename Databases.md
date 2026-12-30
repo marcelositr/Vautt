@@ -2,7 +2,6 @@
 title: Databases
 layer: databases
 type: index
-priority: high
 version: 1.0.0
 tags:
   - Databases

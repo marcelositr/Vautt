@@ -3,7 +3,7 @@ title: Microservices
 title_pt: Microsserviços
 layer: architecture
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Architecture

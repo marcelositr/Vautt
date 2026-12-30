@@ -3,7 +3,7 @@ title: Unit Testing
 title_pt: Testes Unitários
 layer: testing
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Testing

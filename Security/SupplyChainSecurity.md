@@ -3,11 +3,10 @@ title: Supply Chain Security
 title_pt: Segurança da Cadeia de Suprimentos
 layer: security
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Security
-  - SupplyChainSecurity
 description: Securing the software supply chain from malicious components.
 description_pt: Protegendo a cadeia de suprimentos de software contra componentes maliciosos.
 prerequisites: []

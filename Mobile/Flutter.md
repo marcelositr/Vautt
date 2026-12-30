@@ -2,13 +2,12 @@
 title: Flutter
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - CrossPlatform
   - Flutter
-  - Dart
   - UI
 description: Google's UI toolkit for building natively compiled, cross-platform applications from a single Dart codebase, using a reactive rendering engine and a custom widget tree.
 ---

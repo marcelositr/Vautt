@@ -2,15 +2,12 @@
 title: Fact Checking
 layer: ai_engineering
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - AIEngineering
   - Validation
   - HallucinationDetection
-  - RAG
-  - Grounding
-  - Truthfulness
 description: Verifying factual claims made by AI outputs against reliable external sources to detect hallucinations, fabricated citations, and misinformation before they reach end users.
 ---
 

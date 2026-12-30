@@ -2,12 +2,11 @@
 title: Searching Algorithms
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Foundations
   - Algorithms
-  - Searching
 description: Algorithms for finding elements or determining membership in data structures: linear, binary, interpolation, hash-based, and tree-based search with their complexity guarantees.
 ---
 

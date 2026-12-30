@@ -6,8 +6,6 @@ priority: high
 version: 1.0.0
 tags:
   - Security
-  - IncidentManagement
-  - Learning
 description: Blameless reviews of security incidents to identify root causes and prevent recurrence.
 ---
 

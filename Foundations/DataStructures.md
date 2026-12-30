@@ -3,7 +3,7 @@ title: Data Structures
 title_pt: Estruturas de Dados
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Foundations

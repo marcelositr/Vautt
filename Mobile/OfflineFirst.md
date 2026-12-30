@@ -2,15 +2,12 @@
 title: Offline First
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - Offline
   - Architecture
-  - Sync
-  - DataConsistency
-  - ConflictResolution
 description: An architecture pattern where applications are designed to work fully without network connectivity, using local storage as the primary data source and syncing with a remote server when connectivity is available.
 ---
 

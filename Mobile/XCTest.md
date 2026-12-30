@@ -2,15 +2,13 @@
 title: XCTest
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - iOS
   - Testing
-  - XCTest
   - UnitTesting
-  - UITesting
   - Apple
 description: Apple's native testing framework for unit tests, performance tests, and UI automation tests in iOS, macOS, watchOS, and tvOS applications.
 ---

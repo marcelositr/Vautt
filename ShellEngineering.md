@@ -2,7 +2,6 @@
 title: ShellEngineering
 layer: shell_engineering
 type: index
-priority: high
 version: 1.0.0
 tags:
   - ShellEngineering

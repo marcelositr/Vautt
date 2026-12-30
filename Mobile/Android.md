@@ -3,7 +3,7 @@ title: Android
 title_pt: Android — Visão Geral
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile

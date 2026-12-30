@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - Coupling
 description: The degree of interdependence between software modules; goal is loose coupling.
 description_pt: O grau de interdependência entre módulos de software; objetivo é baixo acoplamento.
 prerequisites: []

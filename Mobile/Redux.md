@@ -2,7 +2,7 @@
 title: Redux
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
@@ -10,7 +10,6 @@ tags:
   - StateManagement
   - JavaScript
   - TypeScript
-  - UnidirectionalDataFlow
 description: A predictable state container for JavaScript applications using a single immutable state tree, pure reducers, and a unidirectional data flow pattern.
 ---
 

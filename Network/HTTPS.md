@@ -8,7 +8,6 @@ version: 1.0.0
 tags:
   - Network
   - HTTP
-  - HTTPS
   - Security
   - TLS
 description: Secure HTTP protocol using TLS encryption for secure communication.

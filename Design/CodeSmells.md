@@ -3,11 +3,10 @@ title: Code Smells
 title_pt: Cheiros de Código
 layer: design
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Design
-  - CodeSmells
 description: Indicators of possible problems in code that may indicate deeper issues.
 description_pt: Indicadores de problemas possíveis no código que podem indicar questões mais profundas.
 prerequisites: []

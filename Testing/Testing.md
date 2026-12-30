@@ -3,11 +3,10 @@ title: Testing
 title_pt: Testes
 layer: testing
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Testing
-  - TestingOverview
 description: Overview of software testing methodologies and practices.
 description_pt: Visão geral das metodologias e práticas de testes de software.
 prerequisites: []

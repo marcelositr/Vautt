@@ -3,7 +3,7 @@ title: Distributed Tracing
 title_pt: Rastreamento Distribuído
 layer: devops
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 tags:
   - DevOps

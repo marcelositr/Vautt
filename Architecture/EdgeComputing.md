@@ -3,11 +3,10 @@ title: Edge Computing
 title_pt: Edge Computing (Computação em Borda)
 layer: architecture
 type: pattern
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - Edge
   - Computing
   - Pattern
 description: Computing paradigm that processes data near the source rather than centralized data centers.

@@ -3,15 +3,13 @@ title: Clock Skew
 title_pt: Desvio de Relógio e Ordenação Distribuída
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 id: core.arch.clockskew.v1
 tags:
   - Architecture
-  - ClockSkew
   - DistributedSystems
   - Consensus
-  - Ordering
 keywords:
   - clock skew
   - Lamport clock

@@ -3,12 +3,11 @@ title: Capacity Planning
 title_pt: Planejamento de Capacidade
 layer: performance
 type: practice
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - Performance
   - Operations
-  - Planning
 description: Predicting future resource needs based on growth, load patterns, and performance requirements.
 description_pt: Prevendo necessidades futuras de recursos com base em crescimento, padrões de carga e requisitos de performance.
 prerequisites:

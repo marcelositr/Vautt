@@ -6,7 +6,6 @@ aliases:
   - Backup Strategies
   - BackupStrategies
   - DataBackup
-  - DisasterRecovery
 layer: databases
 type: concept
 priority: critical
@@ -15,11 +14,8 @@ tags:
   - DevOps
   - Databases
   - Backup
-  - Recovery
-  - DisasterRecovery
 description: Strategies for protecting data through backups and ensuring reliable recovery: full, incremental, differential, point-in-time recovery, and disaster recovery procedures.
 prerequisites:
-  - DisasterRecovery
   - DatabaseOptimization
 estimated_read_time: 8 min
 difficulty: intermediate

@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - DDD
   - Domain
   - Design
 description: Software development approach focusing on complex domain modeling.

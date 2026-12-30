@@ -3,7 +3,7 @@ title: Property-Based Testing
 title_pt: Testes Baseados em Propriedades
 layer: testing
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Testing

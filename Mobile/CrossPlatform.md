@@ -3,14 +3,13 @@ title: Cross-Platform Development
 title_pt: Desenvolvimento Multiplataforma
 layer: mobile
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Mobile
   - Cross-Platform
   - React Native
   - Flutter
-  - Strategy
 description: Strategies for building mobile apps that target multiple platforms from a single codebase.
 description_pt: Estratégias para construir apps mobile que atingir múltiplas plataformas a partir de um único código-fonte.
 prerequisites:

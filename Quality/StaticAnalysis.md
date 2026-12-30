@@ -3,7 +3,7 @@ title: Static Analysis
 title_pt: Análise Estática
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Quality

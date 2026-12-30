@@ -3,7 +3,7 @@ title: Determinism Principle
 title_pt: Princípio de Determinismo
 layer: principles
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Principles

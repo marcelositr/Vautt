@@ -2,7 +2,6 @@
 title: Quality
 layer: quality
 type: index
-priority: high
 version: 1.0.0
 tags:
   - Quality

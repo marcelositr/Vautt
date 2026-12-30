@@ -3,15 +3,13 @@ title: Type Safety
 title_pt: Seguranca de Tipos
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
   - Types
   - StaticAnalysis
   - TypeScript
-  - Rust
-  - Python
 description: The degree to which a programming language and its usage prevent type errors at compile time and runtime -- including type system design, enforcement strategies, and common failure patterns.
 description_pt: O grau em que uma linguagem de programacao e seu uso previnem erros de tipo em tempo de compilacao e execucao -- incluindo design de sistema de tipos, estrategias de enforcement e padroes comuns de falha.
 prerequisites:

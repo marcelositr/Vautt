@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - ShellEngineering
-  - POSIXShell
 description: Writing portable shell scripts that work across different Unix systems.
 description_pt: Escrevendo scripts shell portáteis que funcionam em diferentes sistemas Unix.
 prerequisites: []

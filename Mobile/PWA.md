@@ -2,15 +2,12 @@
 title: Progressive Web Apps
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - Web
-  - PWA
-  - ServiceWorker
   - Offline
-  - WebApp
 description: Web applications that use service workers, web app manifests, and modern web APIs to deliver native-app-like experiences: offline support, push notifications, background sync, and installability.
 ---
 

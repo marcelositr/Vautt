@@ -3,7 +3,7 @@ title: Disaster Recovery
 title_pt: Recuperação de Desastres
 layer: devops
 type: practice
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - DevOps

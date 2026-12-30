@@ -2,14 +2,12 @@
 title: Auto Scaling
 layer: architecture
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Architecture
-  - Scaling
   - Cloud
   - Resilience
-  - CostOptimization
 description: Automatically adjusting compute resources based on demand to maintain SLOs and optimize infrastructure costs.
 ---
 

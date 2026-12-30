@@ -15,13 +15,11 @@ priority: high
 version: 1.0.0
 tags:
   - Testing
-  - Doubles
   - Mocking
   - UnitTesting
 description: Test replacements for real dependencies: dummies, stubs, spies, fakes, and mocks. Understanding when to use each type and the tradeoffs involved.
 prerequisites:
   - UnitTesting
-  - TestArchitecture
 estimated_read_time: 8 min
 difficulty: intermediate
 ---

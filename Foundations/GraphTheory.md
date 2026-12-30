@@ -2,13 +2,11 @@
 title: Graph Theory
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Foundations
-  - Graphs
   - Algorithms
-  - Networks
 description: The study of graphs as mathematical structures: traversal, shortest paths, connectivity, flow, and coloring -- with direct applications in systems engineering.
 ---
 

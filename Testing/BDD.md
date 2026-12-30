@@ -7,8 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Testing
-  - BDD
-  - Behavior
 description: Behavior-Driven Development methodology using natural language to describe behavior.
 description_pt: Metodologia de desenvolvimento usando linguagem natural para descrever comportamento.
 prerequisites: []

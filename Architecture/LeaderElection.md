@@ -3,12 +3,11 @@ title: Leader Election
 title_pt: Eleição de Líder
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 id: core.arch.leaderelection.v1
 tags:
   - Architecture
-  - LeaderElection
   - Consensus
   - DistributedSystems
   - Resilience

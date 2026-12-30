@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Principles
-  - Idempotency
 description: Operations that produce the same result no matter how many times they're executed.
 description_pt: Operações que produzem o mesmo resultado independentemento de quantas vezes são executadas.
 prerequisites: []

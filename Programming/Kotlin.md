@@ -9,7 +9,6 @@ tags:
   - Programming
   - Kotlin
   - Android
-  - JVM
   - Language
 description: Kotlin programming language fundamentals, syntax, and Android development integration.
 description_pt: Fundamentos da linguagem Kotlin, sintaxe e integração com desenvolvimento Android.

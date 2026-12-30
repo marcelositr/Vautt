@@ -3,11 +3,10 @@ title: Portability
 title_pt: Portabilidade
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
-  - Portability
   - Compatibility
   - CrossPlatform
   - Containers

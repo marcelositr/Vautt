@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - AIEngineering
-  - PromptEngineering
 description: Techniques and best practices for creating effective prompts that maximize LLM output quality.
 description_pt: Técnicas e melhores práticas para criar prompts eficazes que maximizam a qualidade da saída de LLMs.
 prerequisites: []

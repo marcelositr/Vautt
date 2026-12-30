@@ -3,11 +3,10 @@ title: Bash Best Practices
 title_pt: Melhores Práticas de Bash
 layer: shell_engineering
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - ShellEngineering
-  - BashBestPractices
 description: Best practices for writing robust and maintainable shell scripts.
 description_pt: Melhores práticas para escrever scripts shell robustos e manuteníveis.
 prerequisites: []

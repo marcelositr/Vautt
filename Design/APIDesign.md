@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Design
-  - APIDesign
 description: Principles and practices for designing clean, consistent, and developer-friendly APIs.
 description_pt: Princípios e práticas para design de APIs limpas, consistentes e amigáveis para desenvolvedores.
 prerequisites: []

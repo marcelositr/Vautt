@@ -3,7 +3,7 @@ title: Complexity
 title_pt: Complexidade
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Foundations

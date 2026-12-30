@@ -3,11 +3,10 @@ title: Penetration Testing
 title_pt: Teste de Penetração
 layer: security
 type: practice
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - Security
-  - Penetration
   - Testing
 description: Simulated cyber attacks to evaluate security.
 description_pt: Ataques cibernéticos simulados para avaliar segurança.

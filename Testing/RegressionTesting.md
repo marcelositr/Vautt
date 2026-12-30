@@ -3,11 +3,10 @@ title: Regression Testing
 title_pt: Testes de Regressão
 layer: testing
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Testing
-  - RegressionTesting
 description: Testing to ensure new changes don't break existing functionality.
 description_pt: Testando para garantir que novas mudanças não quebram funcionalidade existente.
 prerequisites: []

@@ -2,7 +2,6 @@
 title: Architecture
 layer: architecture
 type: index
-priority: high
 version: 1.0.0
 tags:
   - Architecture

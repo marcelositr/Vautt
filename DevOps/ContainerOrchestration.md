@@ -14,7 +14,6 @@ description: Managing containerized applications at scale.
 description_pt: Gerenciando aplicações containerizadas em escala.
 prerequisites:
   - DevOps
-  - Docker
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

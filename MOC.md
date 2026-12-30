@@ -5,7 +5,6 @@ layer: meta
 type: index
 version: 1.0.0
 tags:
-  - AEGIS
   - Index
   - MOC
 description: Top-level navigation hub for the entire AEGIS vault. Entry point for AI reasoning and human exploration.

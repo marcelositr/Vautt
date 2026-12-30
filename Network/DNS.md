@@ -3,11 +3,10 @@ title: DNS
 title_pt: DNS (Domain Name System)
 layer: network
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Network
-  - DNS
   - Infrastructure
 description: System that translates domain names to IP addresses.
 description_pt: Sistema que traduz nomes de domínio para endereços IP.

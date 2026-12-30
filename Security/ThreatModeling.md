@@ -7,7 +7,6 @@ priority: medium
 version: 1.0.0
 tags:
   - Security
-  - Threat Modeling
   - Risk
 description: Structured approach to identifying and prioritizing security threats.
 description_pt: Abordagem estruturada para identificar e priorizar ameaças de segurança.

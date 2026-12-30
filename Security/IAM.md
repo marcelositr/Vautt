@@ -3,12 +3,11 @@ title: IAM
 title_pt: IAM (Identity and Access Management)
 layer: security
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Security
   - IAM
-  - Access
 description: Managing user identity and access permissions.
 description_pt: Gerenciando identidade de usuário e permissões de acesso.
 prerequisites: []

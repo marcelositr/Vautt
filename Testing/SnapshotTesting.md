@@ -3,11 +3,10 @@ title: Snapshot Testing
 title_pt: Teste de Snapshot
 layer: testing
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Testing
-  - Snapshot
   - Regression
 description: Testing technique that captures output and compares against stored baselines.
 description_pt: Técnica de teste que captura saída e compara contra baselines armazenados.

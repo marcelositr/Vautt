@@ -3,7 +3,7 @@ title: Jetpack Compose
 title_pt: Jetpack Compose
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Mobile

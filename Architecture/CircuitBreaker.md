@@ -3,7 +3,7 @@ title: Circuit Breaker
 title_pt: Circuit Breaker
 layer: architecture
 type: pattern
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - Architecture

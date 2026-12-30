@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Security
-  - CSRF
   - Vulnerability
 description: Attack that forces authenticated users to submit unwanted requests.
 description_pt: Ataque que força usuários autenticados a enviar requisições não desejadas.

@@ -3,7 +3,7 @@ title: Caching
 title_pt: Cache em Banco de Dados
 layer: databases
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Databases

@@ -3,11 +3,10 @@ title: Refactoring
 title_pt: Refatoração
 layer: design
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Design
-  - Refactoring
 description: Improving code structure without changing external behavior.
 description_pt: Melhorando estrutura de código sem alterar comportamento externo.
 prerequisites: []

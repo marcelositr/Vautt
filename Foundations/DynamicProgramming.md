@@ -2,13 +2,12 @@
 title: Dynamic Programming
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Foundations
   - Algorithms
   - Optimization
-  - Recursion
 description: Solving complex problems by breaking them into overlapping subproblems and storing intermediate results to avoid redundant computation.
 ---
 

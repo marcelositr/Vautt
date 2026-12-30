@@ -3,12 +3,11 @@ title: State Machines
 title_pt: Máquinas de Estado
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 id: core.arch.statemachines.v1
 tags:
   - Architecture
-  - StateMachines
   - DesignPatterns
   - DistributedSystems
 keywords:

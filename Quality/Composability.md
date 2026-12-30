@@ -3,14 +3,12 @@ title: Composability
 title_pt: Composabilidade
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
   - Design
-  - Composability
   - Modularity
-  - FunctionalProgramming
 description: The ability to combine small, focused components into larger systems with predictable behavior and minimal integration friction.
 description_pt: A capacidade de combinar componentes pequenos e focados em sistemas maiores com comportamento previsivel e minimo atrito de integracao.
 prerequisites:

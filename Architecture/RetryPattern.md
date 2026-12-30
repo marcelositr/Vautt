@@ -2,7 +2,7 @@
 title: Retry Pattern
 layer: architecture
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Architecture

@@ -3,14 +3,11 @@ title: Partitioning
 title_pt: Particionamento de Dados
 layer: databases
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 id: core.db.partitioning.v1
 tags:
   - Databases
-  - Partitioning
-  - Sharding
-  - Scalability
   - DistributedSystems
 keywords:
   - data partitioning

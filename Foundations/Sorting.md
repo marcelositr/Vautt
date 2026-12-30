@@ -2,12 +2,11 @@
 title: Sorting Algorithms
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Foundations
   - Algorithms
-  - Sorting
   - Complexity
 description: Algorithms for ordering data: comparison-based and non-comparison-based sorts, stability, in-place operation, and the Omega(n log n) lower bound.
 ---

@@ -89,3 +89,16 @@ Seções recomendadas, nesta ordem, omitindo só o que não se aplica:
 - Afirmação factual sem fonte quando a fonte importa (número, data, citação).
 - Nota que só repete definição de livro-texto sem regra de decisão. O valor da
   base é o julgamento registrado, não o verbete.
+
+## Prioridade e tags
+
+Prioridade é sinal de destilação, não de empolgação:
+
+- `critical`: nota com seção Rules onde o erro custa caro de verdade.
+- `high`: nota com seção Rules.
+- `medium`: prática, padrão, processo ou standard ainda sem Rules.
+- `low`: conceito enciclopédico sem regra destilada.
+- Índice e MOC não declaram prioridade.
+
+Nota sobe de nível quando ganha regra com evidência. Tag só fica se
+conectar mais de uma nota; tag de uso único é enfeite e sai na auditoria.

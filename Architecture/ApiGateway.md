@@ -3,7 +3,7 @@ title: API Gateway
 title_pt: API Gateway
 layer: architecture
 type: pattern
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - Architecture
@@ -14,7 +14,6 @@ description: Single entry point that routes, aggregates, and secures requests to
 description_pt: Ponto único de entrada que roteia, agrega e protege requisições para serviços backend.
 prerequisites:
   - Microservices
-  - REST
 estimated_read_time: 12 min
 difficulty: intermediate
 ---

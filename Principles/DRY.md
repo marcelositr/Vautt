@@ -3,11 +3,10 @@ title: DRY Principle
 title_pt: Princípio DRY
 layer: principles
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Principles
-  - DRY
 description: Don't Repeat Yourself - avoid duplicating code and knowledge in a system.
 description_pt: Não Repita Você Mesmo - evitar duplicar código e conhecimento em um sistema.
 prerequisites: []

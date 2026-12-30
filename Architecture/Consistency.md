@@ -3,7 +3,7 @@ title: Consistency
 title_pt: Consistência
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 tags:
   - Architecture

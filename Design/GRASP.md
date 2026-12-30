@@ -3,11 +3,10 @@ title: GRASP
 title_pt: GRASP (General Responsibility Assignment Software Patterns)
 layer: design
 type: pattern
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Design
-  - GRASP
   - Pattern
   - OOP
 description: Patterns for assigning responsibilities in object-oriented design.

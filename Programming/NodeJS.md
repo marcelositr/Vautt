@@ -3,13 +3,11 @@ title: Node.js
 title_pt: Node.js
 layer: programming
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Programming
   - JavaScript
-  - Runtime
-  - Backend
 description: A JavaScript runtime built on Chrome's V8 engine, enabling server-side execution with non-blocking I/O.
 description_pt: Um runtime JavaScript construído no motor V8 do Chrome, permitindo execução server-side com I/O não-bloqueante.
 prerequisites:

@@ -5,7 +5,6 @@ layer: shell_engineering
 type: index
 version: 1.0.0
 tags:
-  - Shell
   - MOC
   - Index
 description: Navigation hub for shell scripting, text processing, and automation.

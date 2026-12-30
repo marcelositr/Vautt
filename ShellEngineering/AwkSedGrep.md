@@ -3,17 +3,14 @@ title: Awk, Sed, Grep
 title_pt: Awk, Sed, Grep — Correspondência Avançada de Padrões
 layer: shell_engineering
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - ShellEngineering
-  - AwkSedGrep
-  - PatternMatching
   - Regex
 description: Advanced text pattern matching and transformation with grep, sed, and awk — the three pillars of Unix text processing.
 description_pt: Correspondência avançada de padrões e transformação com grep, sed e awk — os três pilares do processamento de texto Unix.
 prerequisites:
-  - TextProcessing
   - Pipelines
 estimated_read_time: 15 min
 difficulty: intermediate

@@ -3,7 +3,7 @@ title: Saga Pattern
 title_pt: Padrão Saga
 layer: architecture
 type: pattern
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - Architecture

@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Design
-  - Contracts
 description: Formal agreements between components defining expected behavior and data formats.
 description_pt: Acordos formais entre componentes definindo comportamento esperado e formatos de dados.
 prerequisites: []

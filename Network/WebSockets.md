@@ -3,7 +3,7 @@ title: WebSockets
 title_pt: WebSockets
 layer: network
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Network

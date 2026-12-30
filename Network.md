@@ -2,7 +2,6 @@
 title: Network
 layer: network
 type: index
-priority: high
 version: 1.0.0
 tags:
   - Network

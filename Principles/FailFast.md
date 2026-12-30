@@ -3,11 +3,10 @@ title: Fail Fast Principle
 title_pt: Princípio Fail Fast
 layer: principles
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Principles
-  - FailFast
 description: Detect and report errors as early as possible in development and execution.
 description_pt: Detectar e reportar erros o mais cedo possível em desenvolvimento e execução.
 prerequisites: []

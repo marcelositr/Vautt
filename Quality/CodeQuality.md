@@ -3,7 +3,7 @@ title: Code Quality
 title_pt: Qualidade de Código
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Quality

@@ -2,7 +2,6 @@
 title: Principles
 layer: principles
 type: index
-priority: high
 version: 1.0.0
 tags:
   - Principles

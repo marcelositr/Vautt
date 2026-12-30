@@ -2,7 +2,6 @@
 title: Programming
 layer: programming
 type: index
-priority: high
 version: 1.0.0
 tags:
   - Programming

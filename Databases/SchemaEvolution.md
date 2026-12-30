@@ -3,12 +3,11 @@ title: Schema Evolution
 title_pt: Evolução de Schema
 layer: databases
 type: practice
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - Databases
   - Architecture
-  - Migration
   - Compatibility
 description: Strategies for evolving database schemas without downtime or data loss.
 description_pt: Estratégias para evoluir schemas de banco de dados sem downtime ou perda de dados.

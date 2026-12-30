@@ -3,11 +3,10 @@ title: Logging
 title_pt: Logging (Registros)
 layer: devops
 type: practice
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - DevOps
-  - Logging
   - Observability
   - Practice
 description: Practices for capturing and managing application logs.

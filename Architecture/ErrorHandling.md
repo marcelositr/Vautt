@@ -2,14 +2,12 @@
 title: Error Handling
 layer: architecture
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Architecture
-  - ErrorHandling
   - Resilience
   - Reliability
-  - API_Design
 description: Systematic strategies for detecting, classifying, reporting, and recovering from errors across all layers of a software system.
 ---
 

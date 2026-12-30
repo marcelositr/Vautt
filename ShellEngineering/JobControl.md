@@ -3,11 +3,10 @@ title: Job Control
 title_pt: Controle de Jobs
 layer: shell_engineering
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - ShellEngineering
-  - JobControl
 description: Managing background processes and process groups in shell.
 description_pt: Gerenciando processos em segundo plano e grupos de processos no shell.
 prerequisites: []

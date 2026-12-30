@@ -3,11 +3,10 @@ title: MemoryManagement
 title_pt: Gerenciamento de Memória
 layer: performance
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Performance
-  - Memory
   - Profiling
 description: Managing memory allocation and preventing memory issues.
 description_pt: Gerenciando alocação de memória e prevenindo problemas de memória.

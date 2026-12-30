@@ -2,14 +2,12 @@
 title: Combine Framework
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - iOS
   - Swift
-  - Reactive
-  - ReactiveProgramming
   - Apple
 description: Apple's reactive programming framework for processing asynchronous events and values over time using a publisher-subscriber model with built-in operators for transformation, filtering, and composition.
 ---

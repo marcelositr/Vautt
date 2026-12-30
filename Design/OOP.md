@@ -3,12 +3,11 @@ title: Object-Oriented Design
 title_pt: Design Orientado a Objetos
 layer: design
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Design
   - OOP
-  - Object-Oriented
 description: Object-oriented design principles and patterns.
 description_pt: Princípios e padrões de design orientado a objetos.
 prerequisites: []

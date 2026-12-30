@@ -3,17 +3,15 @@ title: Cognitive Complexity
 title_pt: Complexidade Cognitiva
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
   - Metrics
   - Complexity
-  - Maintainability
 description: A measure of how difficult code is for humans to understand, based on control flow nesting, breaks in linear flow, and recursive logic.
 description_pt: Medida de quao dificil e o codigo para humanos entenderem, baseada em fluxo de controle aninhado, quebras no fluxo linear e logica recursiva.
 prerequisites:
-  - CyclomaticComplexity
   - StaticAnalysis
 estimated_read_time: 15 min
 difficulty: intermediate

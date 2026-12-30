@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - DevOps
-  - IaC
   - Infrastructure
   - Practice
 description: Managing infrastructure through code rather than manual processes.

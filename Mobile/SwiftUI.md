@@ -3,15 +3,13 @@ title: SwiftUI
 title_pt: SwiftUI
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - Swift
-  - SwiftUI
   - UI
   - Apple
-  - DeclarativeUI
 description: Apple's declarative UI framework for building user interfaces across all Apple platforms with a unified, state-driven rendering model.
 description_pt: Framework declarativo da Apple para construcao de interfaces visuais em todas as plataformas Apple.
 prerequisites:

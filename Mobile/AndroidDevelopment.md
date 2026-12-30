@@ -9,7 +9,6 @@ tags:
   - Mobile
   - Android
   - Kotlin
-  - Java
   - Development
 description: Android app development with Kotlin, Jetpack Compose, and Android SDK.
 description_pt: Desenvolvimento de apps Android com Kotlin, Jetpack Compose e Android SDK.

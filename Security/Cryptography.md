@@ -1,7 +1,6 @@
 ---
 title: Cryptography
 aliases:
-  - Cryptography
   - Encryption
   - Crypto
   - DataEncryption
@@ -11,13 +10,10 @@ priority: critical
 version: 1.0.0
 tags:
   - Security
-  - Cryptography
   - Encryption
-  - DataProtection
 description: The practice and study of techniques for secure communication, including encryption algorithms, key management, and cryptographic protocols.
 prerequisites:
   - SecurityArchitecture
-  - SecureCoding
 estimated_read_time: 8 min
 difficulty: advanced
 ---

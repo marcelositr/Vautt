@@ -3,11 +3,10 @@ title: Computability
 title_pt: Computabilidade
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Foundations
-  - Computability
 description: Study of what problems can be solved by computers and how efficiently.
 description_pt: Estudo de quais problemas podem ser resolvidos por computadores e quão eficientemente.
 prerequisites: []

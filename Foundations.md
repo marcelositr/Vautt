@@ -2,7 +2,6 @@
 title: Foundations
 layer: foundations
 type: index
-priority: high
 version: 1.0.0
 tags:
   - Foundations

@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - AIEngineering
-  - AIAugmentedDevelopment
 description: Using AI as a development assistant to enhance productivity, quality, and developer experience.
 description_pt: Usando IA como assistente de desenvolvimento para melhorar produtividade, qualidade e experiência do desenvolvedor.
 prerequisites: []

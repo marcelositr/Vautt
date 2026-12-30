@@ -3,11 +3,10 @@ title: Serverless
 title_pt: Serverless (Arquitetura Sem Servidor)
 layer: architecture
 type: pattern
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - Serverless
   - Cloud
   - Pattern
 description: Cloud execution model where cloud provider manages server infrastructure.

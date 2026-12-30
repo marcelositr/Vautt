@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - EventSourcing
   - Pattern
   - Design
 description: Pattern that stores state changes as a sequence of events instead of current state.

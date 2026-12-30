@@ -3,14 +3,11 @@ title: Developer Experience
 title_pt: Experiencia do Desenvolvedor
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
-  - DX
   - Productivity
-  - Tooling
-  - Ergonomics
 description: The quality of the systems, tooling, processes, and APIs that developers interact with daily -- measured by friction, feedback speed, and cognitive load.
 description_pt: A qualidade dos sistemas, ferramentas, processos e APIs que desenvolvedores interagem diariamente -- medida por atrito, velocidade de feedback e carga cognitiva.
 prerequisites:

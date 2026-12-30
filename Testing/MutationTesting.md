@@ -3,11 +3,10 @@ title: Mutation Testing
 title_pt: Teste de Mutação
 layer: testing
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Testing
-  - Mutation
   - Quality
 description: Testing technique that makes small changes to code to verify test quality.
 description_pt: Técnica de teste que faz pequenas mudanças no código para verificar qualidade dos testes.

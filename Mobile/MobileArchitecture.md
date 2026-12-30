@@ -3,7 +3,7 @@ title: Mobile Architecture
 title_pt: Arquitetura Mobile
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Mobile

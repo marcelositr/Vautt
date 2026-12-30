@@ -7,8 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - DevOps
-  - Docker
-  - Container
   - Tool
 description: Platform for building, running, and managing containerized applications.
 description_pt: Plataforma para construir, executar e gerenciar aplicações em containers.

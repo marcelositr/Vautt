@@ -2,14 +2,12 @@
 title: Reproducibility
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Foundations
   - Determinism
-  - Science
   - DevOps
-  - ML
 description: The ability to obtain the same results when repeating an experiment or computation with the same inputs -- a cornerstone of engineering rigor.
 ---
 

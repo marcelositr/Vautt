@@ -2,7 +2,6 @@
 title: DevOps
 layer: devops
 type: index
-priority: high
 version: 1.0.0
 tags:
   - DevOps

@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Design
-  - InterfaceDesign
 description: Principles for creating intuitive and consistent user interfaces.
 description_pt: Princípios para criar interfaces de usuário intuitivas e consistentes.
 prerequisites: []

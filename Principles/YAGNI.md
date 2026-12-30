@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Principles
-  - YAGNI
 description: You Aren't Gonna Need It - don't add functionality until it's necessary.
 description_pt: Você Não Vai Precisar - não adicione funcionalidade até que seja necessário.
 prerequisites: []

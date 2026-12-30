@@ -3,7 +3,7 @@ title: Quality Assurance
 title_pt: Garantia de Qualidade
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality

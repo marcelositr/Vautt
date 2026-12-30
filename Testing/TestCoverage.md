@@ -3,11 +3,10 @@ title: Test Coverage
 title_pt: Cobertura de Testes
 layer: testing
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Testing
-  - TestCoverage
 description: Measuring what percentage of code is tested.
 description_pt: Medindo qual porcentagem do código é testada.
 prerequisites: []

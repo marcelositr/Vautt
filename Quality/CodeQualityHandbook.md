@@ -3,7 +3,7 @@ title: Code Quality Handbook
 title_pt: Guia de Qualidade de Código
 layer: quality
 type: handbook
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Quality

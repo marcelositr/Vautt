@@ -2,14 +2,13 @@
 title: Kotlin Coroutines
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - Kotlin
   - Concurrency
   - Async
-  - StructuredConcurrency
   - Android
 description: Kotlin's lightweight concurrency model for writing asynchronous, non-blocking code in a sequential style using suspending functions, structured concurrency, and composable builders.
 ---

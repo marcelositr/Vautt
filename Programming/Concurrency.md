@@ -9,8 +9,6 @@ tags:
   - Programming
   - Concurrency
   - Async
-  - Threading
-  - Parallelism
 description: Handling multiple tasks simultaneously, including async/await, threading, and race condition prevention.
 description_pt: Tratamento simultâneo de múltiplas tarefas, incluindo async/await, threading e prevenção de race conditions.
 prerequisites:

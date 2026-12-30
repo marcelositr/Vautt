@@ -7,8 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - Hexagonal
-  - CleanArchitecture
 description: Architectural pattern that separates application logic from external dependencies through ports and adapters.
 description_pt: Padrão arquitetural que separa lógica de aplicação de dependências externas através de portas e adaptadores.
 prerequisites: []

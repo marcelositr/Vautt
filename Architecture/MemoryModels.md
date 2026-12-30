@@ -3,15 +3,13 @@ title: Memory Models
 title_pt: Modelos de Memória
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 id: core.arch.memorymodels.v1
 tags:
   - Architecture
-  - MemoryModels
   - Concurrency
   - DistributedSystems
-  - LowLevel
 keywords:
   - memory model
   - happens-before
