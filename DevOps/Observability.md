@@ -11,7 +11,6 @@ tags:
   - Monitoring
   - Tracing
   - Metrics
-  - Logs
 description: Ability to understand system internal state from external outputs.
 description_pt: Capacidade de entender estado interno do sistema a partir de saídas externas.
 prerequisites:

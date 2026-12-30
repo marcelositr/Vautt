@@ -3,11 +3,10 @@ title: Anti-Patterns
 title_pt: Anti-Padrões
 layer: design
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Design
-  - AntiPatterns
 description: Common but ineffective solutions to problems that often create more problems.
 description_pt: Soluções comuns mas ineficazes que frequentemente criam mais problemas.
 prerequisites: []
@@ -224,4 +223,3 @@ def calculate_order():
 - Best practice: use anti-pattern awareness as a discussion lens in code reviews, analyze root causes before refactoring, and track remediation in the backlog with priority
 - Related: code smells, refactoring, design patterns, code quality
 
-## Additional Notes

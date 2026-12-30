@@ -3,7 +3,7 @@ title: Consensus
 title_pt: Consenso
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 tags:
   - Architecture

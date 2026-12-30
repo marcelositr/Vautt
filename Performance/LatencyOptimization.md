@@ -3,11 +3,10 @@ title: LatencyOptimization
 title_pt: Otimização de Latência
 layer: performance
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Performance
-  - Latency
   - Optimization
 description: Reducing response time and tail latency.
 description_pt: Reduzindo tempo de resposta e latência de cauda.
@@ -192,8 +191,8 @@ async def get_dashboard():
 - [[PerformanceOptimization]] — Overall performance
 - [[PerformanceProfiling]] — Finding latency sources
 - [[ConnectionPooling]] — Database connection latency
-- [[Caching]] — Reduce latency with cache
-- [[AsyncIO]] — Concurrent operations
+- [[PerformanceCaching]] — Reduce latency with cache
+- AsyncIO — Concurrent operations
 
 ## Key Takeaways
 

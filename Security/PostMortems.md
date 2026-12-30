@@ -1,14 +1,14 @@
 ---
 title: Security Post Mortems
+title_pt: Post-Mortems de Segurança
 layer: security
 type: concept
 priority: high
 version: 1.0.0
 tags:
   - Security
-  - IncidentManagement
-  - Learning
 description: Blameless reviews of security incidents to identify root causes and prevent recurrence.
+description_pt: Revisões sem culpa de incidentes de segurança para identificar causas-raiz e prevenir recorrência.
 ---
 
 # Security Post Mortems

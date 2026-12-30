@@ -8,7 +8,6 @@ version: 1.0.0
 tags:
   - DevOps
   - CI
-  - CD
   - Automation
 description: Practices of frequently integrating code and automating delivery.
 description_pt: Práticas de integrar código frequentemente e automatizar a entrega.

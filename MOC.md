@@ -1,22 +1,21 @@
 ---
-title: CORE — Map of Content
-title_pt: CORE — Mapa de Conteúdo
+title: Vautt — Map of Content
+title_pt: Vautt — Mapa de Conteúdo
 layer: meta
 type: index
 version: 1.0.0
 tags:
-  - CORE
   - Index
   - MOC
-description: Top-level navigation hub for the entire CORE vault. Entry point for AI reasoning and human exploration.
-description_pt: Hub de navegação de nível superior para todo o vault CORE. Ponto de entrada para raciocínio de IA e exploração humana.
+description: Top-level navigation hub for the entire Vautt vault. Entry point for AI reasoning and human exploration.
+description_pt: Hub de navegação de nível superior para todo o vault Vautt. Ponto de entrada para raciocínio de IA e exploração humana.
 ---
 
-# CORE — Map of Content
+# Vautt — Map of Content
 
 ## Overview
 
-CORE is a structured AI Engineering reasoning dataset covering software engineering fundamentals through advanced architecture, security, testing, and operations.
+Vautt is a structured engineering knowledge base with governance: decision rules, failure modes and maps for human and AI reasoning, from fundamentals through architecture, security, testing and operations.
 
 ## Domains
 
@@ -33,13 +32,13 @@ Microservices, monoliths, distributed systems, CQRS, event sourcing, serverless,
 Design patterns, anti-patterns, code smells, GRASP, domain modeling, API design, contracts, OOP, refactoring, invariants, UML, interface design.
 
 ### [[Programming MOC|Programming]]
-Concurrency, TypeScript, JavaScript, Kotlin, Swift — language-specific reasoning and concurrent programming.
+Concurrency, dependency injection, TypeScript, JavaScript, Node.js, Kotlin, Swift — language-specific reasoning and concurrent programming.
 
 ### [[Testing MOC|Testing]]
 TDD, BDD, unit, integration, E2E, contract, mutation, property, acceptance, regression, snapshot, fuzzing, mocks, test architecture, test coverage, visual regression.
 
 ### [[Quality MOC|Quality]]
-Code quality, metrics, linting, formatting, static analysis, cyclomatic complexity, quality gates, technical debt.
+Code quality, metrics, linting, formatting, static analysis, complexity, quality gates, technical debt, type safety and developer experience.
 
 ### [[Security MOC|Security]]
 Authentication, authorization, OAuth2, OIDC, JWT, OWASP Top 10, XSS, SQL injection, CSRF, cryptography, threat modeling, IAM, zero trust, memory safety, input validation, secrets management, secure coding, security audit, vulnerability assessment, penetration testing, supply chain security, security headers, TLS/SSL.
@@ -48,7 +47,7 @@ Authentication, authorization, OAuth2, OIDC, JWT, OWASP Top 10, XSS, SQL injecti
 CI/CD, Docker, Kubernetes, container orchestration, infrastructure as code, GitOps, monitoring, observability, logging, alerting, chaos engineering, incident management, service mesh.
 
 ### [[Databases MOC|Databases]]
-SQL, NoSQL, caching, database optimization.
+SQL, NoSQL, Redis, caching, partitioning, schema evolution, backup and recovery.
 
 ### [[Network MOC|Network]]
 HTTP, HTTPS, REST, WebSockets, DNS, firewall, VPN, network security.
@@ -56,21 +55,21 @@ HTTP, HTTPS, REST, WebSockets, DNS, firewall, VPN, network security.
 ### [[Performance MOC|Performance]]
 Performance profiling, optimization, load testing, caching, connection pooling, memory management, latency optimization.
 
-### [[ShellEngineering MOC|Shell Engineering]]
+### [[Shell Engineering MOC|Shell Engineering]]
 Bash best practices, POSIX shell, pipelines, text processing, awk/sed/grep, environment variables, exit status, job control.
 
 ### [[Mobile MOC|Mobile]]
-Android, iOS, React Native, cross-platform, Jetpack Compose, SwiftUI, mobile architecture, mobile testing.
+Android, iOS, Flutter, React Native, cross-platform, Jetpack Compose, SwiftUI, offline-first, mobile architecture and testing.
 
-### [[AIEngineering MOC|AI Engineering]]
-Prompt engineering, AI code review, AI validation, hallucination detection, human verification, AI-augmented development.
+### [[AI Engineering MOC|AI Engineering]]
+Prompt engineering, AI code generation and review, AI validation, hallucination detection, fact checking, human verification, AI-augmented development.
 
 ## Cross-Domain Reasoning Paths
 
 - **Build a system:** [[Foundations MOC]] → [[Principles MOC]] → [[Architecture MOC]] → [[Design MOC]] → [[Programming MOC]] → [[Testing MOC]] → [[DevOps MOC]]
 - **Secure a system:** [[Security MOC]] → [[Network MOC]] → [[Architecture MOC]] → [[DevOps MOC]] → [[Testing MOC]]
 - **Scale a system:** [[Architecture MOC]] → [[Databases MOC]] → [[Partitioning]] → [[Performance MOC]] → [[DevOps MOC]] → [[Network MOC]]
-- **Ship reliably:** [[DevOps MOC]] → [[Testing MOC]] → [[Quality MOC]] → [[ShellEngineering MOC]]
+- **Ship reliably:** [[DevOps MOC]] → [[Testing MOC]] → [[Quality MOC]] → [[Shell Engineering MOC]]
 - **AI-assisted workflow:** [[AI Engineering MOC]] → [[Testing MOC]] → [[Quality MOC]] → [[Programming MOC]]
 - **Distributed coordination:** [[StateMachines]] → [[LeaderElection]] → [[Consensus]] → [[ClockSkew]] → [[Consistency]]
 - **Data at scale:** [[Partitioning]] → [[MemoryModels]] → [[DistributedTransactions]] → [[SagaPattern]]

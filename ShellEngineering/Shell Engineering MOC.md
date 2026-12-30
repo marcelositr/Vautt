@@ -1,11 +1,10 @@
 ---
 title: Shell Engineering MOC
 title_pt: Engenharia de Shell — Mapa de Conteúdo
-layer: shell
+layer: shell_engineering
 type: index
 version: 1.0.0
 tags:
-  - Shell
   - MOC
   - Index
 description: Navigation hub for shell scripting, text processing, and automation.
@@ -14,9 +13,12 @@ description_pt: Hub de navegação para scripting de shell, processamento de tex
 
 # Shell Engineering MOC
 
+Domain overview: [[ShellEngineering]]
+
 ## Shell Fundamentals
 
 - [[POSIXShell]] — Portable shell scripting following POSIX standards
+- [[POSIXPortabilityWorkflow]] — Workflow to keep AI-written shell portable POSIX, verified on independent implementations
 - [[BashBestPractices]] — Modern bash scripting patterns and conventions
 
 ## Text Processing

@@ -42,16 +42,28 @@ description_pt: Hub de navegação para segurança de aplicações, autenticaç�
 
 ## Infrastructure Security
 
-- [[CryptographyBasics]] — Encryption, hashing, and digital signatures fundamentals
+- [[Cryptography]] — Encryption, hashing, and digital signatures fundamentals
 - [[TlsSsl]] — Transport Layer Security for encrypted communication
 - [[SecurityHeaders]] — HTTP headers that enhance browser-side security
 - [[ZeroTrust]] — Security model that trusts no one by default
 - [[MemorySafety]] — Preventing memory-related vulnerabilities
 - [[SecretsManagement]] — Securely storing and rotating credentials and keys
 
+## Access & Risk
+
+- [[AccessControl]] — Who can do what, enforced consistently
+- [[RiskAssessment]] — Naming and ranking what can go wrong
+- [[VulnerabilityManagement]] — Tracking vulnerabilities to closure
+- [[Compliance]] — Meeting external requirements without theater
+- [[PostMortems]] — Learning from incidents without blame
+- [[SessionManagement]] — Session lifecycle and its attacks
+- [[CPlusPlusSecurity]] — Memory and undefined-behavior risks in C++
+- [[Rust]] — Ownership and memory safety without a garbage collector
+- [[SecurityArchitecture]] — Designing the security boundaries
+
 ## Reasoning Path
 
-1. Foundation: [[CryptographyBasics]] → [[TlsSsl]]
+1. Foundation: [[Cryptography]] → [[TlsSsl]]
 2. Identity: [[Authentication]] → [[Authorization]] → [[IAM]]
 3. Protocols: [[OAuth2]] → [[OpenIDConnect]] → [[JWTTokens]]
 4. Vulnerabilities: [[OWASPTop10]] → [[XSS]] → [[SQLInjection]] → [[CSRF]] → [[InputValidation]]
@@ -72,6 +84,6 @@ description_pt: Hub de navegação para segurança de aplicações, autenticaç�
 - [[SecurityAudit]] → [[VulnerabilityAssessment]] → [[PenetrationTesting]]
 - [[TlsSsl]] → [[HTTPS]] → [[NetworkSecurity]]
 - [[ZeroTrust]] → [[ServiceMesh]] → [[Firewall]]
-- [[MemorySafety]] → [[Concurrency]] → [[CCPP]]
+- [[MemorySafety]] → [[Concurrency]] → [[CPlusPlusSecurity]]
 - [[SecretsManagement]] → [[InfrastructureAsCode]] → [[CiCd]]
 - [[SupplyChainSecurity]] → [[CiCd]] → [[Docker]]

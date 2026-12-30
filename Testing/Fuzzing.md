@@ -3,7 +3,7 @@ title: Fuzzing
 title_pt: Fuzzing
 layer: testing
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Testing

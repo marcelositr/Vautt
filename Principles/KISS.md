@@ -3,11 +3,10 @@ title: KISS Principle
 title_pt: Princípio KISS
 layer: principles
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Principles
-  - KISS
 description: Keep It Simple, Stupid - prefer simple solutions over complex ones.
 description_pt: Mantenha Simples, Estúpido - prefira soluções simples sobre complexas.
 prerequisites: []

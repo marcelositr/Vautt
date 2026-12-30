@@ -1,18 +1,18 @@
 ---
 title: XCTest
+title_pt: XCTest
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - iOS
   - Testing
-  - XCTest
   - UnitTesting
-  - UITesting
   - Apple
 description: Apple's native testing framework for unit tests, performance tests, and UI automation tests in iOS, macOS, watchOS, and tvOS applications.
+description_pt: Framework nativo de testes da Apple para testes unitários, de performance e automação de interface em iOS, macOS, watchOS e tvOS.
 ---
 
 # XCTest
@@ -391,6 +391,6 @@ final class SearchViewModelTests: XCTestCase {
 - [[Testing MOC]]
 - [[Quality MOC]]
 - [[Swift]]
-- [[iOSArchitecture]]
+- iOSArchitecture
 - [[TDD]]
-- [[ContinuousIntegration]]
+- [[CiCd]]

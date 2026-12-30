@@ -3,7 +3,7 @@ title: Authorization
 title_pt: Autorização
 layer: security
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Security
@@ -122,7 +122,7 @@ def can_access(user, resource):
 - [[OAuth2]]
 - [[JWTTokens]]
 - [[OpenIDConnect]]
-- [[RBAC]]
+- [[AccessControl]]
 - [[InputValidation]]
 - [[SecurityHeaders]]
 - [[APIDesign]]

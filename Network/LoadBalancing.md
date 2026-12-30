@@ -3,11 +3,10 @@ title: LoadBalancing
 title_pt: Balanceamento de Carga
 layer: network
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Network
-  - LoadBalancing
   - Infrastructure
 description: Distributing traffic across multiple servers for scalability.
 description_pt: Distribuindo tráfego entre múltiplos servidores para escalabilidade.

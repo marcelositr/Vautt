@@ -1,14 +1,13 @@
 ---
-title: Caching
-title_pt: Cache
+title: Performance Caching
+title_pt: Cache de Performance
 layer: performance
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Performance
   - Caching
-  - Storage
 description: Techniques for storing frequently accessed data to reduce latency.
 description_pt: Técnicas para armazenar dados frequentemente acessados para reduzir latência.
 prerequisites:
@@ -18,11 +17,11 @@ estimated_read_time: 10 min
 difficulty: intermediate
 ---
 
-# Caching
+# Performance Caching
 
 ## Description
 
-[[Caching]] stores frequently accessed data in fast storage to avoid recomputation or repeated database queries. A cache acts as a layer between your application and the data source.
+Caching stores frequently accessed data in fast storage to avoid recomputation or repeated database queries. A cache acts as a layer between your application and the data source.
 
 Key concepts:
 - **Hit rate** — Percentage of requests served from cache

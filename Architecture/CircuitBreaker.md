@@ -3,7 +3,7 @@ title: Circuit Breaker
 title_pt: Circuit Breaker
 layer: architecture
 type: pattern
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - Architecture
@@ -13,7 +13,7 @@ tags:
 description: Pattern for preventing cascading failures by stopping requests to failing services.
 description_pt: Padrão para prevenir falhas em cascata parando requisições para serviços com falha.
 prerequisites:
-  - Distributed Systems
+  - DistributedSystems
   - Microservices
 estimated_read_time: 12 min
 difficulty: advanced

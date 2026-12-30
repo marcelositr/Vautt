@@ -3,7 +3,7 @@ title: Jetpack Compose
 title_pt: Jetpack Compose
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Mobile
@@ -14,7 +14,7 @@ tags:
 description: Android's modern declarative UI toolkit for building native interfaces.
 description_pt: toolkit de UI declarativo moderno do Android para construir interfaces nativas.
 prerequisites:
-  - KotlinProgramming
+  - Kotlin
 estimated_read_time: 12 min
 difficulty: intermediate
 ---
@@ -150,9 +150,9 @@ fun UserRow(user: User) {
 ## Related Topics
 
 - [[Mobile MOC]]
-- [[AndroidArchitecture]]
+- AndroidArchitecture
 - [[Kotlin]]
-- [[AndroidDataAndNetworking]]
+- AndroidDataAndNetworking
 - [[MobileArchitecture]]
 
 ## Best Practices

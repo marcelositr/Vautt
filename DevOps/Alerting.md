@@ -7,7 +7,6 @@ priority: medium
 version: 1.0.0
 tags:
   - DevOps
-  - Alerting
   - Monitoring
 description: Practices for creating and managing alerts.
 description_pt: Práticas para criar e gerenciar alertas.

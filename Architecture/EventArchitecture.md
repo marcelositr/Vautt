@@ -7,8 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - EventArchitecture
-  - EventDriven
 description: Architectural pattern where components communicate through events rather than direct calls.
 description_pt: Padrão arquitetural onde componentes se comunicam através de eventos ao invés de chamadas diretas.
 prerequisites: []

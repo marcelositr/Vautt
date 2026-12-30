@@ -3,11 +3,10 @@ title: Secure Coding
 title_pt: Codificação Segura
 layer: security
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Security
-  - SecureCoding
 description: Writing code that is resistant to security vulnerabilities.
 description_pt: Escrever código resistente a vulnerabilidades de segurança.
 prerequisites: []

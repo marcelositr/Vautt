@@ -3,18 +3,15 @@ title: Awk, Sed, Grep
 title_pt: Awk, Sed, Grep — Correspondência Avançada de Padrões
 layer: shell_engineering
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - ShellEngineering
-  - AwkSedGrep
-  - PatternMatching
   - Regex
 description: Advanced text pattern matching and transformation with grep, sed, and awk — the three pillars of Unix text processing.
 description_pt: Correspondência avançada de padrões e transformação com grep, sed e awk — os três pilares do processamento de texto Unix.
 prerequisites:
-  - "[[TextProcessing]]"
-  - "[[Pipelines]]"
+  - Pipelines
 estimated_read_time: 15 min
 difficulty: intermediate
 ---
@@ -193,7 +190,7 @@ awk -F',' 'NR > 1 {sum += $3} END {print "Total:", sum}' data.csv
 - **grep regex injection** → user-controlled patterns → arbitrary regex execution or DoS via catastrophic backtracking → validate/escape input, use `grep -F` for literals
 - **sed in-place without backup** → `sed -i` corrupts file on typo → original data lost → always use `sed -i.bak` or test without `-i` first
 - **awk field separator mismatch** → wrong delimiter for CSV with quoted/embedded commas → silent wrong-column extraction → verify separator matches data, use CSV parser for complex data
-- **Chained tools without error handling** → one stage fails, others process empty input → corrupted output → use `set -o pipefail` and validate output
+- **Chained tools without error handling** → one stage fails, others process empty input → corrupted output → in Bash, use `set -o pipefail`; in portable `/bin/sh`, check each stage explicitly — and validate output either way
 - **awk arrays loading entire file into memory** → `awk '{a[$1]++} END {...}'` on multi-GB file → OOM → process line-by-line, avoid storing entire dataset
 - **Greedy regex catastrophic backtracking** → nested quantifiers like `(a+)+` or `.*.*` → grep/sed hangs at 100% CPU → test regex performance, avoid nested quantifiers
 - **Locale affecting sort and grep** → different locale changes sort order → inconsistent results → set `LC_ALL=C`
@@ -225,7 +222,7 @@ awk -F',' 'NR > 1 {sum += $3} END {print "Total:", sum}' data.csv
 
 **Bad:** `grep "pattern" file | sed 's/x/y/' | awk '{print $1}'` without checking any stage
 **Why it's bad:** If grep finds no matches (exit 1), sed processes empty input, awk produces nothing — pipeline "succeeds" with empty output
-**Good:** Use `set -o pipefail` and validate output at critical stages
+**Good:** In Bash, use `set -o pipefail`; in portable `/bin/sh` (where pipefail is not part of the baseline), check stages explicitly. Validate output at critical stages either way
 
 ## Best Practices
 
@@ -235,7 +232,7 @@ awk -F',' 'NR > 1 {sum += $3} END {print "Total:", sum}' data.csv
 4. **Test sed expressions** without `-i` before modifying files
 5. **Use alternative sed delimiters** (`|`, `:`) when patterns contain `/`
 6. **Set `LC_ALL=C`** for predictable behavior across environments
-7. **Use `set -o pipefail`** to catch failures anywhere in the pipeline
+7. **Catch pipeline failures** — `set -o pipefail` in Bash; explicit stage checks in portable `/bin/sh`
 8. **Prefer awk for calculations** — single-pass, no temp files needed
 9. **Avoid storing entire files in awk arrays** — process line-by-line when possible
 10. **For complex CSV/JSON, use proper parsers** — `csvkit`, `jq`, Python

@@ -1,9 +1,9 @@
 ---
 title: iOS
-title_pt: Desenvolvimento iOS
+title_pt: iOS — Visão Geral
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
@@ -14,8 +14,8 @@ tags:
 description: Complete iOS development guide — architecture (MVVM with SwiftUI/UIKit), data layer (URLSession, SwiftData, Core Data), networking, and state management.
 description_pt: Guia completo de desenvolvimento iOS — arquitetura (MVVM com SwiftUI/UIKit), camada de dados (URLSession, SwiftData, Core Data), rede e gerenciamento de estado.
 prerequisites:
-  - "[[Swift]]"
-  - "[[MobileArchitecture]]"
+  - Swift
+  - MobileArchitecture
 estimated_read_time: 20 min
 difficulty: advanced
 ---

@@ -3,11 +3,10 @@ title: GitOps
 title_pt: GitOps
 layer: devops
 type: practice
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - DevOps
-  - GitOps
   - Practice
 description: Git-based workflow for managing infrastructure and deployments.
 description_pt: Fluxo baseado em Git para gerenciar infraestrutura e implantações.

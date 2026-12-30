@@ -3,11 +3,10 @@ title: CDN
 title_pt: CDN (Content Delivery Network)
 layer: network
 type: concept
-priority: medium
+priority: low
 version: 1.0.0
 tags:
   - Network
-  - CDN
   - Performance
 description: Content Delivery Networks for edge caching and global distribution.
 description_pt: Redes de entrega de conteúdo para cache edge e distribuição global.
@@ -158,7 +157,7 @@ metrics.gauge("cdn_bandwidth_mb", bandwidth)
 ## Related Topics
 
 - [[PerformanceOptimization]] — Performance improvement
-- [[Caching]] — Caching strategies
+- [[PerformanceCaching]] — Caching strategies
 - [[NetworkSecurity]] — Secure CDN config
 
 ## Key Takeaways

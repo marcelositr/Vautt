@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - AIEngineering
-  - AIValidation
 description: Techniques and practices for validating AI-generated outputs for accuracy, safety, and reliability.
 description_pt: Técnicas e práticas para validar saídas geradas por IA quanto à acurácia, segurança e confiabilidade.
 prerequisites: []

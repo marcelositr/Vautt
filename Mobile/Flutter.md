@@ -1,16 +1,17 @@
 ---
 title: Flutter
+title_pt: Flutter
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - CrossPlatform
   - Flutter
-  - Dart
   - UI
 description: Google's UI toolkit for building natively compiled, cross-platform applications from a single Dart codebase, using a reactive rendering engine and a custom widget tree.
+description_pt: Kit de interface do Google para aplicações multiplataforma compiladas nativamente a partir de uma base Dart única, com motor de renderização reativo e árvore de widgets própria.
 ---
 
 # Flutter
@@ -367,4 +368,4 @@ class MyApp extends StatelessWidget {
 - [[SwiftUI]]
 - [[JetpackCompose]]
 - [[MobileTesting]]
-- [[Dart]]
+- Dart

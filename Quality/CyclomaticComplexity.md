@@ -3,11 +3,10 @@ title: Cyclomatic Complexity
 title_pt: Complexidade Ciclomática
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Quality
-  - CyclomaticComplexity
 description: Measure of code complexity based on decision points in a program.
 description_pt: Medida de complexidade de código baseada em pontos de decisão em um programa.
 prerequisites: []

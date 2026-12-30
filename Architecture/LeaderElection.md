@@ -3,12 +3,11 @@ title: Leader Election
 title_pt: Eleição de Líder
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 id: core.arch.leaderelection.v1
 tags:
   - Architecture
-  - LeaderElection
   - Consensus
   - DistributedSystems
   - Resilience
@@ -22,6 +21,7 @@ keywords:
   - split-brain
   - distributed coordination
 description: Algorithm by which a group of nodes in a distributed system selects one node as coordinator/leader to manage shared resources, coordinate writes, or act as primary.
+description_pt: Algoritmo pelo qual um grupo de nós num sistema distribuído elege um nó como coordenador/líder para gerenciar recursos compartilhados, coordenar escritas ou atuar como primário.
 ---
 
 # Leader Election

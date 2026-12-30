@@ -3,7 +3,7 @@ title: Domain Modeling
 title_pt: Modelagem de Domínio
 layer: design
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Design

@@ -31,6 +31,19 @@ description_pt: Hub de navegação para métricas de qualidade de código, ferra
 
 - [[QualityGates]] — Automated checks that must pass before code is merged or deployed
 
+## Quality Assurance
+
+- [[QualityAssurance]] — Processes that prevent defects before they ship
+- [[RegularExpression]] — Pattern matching, with its failure modes
+- [[CodeQualityHandbook]] — Consolidated quality guidance
+- [[CognitiveComplexity]] — How hard code is to understand
+- [[Composability]] — Building systems from parts that combine
+- [[Configuration]] — Configuration as a design surface
+- [[DataProcessing]] — Pipelines, validation and data quality
+- [[DeveloperExperience]] — Tooling and feedback loops for developers
+- [[Portability]] — Running the same code in different environments
+- [[TypeSafety]] — Using types to make invalid states unrepresentable
+
 ## Reasoning Path
 
 1. Define quality: [[CodeQuality]] → [[Metrics]]

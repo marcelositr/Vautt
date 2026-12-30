@@ -1,16 +1,16 @@
 ---
 title: Error Handling
+title_pt: Tratamento de Erros
 layer: architecture
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Architecture
-  - ErrorHandling
   - Resilience
   - Reliability
-  - API_Design
 description: Systematic strategies for detecting, classifying, reporting, and recovering from errors across all layers of a software system.
+description_pt: Estratégias sistemáticas para detectar, classificar, reportar e recuperar de erros em todas as camadas de um sistema.
 ---
 
 # Error Handling
@@ -341,7 +341,7 @@ async fn create_order(
 - [[RateLimiting]] — returning proper 429 errors with retry-after headers
 - [[QualityGates]] — requiring error handling tests in CI
 - [[TypeSafety]] — using type systems (Result, Either) to make errors explicit
-- [[API Design]] — standardizing error response formats
+- [[APIDesign]] — standardizing error response formats
 - [[DDD]] — domain errors as part of the ubiquitous language
-- [[Validation]] — distinguishing input validation errors from system errors
+- [[InputValidation]] — distinguishing input validation errors from system errors
 - [[ChaosEngineering]] — proactively testing error handling paths

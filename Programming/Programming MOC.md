@@ -25,6 +25,10 @@ description_pt: Hub de navegação para conceitos de linguagens de programação
 
 - [[Concurrency]] — Handling multiple tasks simultaneously with threads, async/await, actors, and processes
 
+## Also in this domain
+
+- [[DependencyInjection]] — A design pattern where objects receive their dependencies from external sources rather than creating them internally, enabling loose coupling and testability.
+
 ## Reasoning Path
 
 1. Choose language based on domain: [[TypeScript]]/[[JavaScript]] for web, [[Kotlin]] for Android/backend, [[Swift]] for iOS

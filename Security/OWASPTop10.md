@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Security
-  - OWASP
   - Vulnerability
 description: The ten most critical web application security risks as defined by OWASP.
 description_pt: Os dez riscos de segurança mais críticos em aplicações web conforme definido pelo OWASP.

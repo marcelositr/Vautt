@@ -3,12 +3,10 @@ title: Contract Testing
 title_pt: Teste de Contrato
 layer: testing
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Testing
-  - Contract
-  - Integration
 description: Testing technique that verifies API compatibility between services.
 description_pt: Técnica de teste que verifica compatibilidade de API entre serviços.
 prerequisites: []

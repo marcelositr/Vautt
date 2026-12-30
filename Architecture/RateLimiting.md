@@ -9,7 +9,6 @@ tags:
   - Architecture
   - API
   - Performance
-  - Protection
 description: Controlling request rates to protect services from overload and abuse.
 description_pt: Controlando taxas de requisições para proteger serviços de sobrecarga e abuso.
 prerequisites:

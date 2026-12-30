@@ -3,7 +3,7 @@ title: Mocking
 title_pt: Mocking
 layer: testing
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Testing
@@ -122,6 +122,6 @@ def test_external_api(mock_api):
 - [[TestArchitecture]]
 - [[DependencyInjection]]
 - [[TDD]]
-- [[Fakes]]
-- [[Stubs]]
+- [[TestDoubles]]
+- [[TestDoubles]]
 - [[ContractTesting]]

@@ -3,7 +3,7 @@ title: Distributed Tracing
 title_pt: Rastreamento Distribuído
 layer: devops
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 tags:
   - DevOps
@@ -22,7 +22,7 @@ difficulty: advanced
 
 ## Description
 
-[[DistributedTracing]] tracks individual requests across service boundaries, enabling you to understand the full path a request takes through your system. Each request creates a "trace" composed of "spans" representing each service or operation involved.
+[[Tracing]] tracks individual requests across service boundaries, enabling you to understand the full path a request takes through your system. Each request creates a "trace" composed of "spans" representing each service or operation involved.
 
 Key concepts:
 - **Trace** — Complete end-to-end journey of a request

@@ -3,11 +3,10 @@ title: UML Basics
 title_pt: UML Básico (Unified Modeling Language)
 layer: design
 type: tool
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Design
-  - UML
   - Modeling
   - Tool
 description: Fundamental UML diagrams for software design and documentation.

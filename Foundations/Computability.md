@@ -3,11 +3,10 @@ title: Computability
 title_pt: Computabilidade
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Foundations
-  - Computability
 description: Study of what problems can be solved by computers and how efficiently.
 description_pt: Estudo de quais problemas podem ser resolvidos por computadores e quão eficientemente.
 prerequisites: []
@@ -187,7 +186,6 @@ def brute_force_tsp(cities, distance_fn):
 - Best practice: recognize problem complexity classes early, use approximation algorithms and heuristics for NP-hard problems, accept "good enough" solutions for large inputs, and design tools with realistic expectations about undecidable problems
 - Related: complexity, algorithms, information theory, systems thinking
 
-## Additional Notes
 
 ## Examples
 

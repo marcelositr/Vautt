@@ -3,20 +3,19 @@ title: Regular Expressions
 title_pt: Expressoes Regulares
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
   - Regex
   - Patterns
-  - Parsing
   - Security
   - Validation
 description: Pattern matching language for searching, validating, and transforming text -- with specific attention to correctness, performance, and security implications.
 description_pt: Linguagem de correspondencia de padroes para buscar, validar e transformar texto -- com atencao especifica a correcao, desempenho e implicacoes de seguranca.
 prerequisites:
-  - [[CodeQuality]]
-  - [[Security]]
+  - CodeQuality
+  - Security
 estimated_read_time: 15 min
 difficulty: intermediate
 ---
@@ -312,5 +311,5 @@ def search_simple(query: str, documents: list[str]) -> list[str]:
 - [[Performance]] -- regex engine performance characteristics, backtracking complexity
 - [[DataProcessing]] -- regex for log parsing, data extraction, and text transformation
 - [[TypeSafety]] -- typed regex libraries that validate patterns at compile time
-- [[Parsing]] -- when to use regex vs. when to use a proper parser
+- Parsing -- when to use regex vs. when to use a proper parser
 - [[QualityGates]] -- static analysis gates for regex safety in CI/CD

@@ -3,11 +3,10 @@ title: Abstraction
 title_pt: Abstração
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Foundations
-  - Abstraction
 description: Hiding complexity behind simple interfaces, enabling focus on essential details.
 description_pt: Escondendo complexidade atrás de interfaces simples, permitindo foco em detalhes essenciais.
 prerequisites: []

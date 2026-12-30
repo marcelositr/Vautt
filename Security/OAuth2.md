@@ -3,7 +3,7 @@ title: OAuth 2.0
 title_pt: OAuth 2.0
 layer: security
 type: standard
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - Security

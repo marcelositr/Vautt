@@ -3,11 +3,10 @@ title: Input Validation
 title_pt: Validação de Entrada
 layer: security
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Security
-  - InputValidation
 description: Ensuring all input data meets expected criteria before processing.
 description_pt: Garantindo que todos os dados de entrada atendam aos critérios esperados antes do processamento.
 prerequisites: []

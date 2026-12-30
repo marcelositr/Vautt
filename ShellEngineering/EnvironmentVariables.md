@@ -3,11 +3,10 @@ title: Environment Variables
 title_pt: Variáveis de Ambiente
 layer: shell_engineering
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - ShellEngineering
-  - EnvironmentVariables
 description: Using and managing environment variables in shell scripts.
 description_pt: Usando e gerenciando variáveis de ambiente em scripts shell.
 prerequisites: []
@@ -58,11 +57,10 @@ echo "${MY_VAR:-default}"
 # If not set, set it
 : "${MY_VAR:=value}"
 
-# Import from file
-source .env
+# Import from file (portable /bin/sh; `source` is the Bash spelling)
+. ./.env
 
-# Export function
-export -f my_function
+# Exporting functions (export -f) is Bash-only: declare Bash if you need it
 ```
 
 ## Failure Modes

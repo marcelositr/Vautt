@@ -3,11 +3,10 @@ title: Information Theory
 title_pt: Teoria da Informação
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Foundations
-  - InformationTheory
 description: Study of quantification, storage, and communication of information.
 description_pt: Estudo de quantificação, armazenamento e comunicação de informação.
 prerequisites: []
@@ -199,7 +198,7 @@ ascii = "hello".encode('ascii') # Fixed for ASCII
 - [[Complexity]]
 - [[Computability]]
 - [[DataStructures]]
-- [[CryptographyBasics]]
+- [[Cryptography]]
 
 ## Key Takeaways
 
@@ -211,7 +210,6 @@ ascii = "hello".encode('ascii') # Fixed for ASCII
 - Best practice: check data entropy before compressing, use lossless compression for exact-reconstruction requirements, always include error detection for data in transit, and use cryptographically secure RNGs for security-related randomness
 - Related: complexity, computability, data structures, cryptography basics
 
-## Additional Notes
 
 ## Examples
 

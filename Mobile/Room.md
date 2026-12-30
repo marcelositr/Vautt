@@ -1,8 +1,9 @@
 ---
 title: Room Persistence Library
+title_pt: Biblioteca de Persistência Room
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
@@ -12,6 +13,7 @@ tags:
   - Persistence
   - Jetpack
 description: Android's SQLite abstraction layer providing compile-time SQL verification, boilerplate reduction, LiveData/Flow integration, and structured migration support for local data persistence.
+description_pt: Camada de abstração SQLite do Android com verificação de SQL em tempo de compilação, menos boilerplate, integração com LiveData/Flow e migração estruturada.
 ---
 
 # Room Persistence Library
@@ -352,7 +354,7 @@ class OrderDaoTest {
 - [[Android]]
 - [[Databases MOC]]
 - [[DatabaseOptimization]]
-- [[SQLite]]
+- SQLite
 - [[OfflineFirst]]
 - [[Coroutines]]
 - [[MobileArchitecture]]

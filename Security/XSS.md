@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Security
-  - XSS
   - Vulnerability
 description: Vulnerability that allows attackers to inject malicious scripts into web pages.
 description_pt: Vulnerabilidade que permite atacantes injetarem scripts maliciosos em páginas web.

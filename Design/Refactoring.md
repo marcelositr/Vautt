@@ -3,11 +3,10 @@ title: Refactoring
 title_pt: Refatoração
 layer: design
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Design
-  - Refactoring
 description: Improving code structure without changing external behavior.
 description_pt: Melhorando estrutura de código sem alterar comportamento externo.
 prerequisites: []
@@ -222,4 +221,3 @@ def test_refactoring():
 - Best practice: write characterization tests first, make small incremental changes with individual commits, run tests after every step, and never mix refactoring with behavior changes
 - Related: design patterns, code quality, technical debt, cyclomatic complexity, unit testing, cohesion, coupling
 
-## Additional Notes

@@ -3,7 +3,7 @@ title: Consistency
 title_pt: Consistência
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 tags:
   - Architecture
@@ -13,7 +13,7 @@ description: Consistency models and tradeoffs in distributed systems.
 description_pt: Modelos de consistência e tradeoffs em sistemas distribuídos.
 prerequisites:
   - DistributedSystems
-  - CAP
+  - CAPTheorem
 estimated_read_time: 15 min
 difficulty: advanced
 ---

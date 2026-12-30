@@ -1,0 +1,24 @@
+{
+  "name": "Vautt (codinome interno AEGIS)",
+  "base": {
+    "name": "aegis-cos",
+    "version": "0.1.0"
+  },
+  "layers": [
+    "ai_engineering",
+    "architecture",
+    "databases",
+    "design",
+    "devops",
+    "foundations",
+    "mobile",
+    "network",
+    "performance",
+    "principles",
+    "programming",
+    "quality",
+    "security",
+    "shell_engineering",
+    "testing"
+  ]
+}

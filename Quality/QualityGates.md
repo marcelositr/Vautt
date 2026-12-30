@@ -3,7 +3,7 @@ title: Quality Gates
 title_pt: Portões de Qualidade
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Quality

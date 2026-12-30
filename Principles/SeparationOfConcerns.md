@@ -3,11 +3,10 @@ title: Separation of Concerns Principle
 title_pt: Separação de Responsabilidades
 layer: principles
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Principles
-  - SeparationOfConcerns
 description: Dividing code into distinct sections, each handling a specific concern.
 description_pt: Dividir código em seções distintas, cada uma lidando com uma responsabilidade específica.
 prerequisites: []

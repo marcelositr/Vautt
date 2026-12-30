@@ -14,6 +14,8 @@ description_pt: Hub de navegação para princípios de engenharia de software qu
 
 # Principles MOC
 
+Domain overview: [[Principles]]
+
 ## Core Principles
 
 - [[SOLID]] — Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion

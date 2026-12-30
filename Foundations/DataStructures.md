@@ -3,7 +3,7 @@ title: Data Structures
 title_pt: Estruturas de Dados
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Foundations
@@ -337,4 +337,3 @@ Need graph traversal? → Adjacency List
 - Best practice: match data structure to most frequent operations, use built-in collections before custom implementations, consider memory overhead, and use immutable keys in hash tables
 - Related: algorithms, complexity, caching, SQL, NoSQL, database optimization
 
-## Additional Notes

@@ -3,7 +3,7 @@ title: Backpressure
 title_pt: Backpressure
 layer: architecture
 type: pattern
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - Architecture
@@ -14,8 +14,8 @@ description: Flow control mechanism that allows a slow consumer to signal a fast
 description_pt: Mecanismo de controle de fluxo que permite um consumidor lento sinalizar a um produtor rápido para reduzir sua taxa.
 prerequisites:
   - Concurrency
-  - Distributed Systems
-  - Message Queues
+  - DistributedSystems
+  - MessageQueues
 estimated_read_time: 10 min
 difficulty: advanced
 ---

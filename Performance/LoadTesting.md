@@ -3,11 +3,10 @@ title: Load Testing
 title_pt: Teste de Carga
 layer: performance
 type: practice
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Performance
-  - Load Testing
   - Testing
   - Practice
 description: Testing application behavior under load.
@@ -373,7 +372,7 @@ const metrics = {
 - [[ChaosEngineering]]
 - [[CiCd]]
 - [[Alerting]]
-- [[Caching]]
+- [[PerformanceCaching]]
 - [[DatabaseOptimization]]
 
 ## Additional Notes

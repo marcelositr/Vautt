@@ -3,11 +3,10 @@ title: Exit Status
 title_pt: Status de Saída
 layer: shell_engineering
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - ShellEngineering
-  - ExitStatus
 description: Understanding and using exit codes in shell scripts.
 description_pt: Entendendo e usando códigos de saída em scripts shell.
 prerequisites: []

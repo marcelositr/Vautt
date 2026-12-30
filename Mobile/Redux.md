@@ -1,8 +1,9 @@
 ---
 title: Redux
+title_pt: Redux
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
@@ -10,8 +11,8 @@ tags:
   - StateManagement
   - JavaScript
   - TypeScript
-  - UnidirectionalDataFlow
 description: A predictable state container for JavaScript applications using a single immutable state tree, pure reducers, and a unidirectional data flow pattern.
+description_pt: Contêiner de estado previsível para aplicações JavaScript com árvore de estado imutável única, reducers puros e fluxo de dados unidirecional.
 ---
 
 # Redux
@@ -284,7 +285,7 @@ export type AppDispatch = typeof store.dispatch;
 - [[ReactNative]]
 - [[Mobile MOC]]
 - [[MobileArchitecture]]
-- [[StateManagementPatterns]]
-- [[FrontendArchitecture]]
+- StateManagementPatterns
+- FrontendArchitecture
 - [[JavaScript]]
 - [[TypeScript]]

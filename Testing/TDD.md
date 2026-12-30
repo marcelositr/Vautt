@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Testing
-  - TDD
   - Development
 description: Test-Driven Development methodology where tests are written before implementation code.
 description_pt: Metodologia de desenvolvimento onde testes são escritos antes do código de implementação.

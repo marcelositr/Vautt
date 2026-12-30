@@ -3,7 +3,7 @@ title: Cloud Computing
 title_pt: Computação em Nuvem
 layer: architecture
 type: concept
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Architecture

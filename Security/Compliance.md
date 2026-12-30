@@ -1,5 +1,6 @@
 ---
 title: Compliance
+title_pt: Conformidade
 layer: security
 type: concept
 priority: high
@@ -9,6 +10,7 @@ tags:
   - Compliance
   - Audit
 description: Adhering to regulatory requirements, industry standards, and organizational policies for security and privacy.
+description_pt: Adesão a exigências regulatórias, padrões da indústria e políticas organizacionais de segurança e privacidade.
 ---
 
 # Compliance

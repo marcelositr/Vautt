@@ -3,7 +3,7 @@ title: Disaster Recovery
 title_pt: Recuperação de Desastres
 layer: devops
 type: practice
-priority: high
+priority: medium
 version: 1.0.0
 tags:
   - DevOps
@@ -14,7 +14,7 @@ description: Strategies and procedures for recovering systems after catastrophic
 description_pt: Estratégias e procedimentos para recuperar sistemas após falhas catastróficas.
 prerequisites:
   - Monitoring
-  - Infrastructure as Code
+  - InfrastructureAsCode
 estimated_read_time: 12 min
 difficulty: advanced
 ---
@@ -162,7 +162,7 @@ Both regions serve traffic simultaneously. Automatic failover.
 - [[InfrastructureAsCode]] — Automating DR infrastructure
 - [[Monitoring]] — Detecting disasters and tracking recovery
 - [[SRE]] — RTO/RPO as reliability objectives
-- [[BackupStrategies]] — Foundation of disaster recovery
+- [[BackupAndRecovery]] — Foundation of disaster recovery
 - [[IncidentManagement]] — Coordinating recovery efforts
 - [[ChaosEngineering]] — Testing DR by simulating failures
 - [[CiCd]] — Deploying to DR region

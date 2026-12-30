@@ -1,14 +1,15 @@
 ---
 title: Searching Algorithms
+title_pt: Algoritmos de Busca
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Foundations
   - Algorithms
-  - Searching
 description: Algorithms for finding elements or determining membership in data structures: linear, binary, interpolation, hash-based, and tree-based search with their complexity guarantees.
+description_pt: Algoritmos para encontrar elementos ou testar pertencimento em estruturas de dados: busca linear, binária, por interpolação, hash e árvore, com garantias de complexidade.
 ---
 
 # Searching Algorithms

@@ -3,11 +3,10 @@ title: GraphQL Architecture
 title_pt: Arquitetura GraphQL
 layer: architecture
 type: pattern
-priority: medium
+priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - GraphQL
   - API
   - Pattern
 description: API query language and runtime for requesting exactly the data needed.

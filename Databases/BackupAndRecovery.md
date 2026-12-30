@@ -1,13 +1,13 @@
 ---
 title: Backup and Recovery
+title_pt: Backup e Recuperação
 aliases:
   - Backup and Recovery
   - BackupAndRecovery
   - Backup Strategies
   - BackupStrategies
   - DataBackup
-  - DisasterRecovery
-layer: infrastructure
+layer: databases
 type: concept
 priority: critical
 version: 1.0.0
@@ -15,12 +15,10 @@ tags:
   - DevOps
   - Databases
   - Backup
-  - Recovery
-  - DisasterRecovery
 description: Strategies for protecting data through backups and ensuring reliable recovery: full, incremental, differential, point-in-time recovery, and disaster recovery procedures.
+description_pt: Estratégias para proteger dados com backups e garantir recuperação confiável: completo, incremental, diferencial, point-in-time e procedimentos de disaster recovery.
 prerequisites:
-  - "[[DisasterRecovery]]"
-  - "[[DatabaseOptimization]]"
+  - DatabaseOptimization
 estimated_read_time: 8 min
 difficulty: intermediate
 ---

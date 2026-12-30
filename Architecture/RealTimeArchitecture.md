@@ -9,7 +9,6 @@ tags:
   - Architecture
   - Real-Time
   - WebSockets
-  - Event-Driven
   - Streaming
 description: Architecture patterns for real-time applications, streaming, and event-driven systems.
 description_pt: Padrões de arquitetura para aplicações em tempo real, streaming e sistemas orientados a eventos.

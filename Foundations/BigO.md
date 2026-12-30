@@ -1,5 +1,6 @@
 ---
 title: Big-O Notation
+title_pt: Notação Big-O
 layer: foundations
 type: concept
 priority: high
@@ -9,6 +10,7 @@ tags:
   - Algorithms
   - Complexity
 description: Mathematical notation describing the upper bound of an algorithm time or space complexity as input grows.
+description_pt: Notação matemática que descreve o limite superior da complexidade de tempo ou espaço de um algoritmo conforme a entrada cresce.
 ---
 
 # Big-O Notation

@@ -1,15 +1,15 @@
 ---
 title: Graph Theory
+title_pt: Teoria dos Grafos
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Foundations
-  - Graphs
   - Algorithms
-  - Networks
 description: The study of graphs as mathematical structures: traversal, shortest paths, connectivity, flow, and coloring -- with direct applications in systems engineering.
+description_pt: Estudo de grafos como estruturas matemáticas: travessia, caminhos mínimos, conectividade, fluxo e coloração, com aplicações diretas em engenharia de sistemas.
 ---
 
 # Graph Theory

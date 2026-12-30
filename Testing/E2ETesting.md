@@ -7,8 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Testing
-  - E2E
-  - End-to-End
 description: Testing methodology that validates entire application flow from start to finish.
 description_pt: Metodologia de teste que valida todo o fluxo da aplicação do início ao fim.
 prerequisites: []

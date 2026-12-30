@@ -3,11 +3,10 @@ title: Integration Testing
 title_pt: Testes de Integração
 layer: testing
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Testing
-  - IntegrationTesting
 description: Testing how components work together.
 description_pt: Testando como componentes funcionam juntos.
 prerequisites: []

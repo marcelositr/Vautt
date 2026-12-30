@@ -1,16 +1,16 @@
 ---
 title: Auto Scaling
+title_pt: Escalonamento Automático
 layer: architecture
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Architecture
-  - Scaling
   - Cloud
   - Resilience
-  - CostOptimization
 description: Automatically adjusting compute resources based on demand to maintain SLOs and optimize infrastructure costs.
+description_pt: Ajuste automático de recursos de computação conforme a demanda para manter SLOs e otimizar custos de infraestrutura.
 ---
 
 # Auto Scaling
@@ -200,7 +200,7 @@ resource "aws_appautoscaling_target" "dev_api" {
 - [[Monitoring]] and [[Observability]] — you cannot scale what you cannot measure
 - [[Kubernetes]] and [[ContainerOrchestration]] — primary platforms for implementing auto scaling
 - [[Serverless]] — ultimate auto scaling where scaling is abstracted away
-- [[CostOptimization]] and [[ErrorBudgets]] — economic constraints on scaling decisions
+- CostOptimization and [[ErrorBudgets]] — economic constraints on scaling decisions
 - [[Idempotency]] — critical when scaling causes request replays or duplicate processing
 - [[LoadBalancing]] — auto scaling requires a load balancer to distribute traffic across instances
 - [[CloudComputing]] — auto scaling is a core cloud-native capability

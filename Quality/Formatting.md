@@ -3,11 +3,10 @@ title: Code Formatting
 title_pt: Formatação de Código
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Quality
-  - Formatting
 description: Automated code formatting for consistency across a codebase.
 description_pt: Formatação automatizada de código para consistência em toda a base de código.
 prerequisites: []

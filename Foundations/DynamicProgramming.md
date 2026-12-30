@@ -1,15 +1,16 @@
 ---
 title: Dynamic Programming
+title_pt: Programação Dinâmica
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Foundations
   - Algorithms
   - Optimization
-  - Recursion
 description: Solving complex problems by breaking them into overlapping subproblems and storing intermediate results to avoid redundant computation.
+description_pt: Resolução de problemas complexos quebrando-os em subproblemas sobrepostos e guardando resultados intermediários para evitar recomputação.
 ---
 
 # Dynamic Programming
@@ -271,7 +272,7 @@ assert fib(50) == 12586269025
 - [[BigO]] -- Understanding why DP reduces O(2^n) to O(n^2) or O(n^3)
 - [[Algorithms]] -- The broader algorithmic toolkit; DP is one strategy among many
 - [[DataStructures]] -- Efficient lookup of subproblem results; choice of array vs hash table for memoization
-- [[Recursion]] -- The foundation that DP builds upon; understanding call trees vs DAGs
+- Recursion -- The foundation that DP builds upon; understanding call trees vs DAGs
 - [[Complexity]] -- Space-time tradeoffs are central to DP design
 - [[Principles/Determinism]] -- DP computations are deterministic given the same input and recurrence
 - [[Principles/KISS]] -- Always check if a greedy or mathematical solution exists before committing to DP

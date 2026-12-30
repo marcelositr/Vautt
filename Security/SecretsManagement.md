@@ -3,11 +3,10 @@ title: Secrets Management
 title_pt: Gerenciamento de Segredos
 layer: security
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Security
-  - SecretsManagement
 description: Secure handling of passwords, API keys, tokens, and other sensitive data.
 description_pt: Manuseio seguro de senhas, chaves de API, tokens e outros dados sensíveis.
 prerequisites: []

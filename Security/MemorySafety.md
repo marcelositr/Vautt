@@ -3,7 +3,7 @@ title: Memory Safety
 title_pt: Segurança de Memória
 layer: security
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Security
@@ -147,7 +147,7 @@ fn safe_copy(input: &str) -> String {
 
 - [[Security MOC]]
 - [[Concurrency]]
-- [[CryptographyBasics]]
+- [[Cryptography]]
 - [[SecureCoding]]
 - [[VulnerabilityAssessment]]
 

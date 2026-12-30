@@ -1,13 +1,14 @@
 ---
 title: Design
+title_pt: Design
 layer: design
 type: index
-priority: high
 version: 1.0.0
 tags:
   - Design
   - Index
 description: Design patterns, anti-patterns, code smells, refactoring, and API/interface design.
+description_pt: Padrões de projeto, anti-padrões, code smells, refatoração e desenho de API e interface.
 ---
 
 # Design

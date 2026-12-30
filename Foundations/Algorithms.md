@@ -330,4 +330,3 @@ Memory constrained? → In-place algorithm
 - Best practice: understand the problem first, choose based on input scale and data characteristics, prefer clarity over cleverness, measure before optimizing, and use standard library implementations when adequate
 - Related: data structures, complexity analysis, performance optimization, profiling
 
-## Additional Notes

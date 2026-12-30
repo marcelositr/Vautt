@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Network
-  - REST
   - API
   - Pattern
 description: Architectural style for designing networked applications.

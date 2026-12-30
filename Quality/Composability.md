@@ -3,19 +3,17 @@ title: Composability
 title_pt: Composabilidade
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
   - Design
-  - Composability
   - Modularity
-  - FunctionalProgramming
 description: The ability to combine small, focused components into larger systems with predictable behavior and minimal integration friction.
 description_pt: A capacidade de combinar componentes pequenos e focados em sistemas maiores com comportamento previsivel e minimo atrito de integracao.
 prerequisites:
-  - [[CodeQuality]]
-  - [[Architecture]]
+  - CodeQuality
+  - Architecture
 estimated_read_time: 15 min
 difficulty: intermediate
 ---
@@ -223,6 +221,6 @@ process_users = compose(
 - [[Composability]] -- this concept's role in the broader quality framework
 - [[DeveloperExperience]] -- composable APIs improve DX by enabling incremental learning
 - [[QualityGates]] -- enforce composability standards (e.g., no god classes, max coupling metrics)
-- [[FunctionalProgramming]] -- paradigm where composability is a first-class concern
+- FunctionalProgramming -- paradigm where composability is a first-class concern
 - [[Design]] -- design patterns that enable or inhibit composability
 - [[TechnicalDebt]] -- poor composability as a form of structural debt

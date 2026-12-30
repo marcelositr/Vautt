@@ -3,11 +3,10 @@ title: Visual Regression Testing
 title_pt: Teste de Regressão Visual
 layer: testing
 type: concept
-priority: medium
+priority: low
 version: 1.0.0
 tags:
   - Testing
-  - Visual
   - Regression
 description: Testing technique that detects visual changes in UI.
 description_pt: Técnica de teste que detecta mudanças visuais na interface.

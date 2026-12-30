@@ -3,17 +3,14 @@ title: IoT Architecture
 title_pt: Arquitetura IoT
 layer: architecture
 type: concept
-priority: medium
+priority: low
 version: 1.0.0
 tags:
   - Architecture
-  - IoT
-  - Internet of Things
 description: Architecture for Internet of Things systems.
 description_pt: Arquitetura para sistemas de Internet das Coisas.
 prerequisites:
   - EdgeComputing
-  - Serverless
 ---
 
 # IoT Architecture

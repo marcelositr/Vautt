@@ -3,18 +3,15 @@ title: Text Processing
 title_pt: Processamento de Texto
 layer: shell_engineering
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - ShellEngineering
-  - TextProcessing
   - Pipelines
-  - UnixTools
 description: Unix text processing tools and pipeline patterns — from basic file operations to advanced pattern matching with grep, sed, and awk.
 description_pt: Ferramentas de processamento de texto Unix e padrões de pipeline — de operações básicas de arquivo a correspondência avançada de padrões com grep, sed e awk.
 prerequisites:
-  - "[[Pipelines]]"
-  - "[[BashBestPractices]]"
+  - Pipelines
 estimated_read_time: 15 min
 difficulty: intermediate
 ---

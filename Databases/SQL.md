@@ -8,7 +8,6 @@ version: 1.0.0
 tags:
   - Databases
   - SQL
-  - Relational
   - Concept
 description: Relational database concepts, design, and optimization.
 description_pt: Conceitos, design e otimização de banco de dados relacional.

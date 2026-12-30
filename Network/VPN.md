@@ -9,7 +9,6 @@ tags:
   - Network
   - Security
   - VPN
-  - Remote Access
 description: VPN setup, protocols, and configuration for secure remote access.
 description_pt: Configuração de VPN, protocolos e configuração para acesso remoto seguro.
 prerequisites:

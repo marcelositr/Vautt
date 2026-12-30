@@ -3,7 +3,7 @@ title: TypeScript
 title_pt: TypeScript
 layer: programming
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Programming

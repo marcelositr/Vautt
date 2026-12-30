@@ -1,5 +1,6 @@
 ---
 title: Security Architecture
+title_pt: Arquitetura de Segurança
 layer: security
 type: concept
 priority: high
@@ -9,6 +10,7 @@ tags:
   - Architecture
   - Design
 description: The structural design of security controls, mechanisms, and their interactions within a system.
+description_pt: Desenho estrutural de controles, mecanismos e interações de segurança dentro de um sistema.
 ---
 
 # Security Architecture

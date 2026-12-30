@@ -1,8 +1,9 @@
 ---
 title: Retry Pattern
+title_pt: Padrão de Repetição
 layer: architecture
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Architecture
@@ -11,6 +12,7 @@ tags:
   - Reliability
   - DistributedSystems
 description: Automatically retrying failed operations to handle transient faults, with exponential backoff, jitter, and proper idempotency guarantees.
+description_pt: Repetição automática de operações que falharam para lidar com falhas transitórias, com backoff exponencial, jitter e garantias de idempotência.
 ---
 
 # Retry Pattern
@@ -338,7 +340,7 @@ retry.getEventPublisher().onError(event -> {
 - [[Backpressure]] — controlling input rate when retries are contributing to overload
 - [[RateLimiting]] — 429 Too Many Requests with Retry-After header tells clients when to retry
 - [[BulkheadPattern]] — isolating retry traffic from normal traffic
-- [[Timeout]] — deadlines that bound total retry time
+- Timeout — deadlines that bound total retry time
 - [[ErrorHandling]] — classifying which errors are retryable
 - [[DistributedSystems]] — why retries are necessary (everything fails in distributed systems)
 - [[Monitoring]] and [[Observability]] — measuring retry behavior in production

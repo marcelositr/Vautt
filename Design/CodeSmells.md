@@ -3,11 +3,10 @@ title: Code Smells
 title_pt: Cheiros de Código
 layer: design
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Design
-  - CodeSmells
 description: Indicators of possible problems in code that may indicate deeper issues.
 description_pt: Indicadores de problemas possíveis no código que podem indicar questões mais profundas.
 prerequisites: []
@@ -190,4 +189,3 @@ class OrderPrinter:
 - Best practice: evaluate smells in context (importance, stability, likelihood of change), address them when they impede change, and ensure test coverage before refactoring
 - Related: anti-patterns, refactoring, code quality, test-driven development
 
-## Additional Notes

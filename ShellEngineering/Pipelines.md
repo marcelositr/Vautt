@@ -3,7 +3,7 @@ title: Pipelines
 title_pt: Pipelines
 layer: shell_engineering
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - ShellEngineering
@@ -126,7 +126,7 @@ grep pattern file.txt
 
 - [[BashBestPractices]]
 - [[TextProcessing]]
-- [[TextTools]]
+- [[TextProcessing]]
 - [[CiCd]]
 - [[Docker]]
 - [[Monitoring]]

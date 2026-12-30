@@ -9,12 +9,10 @@ tags:
   - DevOps
   - SRE
   - Operations
-  - On-Call
 description: Structured approach to responding to, managing, and learning from production incidents.
 description_pt: Abordagem estruturada para responder, gerenciar e aprender com incidentes de produção.
 prerequisites:
   - Observability
-  - Alerting
 estimated_read_time: 10 min
 difficulty: intermediate
 ---

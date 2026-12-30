@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - Cohesion
 description: The degree to which elements inside a module belong together; goal is high cohesion.
 description_pt: O grau em que elementos dentro de um módulo pertencem juntos; objetivo é alta coesão.
 prerequisites: []

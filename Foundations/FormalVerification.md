@@ -1,15 +1,14 @@
 ---
 title: Formal Verification
+title_pt: Verificação Formal
 layer: foundations
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Foundations
-  - Verification
-  - Proofs
-  - Correctness
 description: Using mathematical methods to prove the correctness of algorithms, protocols, and systems -- going beyond testing to establish guarantees.
+description_pt: Uso de métodos matemáticos para provar a correção de algoritmos, protocolos e sistemas, indo além de testes para estabelecer garantias.
 ---
 
 # Formal Verification

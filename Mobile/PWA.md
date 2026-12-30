@@ -1,17 +1,16 @@
 ---
 title: Progressive Web Apps
+title_pt: Aplicações Web Progressivas
 layer: mobile
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Mobile
   - Web
-  - PWA
-  - ServiceWorker
   - Offline
-  - WebApp
 description: Web applications that use service workers, web app manifests, and modern web APIs to deliver native-app-like experiences: offline support, push notifications, background sync, and installability.
+description_pt: Aplicações web que usam service workers, manifesto e APIs modernas para entregar experiência de app nativo: offline, notificações push, sincronização em segundo plano e instalabilidade.
 ---
 
 # Progressive Web Apps
@@ -316,7 +315,7 @@ self.addEventListener('message', (event) => {
 - [[Mobile MOC]]
 - [[OfflineFirst]]
 - [[CrossPlatform]]
-- [[ServiceWorkers]]
+- ServiceWorkers
 - [[Caching]]
-- [[WebPerformance]]
+- WebPerformance
 - [[MobileArchitecture]]

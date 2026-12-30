@@ -10,7 +10,6 @@ tags:
   - Security
   - Firewall
   - VPN
-  - Zero Trust
 description: Network security principles, firewalls, VPNs, and zero trust architecture.
 description_pt: Princípios de segurança de rede, firewalls, VPNs e arquitetura de confiança zero.
 prerequisites:

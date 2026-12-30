@@ -7,8 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Security
-  - JWT
-  - Tokens
   - Authentication
 description: JSON Web Tokens for secure information transmission.
 description_pt: JSON Web Tokens para transmissão segura de informações.

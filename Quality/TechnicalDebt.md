@@ -3,7 +3,7 @@ title: Technical Debt
 title_pt: Dívida Técnica
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Quality

@@ -7,14 +7,12 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - Messaging
   - DistributedSystems
   - Async
 description: Asynchronous communication pattern using message brokers for decoupled, reliable service communication.
 description_pt: Padrão de comunicação assíncrona usando brokers de mensagens para comunicação desacoplada e confiável entre serviços.
 prerequisites:
-  - Distributed Systems
-  - Event Architecture
+  - DistributedSystems
 estimated_read_time: 15 min
 difficulty: advanced
 ---

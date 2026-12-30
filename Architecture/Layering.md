@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - Layering
 description: Organizing code into distinct layers with specific responsibilities and dependency flow.
 description_pt: Organizando código em camadas distintas com responsabilidades específicas e fluxo de dependência.
 prerequisites: []

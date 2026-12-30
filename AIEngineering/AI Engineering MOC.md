@@ -1,11 +1,10 @@
 ---
 title: AI Engineering MOC
 title_pt: Engenharia de IA — Mapa de Conteúdo
-layer: ai
+layer: ai_engineering
 type: index
 version: 1.0.0
 tags:
-  - AI
   - MOC
   - Index
 description: Navigation hub for AI-assisted development, prompt engineering, and AI validation.
@@ -13,6 +12,8 @@ description_pt: Hub de navegação para desenvolvimento assistido por IA, engenh
 ---
 
 # AI Engineering MOC
+
+Domain overview: [[AIEngineering]]
 
 ## AI-Assisted Development
 
@@ -29,6 +30,10 @@ description_pt: Hub de navegação para desenvolvimento assistido por IA, engenh
 - [[AIValidation]] — Verifying correctness and quality of AI-generated outputs
 - [[HallucinationDetection]] — Identifying when AI generates false or fabricated information
 - [[HumanVerification]] — Human-in-the-loop processes for validating AI decisions
+
+## Fact Checking
+
+- [[FactChecking]] — Verifying AI claims against external sources
 
 ## Reasoning Path
 

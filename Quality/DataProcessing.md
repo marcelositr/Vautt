@@ -3,20 +3,17 @@ title: Data Processing
 title_pt: Processamento de Dados
 layer: quality
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Quality
   - Data
-  - Processing
-  - ETL
   - Streaming
-  - Batch
 description: Techniques for transforming, validating, and moving data through systems -- batch and streaming -- with correctness, efficiency, and observability guarantees.
 description_pt: Tecnicas para transformar, validar e mover dados atraves de sistemas -- batch e streaming -- com garantias de correcao, eficiencia e observabilidade.
 prerequisites:
-  - [[Performance]]
-  - [[Architecture]]
+  - Performance
+  - Architecture
 estimated_read_time: 15 min
 difficulty: advanced
 ---

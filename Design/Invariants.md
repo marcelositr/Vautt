@@ -3,7 +3,7 @@ title: Invariants
 title_pt: Invariantes
 layer: design
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Design

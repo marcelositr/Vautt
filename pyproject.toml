@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vautt"
+version = "0.1.0"
+description = "Governance knowledge base for AI-assisted engineering: vault, engine and MCP server."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+# SDK oficial do MCP, versão travada de propósito: checada na documentação
+# oficial em 2026-12-30. Atualizar é decisão registrada, não acidente.
+dependencies = ["mcp==2.4.1"]
+
+[project.scripts]
+vautt-mcp = "engine.mcp.server:main"
+
+[tool.setuptools]
+packages = ["engine", "engine.mcp", "engine.tools"]

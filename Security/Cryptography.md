@@ -1,7 +1,7 @@
 ---
 title: Cryptography
+title_pt: Criptografia
 aliases:
-  - Cryptography
   - Encryption
   - Crypto
   - DataEncryption
@@ -11,13 +11,11 @@ priority: critical
 version: 1.0.0
 tags:
   - Security
-  - Cryptography
   - Encryption
-  - DataProtection
 description: The practice and study of techniques for secure communication, including encryption algorithms, key management, and cryptographic protocols.
+description_pt: Prática e estudo de técnicas de comunicação segura, incluindo algoritmos de cifragem, gestão de chaves e protocolos criptográficos.
 prerequisites:
-  - "[[SecurityArchitecture]]"
-  - "[[SecureCoding]]"
+  - SecurityArchitecture
 estimated_read_time: 8 min
 difficulty: advanced
 ---
@@ -143,13 +141,13 @@ Using `random()` or `Math.random()` instead of cryptographically secure RNGs.
 
 ## Related Topics
 
-- [[TLS]]
+- [[TlsSsl]]
 - [[SecretsManagement]]
 - [[SecurityHeaders]]
-- [[JWT]]
+- [[JWTTokens]]
 - [[ZeroTrust]]
 - [[SecureCoding]]
-- [[Hashing]]
+- [[Cryptography]]
 
 ## Key Takeaways
 

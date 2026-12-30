@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - Monoliths
 description: Single-deployment architectural style where all components are part of one unified application.
 description_pt: Estilo arquitetural de implantação única onde todos os componentes fazem parte de uma aplicação unificada.
 prerequisites: []

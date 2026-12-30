@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - Architecture
-  - CQRS
   - Pattern
   - Design
 description: Architectural pattern that separates read and write operations into different models.

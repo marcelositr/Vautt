@@ -3,15 +3,13 @@ title: Memory Models
 title_pt: Modelos de Memória
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 id: core.arch.memorymodels.v1
 tags:
   - Architecture
-  - MemoryModels
   - Concurrency
   - DistributedSystems
-  - LowLevel
 keywords:
   - memory model
   - happens-before
@@ -25,6 +23,7 @@ keywords:
   - Java Memory Model
   - C++ memory model
 description: Formal specification of how threads/processes observe memory operations — defines what reorderings are allowed, when writes become visible, and how synchronization establishes ordering.
+description_pt: Especificação formal de como threads e processos observam operações de memória: define reordenações permitidas, quando escritas ficam visíveis e como a sincronização estabelece ordem.
 ---
 
 # Memory Models

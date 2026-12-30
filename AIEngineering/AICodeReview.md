@@ -7,7 +7,6 @@ priority: high
 version: 1.0.0
 tags:
   - AIEngineering
-  - AICodeReview
 description: Using AI to analyze code and suggest improvements, automate code reviews, and enhance developer productivity.
 description_pt: Usando IA para analisar código e sugerir melhorias, automatizar revisões de código e aumentar produtividade do desenvolvedor.
 prerequisites: []

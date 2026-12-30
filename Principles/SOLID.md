@@ -3,11 +3,10 @@ title: SOLID Principles
 title_pt: Princípios SOLID
 layer: principles
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Principles
-  - SOLID
 description: Five principles for object-oriented design: Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion.
 description_pt: Cinco princípios para design orientado a objetos: Responsabilidade Única, Aberto/Fechado, Substituição de Liskov, Segregação de Interface, Inversão de Dependência.
 prerequisites: []
@@ -434,4 +433,3 @@ class PostgresUserRepository(UserRepository): ...
 - Best practice: apply SOLID proportionally to system complexity, program to interfaces, use constructor injection, ensure subclasses honor parent contracts, and split fat interfaces into client-specific ones
 - Related: coupling, cohesion, design patterns, refactoring, GRASP, modularity, separation of concerns
 
-## Additional Notes

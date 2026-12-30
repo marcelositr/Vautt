@@ -3,12 +3,11 @@ title: State Machines
 title_pt: Máquinas de Estado
 layer: architecture
 type: concept
-priority: critical
+priority: low
 version: 1.0.0
 id: core.arch.statemachines.v1
 tags:
   - Architecture
-  - StateMachines
   - DesignPatterns
   - DistributedSystems
 keywords:
@@ -23,6 +22,7 @@ keywords:
   - discriminated union
   - XState
 description: Formal model of computation using states and transitions — essential for reasoning about systems with stateful behavior, protocols, workflows, and UI.
+description_pt: Modelo formal de computação com estados e transições, essencial para raciocinar sobre sistemas com comportamento stateful, protocolos, workflows e interface.
 ---
 
 # State Machines

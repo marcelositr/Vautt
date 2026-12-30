@@ -321,7 +321,7 @@ data = load_production_data()  # Real size
 - [[LoadTesting]]
 - [[Algorithms]]
 - [[Complexity]]
-- [[Caching]]
+- [[PerformanceCaching]]
 
 ## Additional Notes
 

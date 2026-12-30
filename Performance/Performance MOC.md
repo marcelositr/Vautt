@@ -22,7 +22,7 @@ description_pt: Hub de navegação para profiling de performance, otimização e
 
 ## Performance Concepts
 
-- [[Caching]] — Storing frequently accessed data to reduce latency
+- [[PerformanceCaching]] — Storing frequently accessed data to reduce latency
 - [[ConnectionPooling]] — Managing database and service connections efficiently
 - [[MemoryManagement]] — Managing memory allocation and preventing memory issues
 - [[LatencyOptimization]] — Reducing response time and tail latency
@@ -32,7 +32,7 @@ description_pt: Hub de navegação para profiling de performance, otimização e
 1. Measure: [[PerformanceProfiling]] → identify bottlenecks
 2. Optimize: [[PerformanceOptimization]] → fix bottlenecks, avoid premature optimization
 3. Validate: [[LoadTesting]] → confirm system handles expected load
-4. Cache: [[Caching]] → reduce repeated computations
+4. Cache: [[PerformanceCaching]] → reduce repeated computations
 5. Connect: [[ConnectionPooling]] → efficient database access
 6. Manage: [[MemoryManagement]] → prevent memory issues
 7. Optimize latency: [[LatencyOptimization]] → reduce P99 latency
@@ -40,7 +40,7 @@ description_pt: Hub de navegação para profiling de performance, otimização e
 ## Cross-Domain Links
 
 - [[PerformanceProfiling]] → [[Monitoring]] → [[Observability]]
-- [[PerformanceOptimization]] → [[DatabaseOptimization]] → [[Caching]]
+- [[PerformanceOptimization]] → [[DatabaseOptimization]] → [[PerformanceCaching]]
 - [[PerformanceOptimization]] → [[Algorithms]] → [[Complexity]]
 - [[LoadTesting]] → [[CiCd]] → [[ChaosEngineering]]
 - [[PerformanceOptimization]] → [[Concurrency]] → [[DistributedSystems]]

@@ -8,7 +8,6 @@ version: 1.0.0
 tags:
   - Security
   - TLS
-  - SSL
   - Encryption
   - Standard
 description: Cryptographic protocols for secure communication over networks.

@@ -1,17 +1,16 @@
 ---
 title: Redis
+title_pt: Redis
 layer: databases
 type: concept
-priority: high
+priority: low
 version: 2.0.0
 tags:
   - Databases
-  - Redis
   - Caching
-  - InMemory
   - DataStructures
-  - PubSub
 description: An in-memory data store used as database, cache, and message broker with sub-millisecond latency, supporting rich data structures and persistence options.
+description_pt: Armazenamento em memória usado como banco de dados, cache e broker de mensagens com latência sub-milissegundo, estruturas ricas e opções de persistência.
 ---
 
 # Redis

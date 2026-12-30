@@ -3,7 +3,7 @@ title: Authentication
 title_pt: Autenticação
 layer: security
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Security

@@ -3,7 +3,7 @@ title: JavaScript
 title_pt: JavaScript
 layer: programming
 type: concept
-priority: high
+priority: low
 version: 1.0.0
 tags:
   - Programming
