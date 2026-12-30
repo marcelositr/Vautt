@@ -18,6 +18,7 @@ Domain overview: [[ShellEngineering]]
 ## Shell Fundamentals
 
 - [[POSIXShell]] — Portable shell scripting following POSIX standards
+- [[POSIXPortabilityWorkflow]] — Workflow to keep AI-written shell portable POSIX, verified on independent implementations
 - [[BashBestPractices]] — Modern bash scripting patterns and conventions
 
 ## Text Processing
