@@ -1,21 +1,21 @@
 ---
-title: AEGIS — Map of Content
-title_pt: AEGIS — Mapa de Conteúdo
+title: Vautt — Map of Content
+title_pt: Vautt — Mapa de Conteúdo
 layer: meta
 type: index
 version: 1.0.0
 tags:
   - Index
   - MOC
-description: Top-level navigation hub for the entire AEGIS vault. Entry point for AI reasoning and human exploration.
-description_pt: Hub de navegação de nível superior para todo o vault AEGIS. Ponto de entrada para raciocínio de IA e exploração humana.
+description: Top-level navigation hub for the entire Vautt vault. Entry point for AI reasoning and human exploration.
+description_pt: Hub de navegação de nível superior para todo o vault Vautt. Ponto de entrada para raciocínio de IA e exploração humana.
 ---
 
-# AEGIS — Map of Content
+# Vautt — Map of Content
 
 ## Overview
 
-AEGIS is a structured engineering knowledge base with governance: decision rules, failure modes and maps for human and AI reasoning, from fundamentals through architecture, security, testing and operations.
+Vautt is a structured engineering knowledge base with governance: decision rules, failure modes and maps for human and AI reasoning, from fundamentals through architecture, security, testing and operations.
 
 ## Domains
 

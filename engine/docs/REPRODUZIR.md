@@ -34,10 +34,10 @@ Jeito rápido, com o bootstrap:
 
 ```sh
 git clone -b base-reproduzivel <url-deste-repo> aegis-cos
-python3 aegis-cos/tools/init.py meu-vault --name "Meu Projeto" --domains "Radio,Operacao,Arquivo"
+python3 aegis-cos/engine/tools/init.py meu-vault --name "Meu Projeto" --domains "Radio,Operacao,Arquivo"
 cd meu-vault
 python3 engine/tools/validate.py .
-python3 -m unittest discover -s tools -p 'test_*.py'
+python3 -m unittest discover -s engine/tools -p 'test_*.py'
 ```
 
 O `init.py` copia o motor, cria MOC raiz, stub e MOC por domínio, inbox de
@@ -59,7 +59,7 @@ Jeito manual, para entender o esqueleto:
 
    ```sh
    python3 engine/tools/validate.py .
-   python3 -m unittest discover -s tools -p 'test_*.py'
+   python3 -m unittest discover -s engine/tools -p 'test_*.py'
    ```
 
 7. Abra no Obsidian (ou editor Markdown) e navegue só pelos links a partir do

@@ -1,4 +1,4 @@
-# AEGIS — Cognitive Engineering OS
+# Vautt — governança para engenharia assistida por IA
 
 Base de conhecimento e governança para agentes de IA e para quem trabalha com eles:
 notas de engenharia ligadas em grafo, regras de decisão explícitas e validação
@@ -25,9 +25,11 @@ Misturar as camadas é o erro que este desenho existe para evitar.
 - **Humano:** abra a pasta no Obsidian (ou qualquer editor Markdown) e comece
   pelo `MOC.md`. Os links são wikilinks no estilo Obsidian, resolvidos pelo nome
   da nota.
-- **Agente de IA:** leia `AGENTS.md` primeiro. Carregue o `MOC.md`, siga o
-  caminho de raciocínio do domínio e abra só as notas relevantes para a tarefa.
-  O vault inteiro não cabe — nem deve caber — num contexto só.
+- **Agente de IA:** conecte o servidor MCP e consulte antes de decidir:
+  `route_task` devolve as notas relevantes com as regras e a justificativa.
+  Instalação e configuração em `engine/docs/MCP.md`. Sem MCP, leia
+  `AGENTS.md`, carregue o `MOC.md` e abra só as notas relevantes. O vault
+  inteiro não cabe — nem deve caber — num contexto só.
 - **Validar o vault:**
 
   ```sh
@@ -54,11 +56,12 @@ reprova — e que o próximo leitor, humano ou IA, não consegue usar.
 
 ## Estado
 
-Branch `base-reproduzivel`: casca restaurada, contrato congelado, validador
-verde sobre o vault inteiro (260 notas, 0 erros, 0 avisos) e bootstrap
-`engine/tools/init.py` provado em diretório limpo. O conteúdo das notas é a base de
-exemplo; destilação de conteúdo é o próximo passo, e o merge na `main` é
-decisão do dono do repositório.
+Branch `base-reproduzivel`: motor separado em `engine/`, contrato com
+prioridade por destilação e idioma padronizado (inglês canônico, português
+completo no frontmatter), validador verde sobre o vault inteiro (260 notas,
+0 erros, 0 avisos), bootstrap provado em diretório limpo e servidor MCP
+somente leitura respondendo às seis ferramentas. Grátis e MIT. O merge na
+`main` e a abertura do repositório são decisão do dono.
 
 ## Licença
 
