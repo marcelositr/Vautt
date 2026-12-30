@@ -11,7 +11,7 @@ que é, a que camada pertence e com o que se relaciona; cada domínio tem um map
 
 ## As três camadas
 
-1. **Motor** — contrato, templates e validador (`docs/`, `templates/`, `tools/`).
+1. **Motor** — contrato, templates e validador (`engine/`: docs, templates e tools).
    É a parte reproduzível: outro projeto, mesmo de outro assunto, clona esta base.
 2. **Base de conhecimento** — as notas de engenharia na raiz, organizadas por
    domínio, com `MOC.md` como ponto de entrada.
@@ -31,7 +31,7 @@ Misturar as camadas é o erro que este desenho existe para evitar.
 - **Validar o vault:**
 
   ```sh
-  python3 tools/validate.py .
+  python3 engine/tools/validate.py .
   ```
 
   Erro reprova (exit 1). Aviso não reprova, salvo com `--strict`.
@@ -39,16 +39,16 @@ Misturar as camadas é o erro que este desenho existe para evitar.
 ## Como reproduzir em outro projeto
 
 ```sh
-python3 tools/init.py meu-vault --name "Meu Projeto" --domains "Radio,Operacao,Arquivo"
+python3 engine/tools/init.py meu-vault --name "Meu Projeto" --domains "Radio,Operacao,Arquivo"
 ```
 
 O bootstrap cria o esqueleto completo sem copiar nota de conteúdo nenhuma.
 Detalhe, jeito manual e checklist de prova em ambiente limpo:
-`docs/REPRODUZIR.md`.
+`engine/docs/REPRODUZIR.md`.
 
 ## Contrato das notas
 
-Veja `docs/CONTRATO.md`: frontmatter obrigatório, convenção de nomes, regras de
+Veja `engine/docs/CONTRATO.md`: frontmatter obrigatório, convenção de nomes, regras de
 link, camadas e tipos aceitos. Nota fora do contrato é nota que o validador
 reprova — e que o próximo leitor, humano ou IA, não consegue usar.
 
@@ -56,7 +56,7 @@ reprova — e que o próximo leitor, humano ou IA, não consegue usar.
 
 Branch `base-reproduzivel`: casca restaurada, contrato congelado, validador
 verde sobre o vault inteiro (260 notas, 0 erros, 0 avisos) e bootstrap
-`tools/init.py` provado em diretório limpo. O conteúdo das notas é a base de
+`engine/tools/init.py` provado em diretório limpo. O conteúdo das notas é a base de
 exemplo; destilação de conteúdo é o próximo passo, e o merge na `main` é
 decisão do dono do repositório.
 

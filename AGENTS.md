@@ -6,7 +6,7 @@ humano ou IA, segue estas regras.
 ## Antes de qualquer tarefa
 
 1. Leia `MOC.md` para se localizar nos domínios.
-2. Leia `docs/CONTRATO.md` antes de criar ou editar qualquer nota.
+2. Leia `engine/docs/CONTRATO.md` antes de criar ou editar qualquer nota.
 3. Abra só as notas relevantes para a tarefa. Não despeje o vault inteiro no
    contexto: siga os caminhos de raciocínio dos MOCs.
 
@@ -34,7 +34,7 @@ humano ou IA, segue estas regras.
 ## Antes de entregar
 
 ```sh
-python3 tools/validate.py .
+python3 engine/tools/validate.py .
 python3 -m unittest discover -s tools -p 'test_*.py'
 ```
 
