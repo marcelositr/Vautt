@@ -316,7 +316,7 @@ self.addEventListener('message', (event) => {
 - [[Mobile MOC]]
 - [[OfflineFirst]]
 - [[CrossPlatform]]
-- [[ServiceWorkers]]
+- ServiceWorkers
 - [[Caching]]
-- [[WebPerformance]]
+- WebPerformance
 - [[MobileArchitecture]]

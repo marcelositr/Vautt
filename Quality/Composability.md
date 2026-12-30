@@ -223,6 +223,6 @@ process_users = compose(
 - [[Composability]] -- this concept's role in the broader quality framework
 - [[DeveloperExperience]] -- composable APIs improve DX by enabling incremental learning
 - [[QualityGates]] -- enforce composability standards (e.g., no god classes, max coupling metrics)
-- [[FunctionalProgramming]] -- paradigm where composability is a first-class concern
+- FunctionalProgramming -- paradigm where composability is a first-class concern
 - [[Design]] -- design patterns that enable or inhibit composability
 - [[TechnicalDebt]] -- poor composability as a form of structural debt

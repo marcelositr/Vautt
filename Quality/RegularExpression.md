@@ -312,5 +312,5 @@ def search_simple(query: str, documents: list[str]) -> list[str]:
 - [[Performance]] -- regex engine performance characteristics, backtracking complexity
 - [[DataProcessing]] -- regex for log parsing, data extraction, and text transformation
 - [[TypeSafety]] -- typed regex libraries that validate patterns at compile time
-- [[Parsing]] -- when to use regex vs. when to use a proper parser
+- Parsing -- when to use regex vs. when to use a proper parser
 - [[QualityGates]] -- static analysis gates for regex safety in CI/CD

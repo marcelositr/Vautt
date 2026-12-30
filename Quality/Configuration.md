@@ -235,7 +235,7 @@ class FeatureFlagService {
 - [[DevOps]] -- configuration as part of the deployment pipeline and infrastructure management
 - [[Security]] -- secrets management, preventing credential leakage
 - [[QualityGates]] -- validate configuration schema before deployment
-- [[TwelveFactor]] -- methodology that formalized config/code separation
+- TwelveFactor -- methodology that formalized config/code separation
 - [[Architecture]] -- configuration-driven architecture patterns
 - [[DeveloperExperience]] -- local configuration setup for developer productivity
 - [[DataProcessing]] -- configuration of data pipelines and processing parameters

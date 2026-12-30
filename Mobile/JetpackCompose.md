@@ -150,9 +150,9 @@ fun UserRow(user: User) {
 ## Related Topics
 
 - [[Mobile MOC]]
-- [[AndroidArchitecture]]
+- AndroidArchitecture
 - [[Kotlin]]
-- [[AndroidDataAndNetworking]]
+- AndroidDataAndNetworking
 - [[MobileArchitecture]]
 
 ## Best Practices

@@ -200,8 +200,8 @@ resources:
 
 - [[PerformanceProfiling]] — Finding memory issues
 - [[PerformanceOptimization]] — Overall performance
-- [[GarbageCollection]] — Automatic memory management
-- [[MemoryLeaks]] — Common leak patterns
+- GarbageCollection — Automatic memory management
+- MemoryLeaks — Common leak patterns
 
 ## Key Takeaways
 

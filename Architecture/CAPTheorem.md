@@ -152,10 +152,10 @@ When designing a new service, answer these questions:
 - [[DistributedSystems]] — foundational concepts for distributed architecture
 - [[DistributedTransactions]] — handling transactions across consistency boundaries
 - [[SagaPattern]] — compensating transactions for AP-style distributed operations
-- [[EventualConsistency]] — the consistency model used by AP systems
+- EventualConsistency — the consistency model used by AP systems
 - [[Resilience]] — designing systems that withstand partitions and failures
 - [[CircuitBreaker]] — fail-fast mechanism to handle partitioned dependencies
-- [[Replication]] — the mechanism that creates CAP tradeoffs
+- Replication — the mechanism that creates CAP tradeoffs
 - [[ChaosEngineering]] — testing partition scenarios proactively
 - [[Monitoring]] and [[Observability]] — detecting and measuring partition behavior
 - [[Databases]] — database selection through the CAP lens

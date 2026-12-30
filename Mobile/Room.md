@@ -352,7 +352,7 @@ class OrderDaoTest {
 - [[Android]]
 - [[Databases MOC]]
 - [[DatabaseOptimization]]
-- [[SQLite]]
+- SQLite
 - [[OfflineFirst]]
 - [[Coroutines]]
 - [[MobileArchitecture]]

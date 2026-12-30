@@ -145,7 +145,7 @@ Platform-specific (20%):
 - [[MobileArchitecture]]
 - [[MobileTesting]]
 - [[Flutter]]
-- [[Xamarin]]
+- Xamarin
 - [[PWA]]
 - [[APIDesign]]
 - [[CiCd]]

@@ -311,6 +311,6 @@ class OrderViewModelTest {
 - [[Mobile MOC]]
 - [[MobileArchitecture]]
 - [[MobileTesting]]
-- [[Flow]]
-- [[StructuredConcurrency]]
-- [[CoroutinesVsRxJava]]
+- Flow
+- StructuredConcurrency
+- CoroutinesVsRxJava

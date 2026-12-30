@@ -340,10 +340,10 @@ struct OrderListView: View {
 ## Related Topics
 
 - [[Mobile MOC]]
-- [[iOSArchitecture]]
+- iOSArchitecture
 - [[Swift]]
-- [[iOSDataAndNetworking]]
+- iOSDataAndNetworking
 - [[MobileArchitecture]]
 - [[Combine]]
-- [[UIKit]]
+- UIKit
 - [[MobileTesting]]

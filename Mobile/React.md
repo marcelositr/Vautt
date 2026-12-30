@@ -315,6 +315,6 @@ class ErrorBoundary extends Component<Props, State> {
 - [[TypeScript]]
 - [[Mobile MOC]]
 - [[MobileArchitecture]]
-- [[FrontendArchitecture]]
+- FrontendArchitecture
 - [[Quality MOC]]
 - [[Testing MOC]]

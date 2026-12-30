@@ -304,10 +304,10 @@ final class CoreDataMigrationTests: XCTestCase {
 ## Related Topics
 
 - [[Mobile MOC]]
-- [[iOSArchitecture]]
+- iOSArchitecture
 - [[Swift]]
-- [[iOSDataAndNetworking]]
+- iOSDataAndNetworking
 - [[MobileArchitecture]]
-- [[SQLite]]
+- SQLite
 - [[DatabaseOptimization]]
 - [[Databases MOC]]

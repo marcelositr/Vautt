@@ -203,7 +203,7 @@ fun loadUsers() {
 
 - [[Architecture]] — MVVM as a presentation-layer pattern
 - [[SeparationOfConcerns]] — the principle that MVVM implements
-- [[StateManagement]] — managing UI state reactively
+- StateManagement — managing UI state reactively
 - [[Mobile]] — mobile-specific constraints (lifecycle, connectivity, memory)
 - [[Android]] and [[iOS]] — platform-specific MVVM implementations
 - [[Quality]] and [[CodeQuality]] — testing ViewModels as a quality gate
@@ -213,5 +213,5 @@ fun loadUsers() {
 - [[Modularity]] and [[Cohesion]] — keeping ViewModels focused and cohesive
 - [[Layering]] — where MVVM fits in the overall architecture
 - [[Coupling]] — MVVM reduces coupling between UI and business logic
-- [[ReactiveProgramming]] — the programming model that makes MVVM practical
+- ReactiveProgramming — the programming model that makes MVVM practical
 - [[Testing]] — unit testing ViewModel logic without UI dependencies

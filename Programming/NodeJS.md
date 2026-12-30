@@ -14,7 +14,6 @@ description: A JavaScript runtime built on Chrome's V8 engine, enabling server-s
 description_pt: Um runtime JavaScript construído no motor V8 do Chrome, permitindo execução server-side com I/O não-bloqueante.
 prerequisites:
   - JavaScript
-  - AsyncIO
 estimated_read_time: 10 min
 difficulty: intermediate
 ---

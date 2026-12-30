@@ -391,6 +391,6 @@ final class SearchViewModelTests: XCTestCase {
 - [[Testing MOC]]
 - [[Quality MOC]]
 - [[Swift]]
-- [[iOSArchitecture]]
+- iOSArchitecture
 - [[TDD]]
 - [[CiCd]]

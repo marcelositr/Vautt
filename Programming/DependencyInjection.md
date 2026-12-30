@@ -37,7 +37,7 @@ DI is often orchestrated by a **container** (Spring, Guice, Dagger, Autofac, Mic
 ## When NOT to Use
 
 - **Simple scripts or utilities** with fewer than ~10 collaborating objects. Manual construction is clearer than a DI container.
-- **When DI is used purely to enable mocking** rather than to express real architectural boundaries. If the only reason for an interface is to mock it in tests, consider whether the abstraction is justified independently (see [[InterfaceSegregationPrinciple]]).
+- **When DI is used purely to enable mocking** rather than to express real architectural boundaries. If the only reason for an interface is to mock it in tests, consider whether the abstraction is justified independently (see InterfaceSegregationPrinciple).
 - **In performance-critical hot paths** where the indirection of virtual dispatch or container resolution adds measurable latency. DI containers add startup cost (graph resolution) and per-call cost (proxy interception, scoped resolution).
 - **When the team lacks experience with DI patterns.** Misuse leads to the Service Locator anti-pattern, hidden dependencies, and unmaintainable code.
 - **For value objects or entities** that represent data rather than behavior. A `User` entity does not need its dependencies injected.
@@ -57,7 +57,7 @@ DI is often orchestrated by a **container** (Spring, Guice, Dagger, Autofac, Mic
 
 ## Alternatives
 
-- **Service Locator** — a registry that objects query for dependencies. Simpler to set up but hides dependencies in the object's interface, making it harder to understand what an object needs. Widely considered an anti-pattern by [[MarkSeemann]] and others.
+- **Service Locator** — a registry that objects query for dependencies. Simpler to set up but hides dependencies in the object's interface, making it harder to understand what an object needs. Widely considered an anti-pattern by MarkSeemann and others.
 - **Factory pattern** — factory methods or classes encapsulate object creation. Useful when construction logic is complex but the dependency graph is small.
 - **Direct instantiation** — for simple cases, just `new` the dependencies. No abstraction overhead, but tight coupling.
 - **Dependency Injection by hand (Poor Man's DI)** — manually wire the entire graph in a composition root (`Program.cs`, `main()`). Gives you all the decoupling benefits of DI with zero container overhead and full compile-time safety.
@@ -219,13 +219,13 @@ interface AppComponent {
 
 ## Related Topics
 
-- [[InversionOfControl]]
-- [[InterfaceSegregationPrinciple]]
-- [[SingleResponsibilityPrinciple]]
-- [[DependencyInversionPrinciple]]
-- [[ServiceLocatorAntiPattern]]
-- [[CompositionRoot]]
-- [[FactoryPattern]]
+- InversionOfControl
+- InterfaceSegregationPrinciple
+- SingleResponsibilityPrinciple
+- DependencyInversionPrinciple
+- ServiceLocatorAntiPattern
+- CompositionRoot
+- FactoryPattern
 - [[TestDoubles]]
 - [[Programming MOC]]
 - [[Architecture MOC]]

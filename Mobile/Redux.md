@@ -284,7 +284,7 @@ export type AppDispatch = typeof store.dispatch;
 - [[ReactNative]]
 - [[Mobile MOC]]
 - [[MobileArchitecture]]
-- [[StateManagementPatterns]]
-- [[FrontendArchitecture]]
+- StateManagementPatterns
+- FrontendArchitecture
 - [[JavaScript]]
 - [[TypeScript]]

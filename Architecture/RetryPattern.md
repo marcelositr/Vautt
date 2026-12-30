@@ -338,7 +338,7 @@ retry.getEventPublisher().onError(event -> {
 - [[Backpressure]] — controlling input rate when retries are contributing to overload
 - [[RateLimiting]] — 429 Too Many Requests with Retry-After header tells clients when to retry
 - [[BulkheadPattern]] — isolating retry traffic from normal traffic
-- [[Timeout]] — deadlines that bound total retry time
+- Timeout — deadlines that bound total retry time
 - [[ErrorHandling]] — classifying which errors are retryable
 - [[DistributedSystems]] — why retries are necessary (everything fails in distributed systems)
 - [[Monitoring]] and [[Observability]] — measuring retry behavior in production

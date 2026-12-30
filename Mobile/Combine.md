@@ -275,9 +275,9 @@ final class SearchViewModelTests: XCTestCase {
 
 - [[SwiftUI]]
 - [[Swift]]
-- [[iOSArchitecture]]
+- iOSArchitecture
 - [[Concurrency]]
 - [[Mobile MOC]]
 - [[MobileArchitecture]]
 - [[MobileTesting]]
-- [[iOSDataAndNetworking]]
+- iOSDataAndNetworking
