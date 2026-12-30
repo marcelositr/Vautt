@@ -1,5 +1,6 @@
 ---
 title: Dynamic Programming
+title_pt: Programação Dinâmica
 layer: foundations
 type: concept
 priority: low
@@ -9,6 +10,7 @@ tags:
   - Algorithms
   - Optimization
 description: Solving complex problems by breaking them into overlapping subproblems and storing intermediate results to avoid redundant computation.
+description_pt: Resolução de problemas complexos quebrando-os em subproblemas sobrepostos e guardando resultados intermediários para evitar recomputação.
 ---
 
 # Dynamic Programming

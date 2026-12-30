@@ -1,5 +1,6 @@
 ---
 title: Redux
+title_pt: Redux
 layer: mobile
 type: concept
 priority: low
@@ -11,6 +12,7 @@ tags:
   - JavaScript
   - TypeScript
 description: A predictable state container for JavaScript applications using a single immutable state tree, pure reducers, and a unidirectional data flow pattern.
+description_pt: Contêiner de estado previsível para aplicações JavaScript com árvore de estado imutável única, reducers puros e fluxo de dados unidirecional.
 ---
 
 # Redux

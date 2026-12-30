@@ -1,5 +1,6 @@
 ---
 title: Retry Pattern
+title_pt: Padrão de Repetição
 layer: architecture
 type: concept
 priority: low
@@ -11,6 +12,7 @@ tags:
   - Reliability
   - DistributedSystems
 description: Automatically retrying failed operations to handle transient faults, with exponential backoff, jitter, and proper idempotency guarantees.
+description_pt: Repetição automática de operações que falharam para lidar com falhas transitórias, com backoff exponencial, jitter e garantias de idempotência.
 ---
 
 # Retry Pattern

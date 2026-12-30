@@ -9,6 +9,7 @@ tags:
   - Security
   - MemorySafety
 description: Security considerations specific to C and C++: buffer overflows, use-after-free, format strings, and undefined behavior.
+description_pt: Considerações de segurança específicas de C e C++: estouros de buffer, use-after-free, format strings e comportamento indefinido.
 ---
 
 # C/C++ Security

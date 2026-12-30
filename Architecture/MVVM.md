@@ -1,5 +1,6 @@
 ---
 title: MVVM
+title_pt: MVVM
 layer: architecture
 type: concept
 priority: low
@@ -11,6 +12,7 @@ tags:
   - UI
   - StateManagement
 description: Model-View-ViewModel architectural pattern that separates UI rendering from business logic through a testable, state-driven presentation layer.
+description_pt: Padrão arquitetural Model-View-ViewModel que separa renderização de interface da lógica de negócio por uma camada de apresentação testável e orientada a estado.
 ---
 
 # MVVM

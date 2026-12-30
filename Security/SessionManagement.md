@@ -1,5 +1,6 @@
 ---
 title: Session Management
+title_pt: Gestão de Sessão
 layer: security
 type: concept
 priority: high
@@ -8,6 +9,7 @@ tags:
   - Security
   - Authentication
 description: Managing user sessions securely: creation, maintenance, expiration, and revocation of authenticated sessions.
+description_pt: Gestão segura de sessões de usuário: criação, manutenção, expiração e revogação de sessões autenticadas.
 ---
 
 # Session Management

@@ -22,6 +22,7 @@ keywords:
   - last writer wins
   - monotonic clock
 description: The phenomenon where clocks on different machines in a distributed system diverge, making it impossible to determine the true ordering of events. Logical clocks (Lamport, Vector) provide ordering without physical time.
+description_pt: Fenômeno em que relógios de máquinas diferentes num sistema distribuído divergem, impossibilitando determinar a ordem real dos eventos. Relógios lógicos (Lamport, vetoriais) dão ordenação sem tempo físico.
 ---
 
 # Clock Skew

@@ -1,5 +1,6 @@
 ---
 title: React
+title_pt: React
 layer: mobile
 type: concept
 priority: low
@@ -11,6 +12,7 @@ tags:
   - TypeScript
   - UI
 description: A JavaScript library for building user interfaces with a component model, virtual DOM reconciliation, declarative rendering, and a rich ecosystem including React Native for mobile development.
+description_pt: Biblioteca JavaScript para interfaces com modelo de componentes, reconciliação de DOM virtual, renderização declarativa e ecossistema rico, incluindo React Native para mobile.
 ---
 
 # React

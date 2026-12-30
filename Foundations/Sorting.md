@@ -1,5 +1,6 @@
 ---
 title: Sorting Algorithms
+title_pt: Algoritmos de Ordenação
 layer: foundations
 type: concept
 priority: low
@@ -9,6 +10,7 @@ tags:
   - Algorithms
   - Complexity
 description: Algorithms for ordering data: comparison-based and non-comparison-based sorts, stability, in-place operation, and the Omega(n log n) lower bound.
+description_pt: Algoritmos para ordenar dados: ordenações por comparação e sem comparação, estabilidade, operação in-place e o limite inferior Ômega(n log n).
 ---
 
 # Sorting Algorithms

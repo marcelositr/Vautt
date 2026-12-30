@@ -102,3 +102,10 @@ Prioridade é sinal de destilação, não de empolgação:
 
 Nota sobe de nível quando ganha regra com evidência. Tag só fica se
 conectar mais de uma nota; tag de uso único é enfeite e sai na auditoria.
+
+## Idioma
+
+Inglês é o idioma canônico: corpo da nota, título e descrição nascem em
+inglês. O frontmatter carrega o português completo em `title_pt` e
+`description_pt`, obrigatórios e cobrados pelo validador. Nota nova sem
+os dois campos não passa.

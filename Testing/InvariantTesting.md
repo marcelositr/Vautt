@@ -1,5 +1,6 @@
 ---
 title: Invariant Testing
+title_pt: Teste de Invariantes
 layer: testing
 type: concept
 priority: high
@@ -9,6 +10,7 @@ tags:
   - PropertyTesting
   - Invariants
 description: Testing properties that must always hold true regardless of input, using property-based and invariant-driven techniques to uncover edge-case bugs that example-based tests miss.
+description_pt: Teste de propriedades que devem valer sempre, com técnicas baseadas em propriedades e invariantes para revelar bugs de borda que testes de exemplo perdem.
 ---
 
 # Invariant Testing

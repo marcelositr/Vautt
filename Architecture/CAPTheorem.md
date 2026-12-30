@@ -1,5 +1,6 @@
 ---
 title: CAP Theorem
+title_pt: Teorema CAP
 layer: architecture
 type: concept
 priority: low
@@ -10,6 +11,7 @@ tags:
   - Consistency
   - Databases
 description: The CAP theorem constrains what distributed systems can guarantee during network partitions — you cannot simultaneously have Consistency, Availability, and Partition Tolerance.
+description_pt: O teorema CAP limita o que sistemas distribuídos podem garantir durante partições de rede: não dá para ter Consistência, Disponibilidade e Tolerância a Partição ao mesmo tempo.
 ---
 
 # CAP Theorem

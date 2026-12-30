@@ -95,14 +95,15 @@ SOFTWARE.
 def stub(domain: str) -> str:
     return f"""---
 title: {domain}
+title_pt: {domain}
 layer: {layer_name(domain)}
 type: index
-priority: high
 version: 1.0.0
 tags:
   - {domain}
   - Index
-description: Domínio {domain} desta base de conhecimento.
+description: {domain} domain of this knowledge base.
+description_pt: Domínio {domain} desta base de conhecimento.
 ---
 
 # {domain}
@@ -120,6 +121,7 @@ See the [[{domain} MOC]] for the complete topic index.
 def domain_moc(domain: str) -> str:
     return f"""---
 title: {domain} MOC
+title_pt: {domain} — Mapa de Conteúdo
 layer: {layer_name(domain)}
 type: index
 version: 1.0.0
@@ -127,7 +129,8 @@ tags:
   - {domain}
   - MOC
   - Index
-description: Hub de navegação do domínio {domain}.
+description: Navigation hub for the {domain} domain.
+description_pt: Hub de navegação do domínio {domain}.
 ---
 
 # {domain} MOC
@@ -153,13 +156,15 @@ def root_moc(name: str, domains: list) -> str:
     )
     return f"""---
 title: {name} — Map of Content
+title_pt: {name} — Mapa de Conteúdo
 layer: meta
 type: index
 version: 1.0.0
 tags:
   - Index
   - MOC
-description: Ponto de entrada da base de conhecimento {name}.
+description: Entry point of the {name} knowledge base.
+description_pt: Ponto de entrada da base de conhecimento {name}.
 ---
 
 # {name} — Map of Content
@@ -213,14 +218,16 @@ Base de conhecimento **{name}**, gerada do esqueleto AEGIS.
 
 def captura() -> str:
     return """---
-title: Captura
+title: Capture
+title_pt: Captura
 layer: meta
 type: process
 version: 1.0.0
 tags:
   - Inbox
   - Captura
-description: Inbox de captura rápida; organizar vem depois.
+description: Quick capture inbox; organizing comes later.
+description_pt: Inbox de captura rápida; organizar vem depois.
 ---
 
 # Captura

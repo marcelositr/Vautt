@@ -1,5 +1,6 @@
 ---
 title: Rust
+title_pt: Rust
 layer: security
 type: concept
 priority: high
@@ -9,6 +10,7 @@ tags:
   - MemorySafety
   - Programming
 description: A systems programming language that guarantees memory safety at compile time without garbage collection.
+description_pt: Linguagem de programação de sistemas que garante segurança de memória em tempo de compilação sem coletor de lixo.
 ---
 
 # Rust

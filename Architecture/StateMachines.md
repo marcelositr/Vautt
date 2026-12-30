@@ -22,6 +22,7 @@ keywords:
   - discriminated union
   - XState
 description: Formal model of computation using states and transitions — essential for reasoning about systems with stateful behavior, protocols, workflows, and UI.
+description_pt: Modelo formal de computação com estados e transições, essencial para raciocinar sobre sistemas com comportamento stateful, protocolos, workflows e interface.
 ---
 
 # State Machines

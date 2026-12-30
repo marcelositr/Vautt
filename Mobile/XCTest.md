@@ -1,5 +1,6 @@
 ---
 title: XCTest
+title_pt: XCTest
 layer: mobile
 type: concept
 priority: low
@@ -11,6 +12,7 @@ tags:
   - UnitTesting
   - Apple
 description: Apple's native testing framework for unit tests, performance tests, and UI automation tests in iOS, macOS, watchOS, and tvOS applications.
+description_pt: Framework nativo de testes da Apple para testes unitários, de performance e automação de interface em iOS, macOS, watchOS e tvOS.
 ---
 
 # XCTest

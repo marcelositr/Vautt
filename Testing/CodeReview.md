@@ -1,5 +1,6 @@
 ---
 title: Code Review
+title_pt: Revisão de Código
 layer: testing
 type: concept
 priority: high
@@ -10,6 +11,7 @@ tags:
   - Quality
   - Process
 description: Systematic examination of source code by peers to find defects, improve design, share knowledge, and enforce standards before merge.
+description_pt: Exame sistemático de código-fonte por pares para achar defeitos, melhorar o desenho, compartilhar conhecimento e impor padrões antes do merge.
 ---
 
 # Code Review

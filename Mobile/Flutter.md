@@ -1,5 +1,6 @@
 ---
 title: Flutter
+title_pt: Flutter
 layer: mobile
 type: concept
 priority: low
@@ -10,6 +11,7 @@ tags:
   - Flutter
   - UI
 description: Google's UI toolkit for building natively compiled, cross-platform applications from a single Dart codebase, using a reactive rendering engine and a custom widget tree.
+description_pt: Kit de interface do Google para aplicações multiplataforma compiladas nativamente a partir de uma base Dart única, com motor de renderização reativo e árvore de widgets própria.
 ---
 
 # Flutter

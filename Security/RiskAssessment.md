@@ -1,5 +1,6 @@
 ---
 title: Risk Assessment
+title_pt: Avaliação de Risco
 layer: security
 type: concept
 priority: high
@@ -9,6 +10,7 @@ tags:
   - Risk
   - Assessment
 description: The process of identifying, analyzing, and evaluating risks to organizational assets and operations.
+description_pt: Processo de identificar, analisar e avaliar riscos a ativos e operações da organização.
 ---
 
 # Risk Assessment

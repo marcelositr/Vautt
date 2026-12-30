@@ -1,5 +1,6 @@
 ---
 title: Auto Scaling
+title_pt: Escalonamento Automático
 layer: architecture
 type: concept
 priority: low
@@ -9,6 +10,7 @@ tags:
   - Cloud
   - Resilience
 description: Automatically adjusting compute resources based on demand to maintain SLOs and optimize infrastructure costs.
+description_pt: Ajuste automático de recursos de computação conforme a demanda para manter SLOs e otimizar custos de infraestrutura.
 ---
 
 # Auto Scaling

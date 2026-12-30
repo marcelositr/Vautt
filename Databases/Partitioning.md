@@ -19,6 +19,7 @@ keywords:
   - hot partition
   - scatter-gather
 description: Horizontal data distribution strategy that splits a dataset across multiple nodes (shards) to achieve scale-out reads/writes, storage capacity, and fault isolation.
+description_pt: Estratégia de distribuição horizontal de dados que divide um conjunto entre vários nós (shards) para escalar leitura e escrita, capacidade e isolamento de falha.
 ---
 
 # Partitioning

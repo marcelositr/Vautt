@@ -1,5 +1,6 @@
 ---
 title: Dependency Injection
+title_pt: Injeção de Dependência
 layer: programming
 type: concept
 priority: low
@@ -9,6 +10,7 @@ tags:
   - Architecture
   - Patterns
 description: A design pattern where objects receive their dependencies from external sources rather than creating them internally, enabling loose coupling and testability.
+description_pt: Padrão em que objetos recebem suas dependências de fontes externas em vez de criá-las internamente, permitindo acoplamento fraco e testabilidade.
 ---
 
 # Dependency Injection

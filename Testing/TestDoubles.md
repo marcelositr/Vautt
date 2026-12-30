@@ -1,5 +1,6 @@
 ---
 title: Test Doubles
+title_pt: Dublês de Teste
 aliases:
   - Test Doubles
   - TestDoubles
@@ -18,6 +19,7 @@ tags:
   - Mocking
   - UnitTesting
 description: Test replacements for real dependencies: dummies, stubs, spies, fakes, and mocks. Understanding when to use each type and the tradeoffs involved.
+description_pt: Substitutos de dependências reais em teste: dummies, stubs, spies, fakes e mocks. Quando usar cada tipo e seus compromissos.
 prerequisites:
   - UnitTesting
 estimated_read_time: 8 min

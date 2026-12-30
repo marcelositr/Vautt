@@ -1,5 +1,6 @@
 ---
 title: Pre-Commit Hooks
+title_pt: Hooks de Pré-Commit
 layer: devops
 type: concept
 priority: high
@@ -9,6 +10,7 @@ tags:
   - CI
   - Quality
 description: Automated checks that run before code is committed: linting, formatting, tests, and security scans.
+description_pt: Verificações automáticas antes do commit: lint, formatação, testes e varredura de segurança.
 ---
 
 # Pre-Commit Hooks

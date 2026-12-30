@@ -1,5 +1,6 @@
 ---
 title: Bulkhead Pattern
+title_pt: Padrão Bulkhead
 aliases:
   - Bulkhead
   - Bulkhead Pattern
@@ -14,6 +15,7 @@ tags:
   - Patterns
   - FaultTolerance
 description: Isolating elements of a system into separate resource pools so that failures in one pool do not cascade to others.
+description_pt: Isolamento de elementos de um sistema em pools de recursos separados para que falhas num pool não cascateiem para os outros.
 prerequisites:
   - Resilience
   - Resilience

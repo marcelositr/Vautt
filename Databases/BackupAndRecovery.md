@@ -1,5 +1,6 @@
 ---
 title: Backup and Recovery
+title_pt: Backup e Recuperação
 aliases:
   - Backup and Recovery
   - BackupAndRecovery
@@ -15,6 +16,7 @@ tags:
   - Databases
   - Backup
 description: Strategies for protecting data through backups and ensuring reliable recovery: full, incremental, differential, point-in-time recovery, and disaster recovery procedures.
+description_pt: Estratégias para proteger dados com backups e garantir recuperação confiável: completo, incremental, diferencial, point-in-time e procedimentos de disaster recovery.
 prerequisites:
   - DatabaseOptimization
 estimated_read_time: 8 min

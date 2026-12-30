@@ -1,5 +1,6 @@
 ---
 title: Offline First
+title_pt: Offline First
 layer: mobile
 type: concept
 priority: low
@@ -9,6 +10,7 @@ tags:
   - Offline
   - Architecture
 description: An architecture pattern where applications are designed to work fully without network connectivity, using local storage as the primary data source and syncing with a remote server when connectivity is available.
+description_pt: Padrão arquitetural em que aplicações funcionam plenamente sem rede, usando armazenamento local como fonte primária e sincronizando com servidor remoto quando há conexão.
 ---
 
 # Offline First

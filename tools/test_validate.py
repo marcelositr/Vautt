@@ -13,7 +13,9 @@ def write_note(root: Path, relative: str, body: str, **frontmatter) -> None:
         "layer": "architecture",
         "type": "concept",
         "version": "1.0.0",
-        "description": "Nota de teste.",
+        "title_pt": Path(relative).stem,
+        "description": "Test note.",
+        "description_pt": "Nota de teste.",
     }
     fields.update(frontmatter)
     lines = ["---"]

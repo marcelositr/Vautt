@@ -1,5 +1,6 @@
 ---
 title: Kotlin Coroutines
+title_pt: Corrotinas Kotlin
 layer: mobile
 type: concept
 priority: low
@@ -11,6 +12,7 @@ tags:
   - Async
   - Android
 description: Kotlin's lightweight concurrency model for writing asynchronous, non-blocking code in a sequential style using suspending functions, structured concurrency, and composable builders.
+description_pt: Modelo de concorrência leve do Kotlin para escrever código assíncrono e não bloqueante em estilo sequencial, com funções suspend, concorrência estruturada e builders componíveis.
 ---
 
 # Kotlin Coroutines

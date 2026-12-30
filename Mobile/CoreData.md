@@ -1,5 +1,6 @@
 ---
 title: Core Data
+title_pt: Core Data
 layer: mobile
 type: concept
 priority: low
@@ -12,6 +13,7 @@ tags:
   - SQLite
   - Apple
 description: Apple's object graph management and persistence framework for iOS, macOS, watchOS, and tvOS, providing SQLite-backed storage with change tracking, undo/redo, and faulting.
+description_pt: Framework de persistência e grafo de objetos da Apple para iOS, macOS, watchOS e tvOS, com armazenamento em SQLite, rastreio de mudanças, undo/redo e faulting.
 ---
 
 # Core Data

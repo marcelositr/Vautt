@@ -26,7 +26,8 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
-REQUIRED_FIELDS = ("title", "layer", "type", "version", "tags", "description")
+REQUIRED_FIELDS = ("title", "title_pt", "layer", "type", "version",
+                   "tags", "description", "description_pt")
 KNOWN_LAYERS = {
     "foundations", "principles", "architecture", "design", "programming",
     "testing", "quality", "security", "devops", "databases", "network",

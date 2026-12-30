@@ -1,5 +1,6 @@
 ---
 title: Error Handling
+title_pt: Tratamento de Erros
 layer: architecture
 type: concept
 priority: low
@@ -9,6 +10,7 @@ tags:
   - Resilience
   - Reliability
 description: Systematic strategies for detecting, classifying, reporting, and recovering from errors across all layers of a software system.
+description_pt: Estratégias sistemáticas para detectar, classificar, reportar e recuperar de erros em todas as camadas de um sistema.
 ---
 
 # Error Handling

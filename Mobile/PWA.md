@@ -1,5 +1,6 @@
 ---
 title: Progressive Web Apps
+title_pt: Aplicações Web Progressivas
 layer: mobile
 type: concept
 priority: low
@@ -9,6 +10,7 @@ tags:
   - Web
   - Offline
 description: Web applications that use service workers, web app manifests, and modern web APIs to deliver native-app-like experiences: offline support, push notifications, background sync, and installability.
+description_pt: Aplicações web que usam service workers, manifesto e APIs modernas para entregar experiência de app nativo: offline, notificações push, sincronização em segundo plano e instalabilidade.
 ---
 
 # Progressive Web Apps

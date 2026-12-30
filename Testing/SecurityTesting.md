@@ -1,5 +1,6 @@
 ---
 title: Security Testing
+title_pt: Teste de Segurança
 layer: testing
 type: concept
 priority: high
@@ -9,6 +10,7 @@ tags:
   - Security
   - Fuzzing
 description: Systematic testing to identify vulnerabilities, verify security controls, and ensure the system resists adversarial manipulation across the full attack surface.
+description_pt: Teste sistemático para identificar vulnerabilidades, verificar controles de segurança e garantir que o sistema resista a manipulação adversária em toda a superfície de ataque.
 ---
 
 # Security Testing

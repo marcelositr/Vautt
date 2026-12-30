@@ -1,5 +1,6 @@
 ---
 title: Reproducibility
+title_pt: Reprodutibilidade
 layer: foundations
 type: concept
 priority: low
@@ -9,6 +10,7 @@ tags:
   - Determinism
   - DevOps
 description: The ability to obtain the same results when repeating an experiment or computation with the same inputs -- a cornerstone of engineering rigor.
+description_pt: Capacidade de obter os mesmos resultados ao repetir um experimento ou computação com as mesmas entradas, pedra angular do rigor de engenharia.
 ---
 
 # Reproducibility

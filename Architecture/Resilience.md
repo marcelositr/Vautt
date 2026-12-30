@@ -1,5 +1,6 @@
 ---
 title: Resilience
+title_pt: Resiliência
 aliases:
   - Resilience
   - Resilience Patterns
@@ -17,6 +18,7 @@ tags:
   - FaultTolerance
   - DistributedSystems
 description: The ability of a system to absorb shocks, adapt to changing conditions, and continue operating correctly when components fail. Encompasses resilience patterns, fault tolerance, and graceful degradation.
+description_pt: Capacidade de um sistema absorver choques, adaptar-se a condições mutáveis e continuar operando corretamente quando componentes falham. Inclui padrões de resiliência, tolerância a falhas e degradação graciosa.
 prerequisites:
   - DistributedSystems
 estimated_read_time: 10 min

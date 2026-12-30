@@ -1,5 +1,6 @@
 ---
 title: Error Budgets
+title_pt: Orçamentos de Erro
 layer: devops
 type: concept
 priority: high
@@ -8,6 +9,7 @@ tags:
   - DevOps
   - SRE
 description: The acceptable amount of downtime or errors before a service violates its SLO, used to balance reliability and feature velocity.
+description_pt: Quantidade aceitável de indisponibilidade ou erros antes de um serviço violar seu SLO, usada para equilibrar confiabilidade e velocidade de entrega.
 ---
 
 # Error Budgets
