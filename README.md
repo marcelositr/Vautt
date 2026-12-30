@@ -38,8 +38,13 @@ Misturar as camadas é o erro que este desenho existe para evitar.
 
 ## Como reproduzir em outro projeto
 
-Veja `docs/REPRODUZIR.md`: o que copiar, o que trocar, o que apagar e o
-checklist de prova em ambiente limpo.
+```sh
+python3 tools/init.py meu-vault --name "Meu Projeto" --domains "Radio,Operacao,Arquivo"
+```
+
+O bootstrap cria o esqueleto completo sem copiar nota de conteúdo nenhuma.
+Detalhe, jeito manual e checklist de prova em ambiente limpo:
+`docs/REPRODUZIR.md`.
 
 ## Contrato das notas
 

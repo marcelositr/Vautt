@@ -19,6 +19,7 @@ Somente biblioteca padrão do Python 3; sem dependência para instalar.
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from collections import defaultdict
@@ -132,7 +133,24 @@ def collect_notes(root: Path) -> list:
     return notes
 
 
-def check_frontmatter(note: Note, report: Report) -> None:
+def extra_layers(root: Path) -> set:
+    """Camadas próprias do vault, declaradas em aegis.json na raiz.
+
+    É assim que um domínio novo entra no contrato sem editar o validador:
+    {"layers": ["radio", "operacao"]}
+    """
+    config = root / "aegis.json"
+    if not config.exists():
+        return set()
+    try:
+        data = json.loads(config.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return set()
+    layers = data.get("layers") or []
+    return {str(layer) for layer in layers}
+
+
+def check_frontmatter(note: Note, report: Report, known_layers: set) -> None:
     where = str(note.path)
     if not note.frontmatter:
         report.error(where, "sem frontmatter")
@@ -142,7 +160,7 @@ def check_frontmatter(note: Note, report: Report) -> None:
         if value is None or value == "" or value == []:
             report.error(where, f"frontmatter sem '{field_name}'")
     layer = note.frontmatter.get("layer")
-    if layer and layer not in KNOWN_LAYERS:
+    if layer and layer not in known_layers:
         report.warn(where, f"layer fora do contrato: '{layer}'")
     note_type = note.frontmatter.get("type")
     if note_type and note_type not in KNOWN_TYPES:
@@ -161,6 +179,7 @@ def check_frontmatter(note: Note, report: Report) -> None:
 def validate(root: Path) -> Report:
     report = Report()
     notes = collect_notes(root)
+    known_layers = KNOWN_LAYERS | extra_layers(root)
 
     by_name: dict = defaultdict(list)
     by_path: dict = {}
@@ -175,7 +194,7 @@ def validate(root: Path) -> Report:
 
     linked_names = set()
     for note in notes:
-        check_frontmatter(note, report)
+        check_frontmatter(note, report, known_layers)
         for line, raw in note.links:
             target = link_target(raw)
             if not target:

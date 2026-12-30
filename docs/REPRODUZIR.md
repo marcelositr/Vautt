@@ -30,6 +30,23 @@ MOC.md             (reescrever os domínios)
 
 ## Passo a passo
 
+Jeito rápido, com o bootstrap:
+
+```sh
+git clone -b base-reproduzivel <url-deste-repo> aegis-cos
+python3 aegis-cos/tools/init.py meu-vault --name "Meu Projeto" --domains "Radio,Operacao,Arquivo"
+cd meu-vault
+python3 tools/validate.py .
+python3 -m unittest discover -s tools -p 'test_*.py'
+```
+
+O `init.py` copia o motor, cria MOC raiz, stub e MOC por domínio, inbox de
+captura e o `aegis.json` com as camadas dos domínios novos. Nenhuma nota de
+conteúdo da origem é copiada. Destino existente e não vazio é recusado, salvo
+com `--force`.
+
+Jeito manual, para entender o esqueleto:
+
 1. Crie o repositório novo e copie o esqueleto acima.
 2. Defina os domínios do assunto e registre as camadas em `docs/CONTRATO.md`.
 3. Crie uma pasta por domínio e um MOC por domínio a partir de
